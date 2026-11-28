@@ -1,0 +1,155 @@
+{
+  "day": "2026-11-28",
+  "mode": "live",
+  "started_at": "2026-11-28T20:53:12+00:00",
+  "discovered": [
+    {
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-11-28T20:45:00+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+    },
+    {
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-11-28T17:46:47+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
+    },
+    {
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-11-28T14:00:00+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
+    },
+    {
+      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "published": "2026-11-28T18:54:58+00:00",
+      "official": false,
+      "event": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera"
+    },
+    {
+      "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+      "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
+      "feed": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+      "published": "2026-11-28T11:35:34+00:00",
+      "official": false,
+      "event": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "College Board confirms data breach after unauthorized password changes",
+      "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-11-28T17:45:59+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/"
+    },
+    {
+      "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+      "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-11-28T15:32:49+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/"
+    }
+  ],
+  "passes": [
+    {
+      "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/": 0.71,
+      "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/": 0.52,
+      "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera": 0.33,
+      "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss": 0.69
+    },
+    {
+      "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/": 0.72,
+      "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera": 0.41,
+      "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/": 0.74,
+      "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss": 0.76,
+      "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/": 0.39
+    }
+  ],
+  "second_look": [],
+  "ranking": [
+    {
+      "rank": 1,
+      "headline": "AI is making old security holes cheaper to exploit, not creating a new kind of cyber threat",
+      "url": "https://weary.ai/posts/uk-cyber-agency-says-ai-tools-are-helping-attackers-exploit-old-weaknesses/",
+      "kind": "opinion",
+      "importance": 1.0,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.0
+    },
+    {
+      "rank": 2,
+      "headline": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "kind": "news",
+      "importance": 0.725,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.2
+    },
+    {
+      "rank": 3,
+      "headline": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+      "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
+      "kind": "news",
+      "importance": 0.725,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.2
+    },
+    {
+      "rank": 4,
+      "headline": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "kind": "news",
+      "importance": 0.455,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.07
+    },
+    {
+      "rank": 5,
+      "headline": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "kind": "news",
+      "importance": 0.37,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.155
+    },
+    {
+      "rank": 6,
+      "headline": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "kind": "news",
+      "importance": 0.36,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.165
+    }
+  ],
+  "tries": [
+    {
+      "headline": "AI is making old security holes cheaper to exploit, not creating a new kind of cyber threat",
+      "url": "https://weary.ai/posts/uk-cyber-agency-says-ai-tools-are-helping-attackers-exploit-old-weaknesses/",
+      "kind": "opinion",
+      "official": false,
+      "outcome": "verified",
+      "reason": ""
+    }
+  ],
+  "outcome": {
+    "published": "ncsc-says-ai-speeds-old-attacks",
+    "live": true
+  }
+}
