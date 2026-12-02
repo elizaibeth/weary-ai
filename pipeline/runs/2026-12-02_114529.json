@@ -1,0 +1,469 @@
+{
+  "day": "2026-12-02",
+  "mode": "live",
+  "started_at": "2026-12-02T11:45:29+00:00",
+  "discovered": [
+    {
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-01T23:45:58+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/"
+    },
+    {
+      "title": "AI Has So Many Problems. Local AI Might Solve Them All",
+      "url": "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/",
+      "feed": "https://www.wired.com/feed/tag/ai/latest/rss",
+      "published": "2026-12-02T11:00:00+00:00",
+      "official": false,
+      "event": "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/"
+    },
+    {
+      "title": "Institute unsure AI-assisted mathematician can claim $1m prize",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo?at_medium=RSS&at_campaign=rss",
+      "feed": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+      "published": "2026-12-02T07:15:18+00:00",
+      "official": false,
+      "event": "https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "HPE warns of hardcoded credentials in Networking COP platform",
+      "url": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-02T11:31:04+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/"
+    },
+    {
+      "title": "FBI warns of scammers impersonating European venture capitalists",
+      "url": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-02T10:16:28+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/"
+    },
+    {
+      "title": "Google upgrades Android security and scam protection features",
+      "url": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-02T08:54:02+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/"
+    },
+    {
+      "title": "API Security Weaknesses Trigger Massive Welfare Fraud in South Africa",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/api-security-weaknesses-massive-welfare-fraud-south-africa",
+      "feed": "https://www.darkreading.com/rss.xml",
+      "published": "2026-12-02T07:00:00+00:00",
+      "official": false,
+      "event": "https://www.darkreading.com/cyberattacks-data-breaches/api-security-weaknesses-massive-welfare-fraud-south-africa"
+    },
+    {
+      "title": "Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat",
+      "url": "https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-02T11:33:56+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/"
+    },
+    {
+      "title": "Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance",
+      "url": "https://www.securityweek.com/federal-agencies-targeted-in-ai-assisted-attacks-as-cisa-fbi-release-guidance/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-02T10:55:11+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/federal-agencies-targeted-in-ai-assisted-attacks-as-cisa-fbi-release-guidance/"
+    },
+    {
+      "title": "UK’s Hardest AI Hacking Test Doesn’t Survive Its First Round",
+      "url": "https://www.securityweek.com/uks-hardest-ai-hacking-test-doesnt-survive-its-first-round/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-02T10:47:13+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/uks-hardest-ai-hacking-test-doesnt-survive-its-first-round/"
+    },
+    {
+      "title": "Osaic Wealth Data Breach Affects 3.3 Million Individuals",
+      "url": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-02T08:15:56+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/"
+    },
+    {
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "feed": "https://deepmind.google/blog/rss.xml",
+      "published": "2026-12-01T17:01:46+00:00",
+      "official": true,
+      "event": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
+    },
+    {
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "feed": "https://deepmind.google/blog/rss.xml",
+      "published": "2026-12-01T16:58:29+00:00",
+      "official": true,
+      "event": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
+    },
+    {
+      "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+      "feed": "https://blogs.nvidia.com/feed/",
+      "published": "2026-12-02T01:19:00+00:00",
+      "official": true,
+      "event": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/"
+    },
+    {
+      "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
+      "feed": "https://blogs.nvidia.com/feed/",
+      "published": "2026-12-01T23:13:57+00:00",
+      "official": true,
+      "event": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/"
+    },
+    {
+      "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
+      "feed": "https://blogs.nvidia.com/feed/",
+      "published": "2026-12-01T22:23:50+00:00",
+      "official": true,
+      "event": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/"
+    },
+    {
+      "title": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
+      "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+      "feed": "https://blogs.nvidia.com/feed/",
+      "published": "2026-12-01T22:12:59+00:00",
+      "official": true,
+      "event": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/"
+    },
+    {
+      "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+      "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+      "feed": "https://blogs.nvidia.com/feed/",
+      "published": "2026-12-01T18:00:22+00:00",
+      "official": true,
+      "event": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/"
+    },
+    {
+      "title": "The AI Bill You’re Not Watching: How to Manage the Real Operational Cost of AI Agents",
+      "url": "https://www.salesforce.com/blog/computewise/",
+      "feed": "https://www.salesforce.com/blog/category/ai-research/feed/",
+      "published": "2026-12-01T18:16:48+00:00",
+      "official": true,
+      "event": "https://www.salesforce.com/blog/computewise/"
+    },
+    {
+      "title": "Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
+      "url": "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/",
+      "feed": "https://developer.nvidia.com/blog/feed/",
+      "published": "2026-12-01T19:58:05+00:00",
+      "official": true,
+      "event": "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/"
+    },
+    {
+      "title": "NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents",
+      "url": "https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents/",
+      "feed": "https://developer.nvidia.com/blog/feed/",
+      "published": "2026-12-01T19:40:00+00:00",
+      "official": true,
+      "event": "https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents/"
+    },
+    {
+      "title": "NVIDIA Aerial Sense: Unlocking High-Fidelity Sensing in Cellular Networks",
+      "url": "https://developer.nvidia.com/blog/nvidia-aerial-sense-unlocking-high-fidelity-sensing-in-cellular-networks/",
+      "feed": "https://developer.nvidia.com/blog/feed/",
+      "published": "2026-12-01T19:00:00+00:00",
+      "official": true,
+      "event": "https://developer.nvidia.com/blog/nvidia-aerial-sense-unlocking-high-fidelity-sensing-in-cellular-networks/"
+    },
+    {
+      "title": "Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture",
+      "url": "https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture/",
+      "feed": "https://developer.nvidia.com/blog/feed/",
+      "published": "2026-12-01T19:00:00+00:00",
+      "official": true,
+      "event": "https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture/"
+    },
+    {
+      "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
+      "url": "http://bair.berkeley.edu/blog/2026/12/02/fcs2/",
+      "feed": "https://bair.berkeley.edu/blog/feed.xml",
+      "published": "2026-12-02T09:00:00+00:00",
+      "official": true,
+      "event": "http://bair.berkeley.edu/blog/2026/12/02/fcs2/"
+    },
+    {
+      "title": "Children, AI, and chatbots",
+      "url": "https://news.mit.edu/2026/children-ai-and-chatbots-1201",
+      "feed": "https://news.mit.edu/rss/topic/artificial-intelligence2",
+      "published": "2026-12-01T22:00:00+00:00",
+      "official": true,
+      "event": "https://news.mit.edu/2026/children-ai-and-chatbots-1201"
+    },
+    {
+      "title": "A new form of memory helps robots learn complex skills",
+      "url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
+      "feed": "https://news.mit.edu/rss/topic/artificial-intelligence2",
+      "published": "2026-12-01T21:35:00+00:00",
+      "official": true,
+      "event": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201"
+    },
+    {
+      "title": "Outsourced IT? Make Cyber Essentials easier",
+      "url": "https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier",
+      "feed": "https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml",
+      "published": "2026-12-02T12:00:00+00:00",
+      "official": true,
+      "event": "https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier"
+    },
+    {
+      "title": "NCSC statement on recent post-quantum cryptography research",
+      "url": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
+      "feed": "https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml",
+      "published": "2026-12-01T12:00:00+00:00",
+      "official": true,
+      "event": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research"
+    },
+    {
+      "title": "A major step change in AI's offensive cyber capability demands a response",
+      "url": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
+      "feed": "https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml",
+      "published": "2026-12-01T12:00:00+00:00",
+      "official": true,
+      "event": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response"
+    }
+  ],
+  "passes": [
+    {
+      "https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo?at_medium=RSS&at_campaign=rss": 0.69,
+      "https://www.securityweek.com/federal-agencies-targeted-in-ai-assisted-attacks-as-cisa-fbi-release-guidance/": 0.8,
+      "https://www.securityweek.com/uks-hardest-ai-hacking-test-doesnt-survive-its-first-round/": 0.58,
+      "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/": 0.74,
+      "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/": 0.63,
+      "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/": 0.72,
+      "https://www.salesforce.com/blog/computewise/": 0.42,
+      "http://bair.berkeley.edu/blog/2026/12/02/fcs2/": 0.61,
+      "https://news.mit.edu/2026/children-ai-and-chatbots-1201": 0.57,
+      "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201": 0.6,
+      "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response": 0.77
+    },
+    {
+      "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response": 0.93,
+      "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/": 0.77,
+      "http://bair.berkeley.edu/blog/2026/12/02/fcs2/": 0.62,
+      "https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo?at_medium=RSS&at_campaign=rss": 0.58,
+      "https://news.mit.edu/2026/children-ai-and-chatbots-1201": 0.56,
+      "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/": 0.53,
+      "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/": 0.51,
+      "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/": 0.31,
+      "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/": 0.29,
+      "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/": 0.26,
+      "https://www.salesforce.com/blog/computewise/": 0.24,
+      "https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents/": 0.23,
+      "https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture/": 0.21,
+      "https://developer.nvidia.com/blog/nvidia-aerial-sense-unlocking-high-fidelity-sensing-in-cellular-networks/": 0.2,
+      "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/": 0.19,
+      "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/": 0.18
+    }
+  ],
+  "second_look": [],
+  "ranking": [
+    {
+      "rank": 1,
+      "headline": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "kind": "news",
+      "importance": 0.755,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.6278
+    },
+    {
+      "rank": 2,
+      "headline": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
+      "url": "http://bair.berkeley.edu/blog/2026/12/02/fcs2/",
+      "kind": "news",
+      "importance": 0.615,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.5065
+    },
+    {
+      "rank": 3,
+      "headline": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+      "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+      "kind": "news",
+      "importance": 0.615,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.4907
+    },
+    {
+      "rank": 4,
+      "headline": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "kind": "news",
+      "importance": 0.58,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.4528
+    },
+    {
+      "rank": 5,
+      "headline": "Children, AI, and chatbots",
+      "url": "https://news.mit.edu/2026/children-ai-and-chatbots-1201",
+      "kind": "news",
+      "importance": 0.565,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.4265
+    },
+    {
+      "rank": 6,
+      "headline": "The AI Bill You’re Not Watching: How to Manage the Real Operational Cost of AI Agents",
+      "url": "https://www.salesforce.com/blog/computewise/",
+      "kind": "news",
+      "importance": 0.33,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.2057
+    },
+    {
+      "rank": 7,
+      "headline": "A new form of memory helps robots learn complex skills",
+      "url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
+      "kind": "news",
+      "importance": 0.3,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.1915
+    },
+    {
+      "rank": 8,
+      "headline": "Institute unsure AI-assisted mathematician can claim $1m prize",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo?at_medium=RSS&at_campaign=rss",
+      "kind": "news",
+      "importance": 0.635,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.11
+    },
+    {
+      "rank": 9,
+      "headline": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
+      "kind": "news",
+      "importance": 0.155,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.0465
+    },
+    {
+      "rank": 10,
+      "headline": "Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
+      "url": "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/",
+      "kind": "news",
+      "importance": 0.13,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.0215
+    },
+    {
+      "rank": 11,
+      "headline": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
+      "kind": "news",
+      "importance": 0.145,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.0207
+    },
+    {
+      "rank": 12,
+      "headline": "NVIDIA Aerial Sense: Unlocking High-Fidelity Sensing in Cellular Networks",
+      "url": "https://developer.nvidia.com/blog/nvidia-aerial-sense-unlocking-high-fidelity-sensing-in-cellular-networks/",
+      "kind": "news",
+      "importance": 0.1,
+      "official": true,
+      "coverage": 1,
+      "rank_key": -0.0085
+    },
+    {
+      "rank": 13,
+      "headline": "NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents",
+      "url": "https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents/",
+      "kind": "news",
+      "importance": 0.115,
+      "official": true,
+      "coverage": 1,
+      "rank_key": -0.0093
+    },
+    {
+      "rank": 14,
+      "headline": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+      "kind": "news",
+      "importance": 0.095,
+      "official": true,
+      "coverage": 1,
+      "rank_key": -0.0135
+    },
+    {
+      "rank": 15,
+      "headline": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
+      "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+      "kind": "news",
+      "importance": 0.09,
+      "official": true,
+      "coverage": 1,
+      "rank_key": -0.0185
+    },
+    {
+      "rank": 16,
+      "headline": "Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture",
+      "url": "https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture/",
+      "kind": "news",
+      "importance": 0.105,
+      "official": true,
+      "coverage": 1,
+      "rank_key": -0.0235
+    },
+    {
+      "rank": 17,
+      "headline": "Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance",
+      "url": "https://www.securityweek.com/federal-agencies-targeted-in-ai-assisted-attacks-as-cisa-fbi-release-guidance/",
+      "kind": "news",
+      "importance": 0.4,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.1437
+    },
+    {
+      "rank": 18,
+      "headline": "UK’s Hardest AI Hacking Test Doesn’t Survive Its First Round",
+      "url": "https://www.securityweek.com/uks-hardest-ai-hacking-test-doesnt-survive-its-first-round/",
+      "kind": "news",
+      "importance": 0.29,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.255
+    }
+  ],
+  "tries": [
+    {
+      "headline": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "kind": "news",
+      "official": true,
+      "outcome": "verified",
+      "reason": ""
+    }
+  ],
+  "outcome": {
+    "published": "google-deepmind-introduces-cellgemma-for-predicting-cellular-responses",
+    "live": true
+  }
+}
