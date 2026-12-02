@@ -1063,3 +1063,64 @@ def test_a_repair_that_moves_the_lead_off_the_ai_effect_is_never_live(tmp_path, 
         bundle = run(tmp_path, "2026-11-13", live=True, deps=_outage_deps())
     assert "draft: true" in (bundle / "index.md").read_text()
     assert "must lead with its effect on AI" in caplog.text
+
+
+def test_a_low_runware_balance_stops_the_run_before_discovery(tmp_path, monkeypatch):
+    # Nov 30: discovery ran, then ranking failed with thirdPartyInsufficientCredits.
+    from agent.daily import RunStopped
+
+    sent, surveyed = [], []
+    monkeypatch.setattr(
+        "agent.daily.notifier.notify_failure", lambda day, reason, costs, details=(): sent.append(reason)
+    )
+
+    def client(day):
+        surveyed.append(day)
+        return '{"candidates": []}'
+
+    with pytest.raises(RunStopped):
+        run(tmp_path, "2026-09-25", deps=Deps(research_client=client, runware_balance=lambda: 4.5))
+    assert surveyed == []
+    assert sent == [
+        "Runware balance is $4.50, below the $5.00 needed for third-party models: "
+        "top up at https://my.runware.ai/wallet"
+    ]
+
+
+def test_a_sufficient_runware_balance_lets_the_run_continue(tmp_path, monkeypatch):
+    monkeypatch.setattr("agent.daily.notifier.notify_failure", lambda *args, **kwargs: None)
+    with pytest.raises(ValueError, match="No candidates available"):
+        run(
+            tmp_path,
+            "2026-09-25",
+            deps=Deps(research_client=lambda day: '{"candidates": []}', runware_balance=lambda: 5.0),
+        )
+
+
+def test_a_failed_balance_check_does_not_block_the_run(tmp_path, monkeypatch):
+    monkeypatch.setattr("agent.daily.notifier.notify_failure", lambda *args, **kwargs: None)
+
+    def balance():
+        raise TimeoutError("timed out")
+
+    with pytest.raises(ValueError, match="No candidates available"):
+        run(
+            tmp_path, "2026-09-25", deps=Deps(research_client=lambda day: '{"candidates": []}', runware_balance=balance)
+        )
+
+
+def test_an_insufficient_credit_400_is_reported_as_a_top_up(tmp_path, monkeypatch):
+    import urllib.error
+
+    sent = []
+    monkeypatch.setattr(
+        "agent.daily.notifier.notify_failure", lambda day, reason, costs, details=(): sent.append(reason)
+    )
+    msg = "Bad Request (openai:gpt@5.4-mini: thirdPartyInsufficientCredits: requires at least $5 credit)"
+
+    def client(day):
+        raise urllib.error.HTTPError("https://api.runware.ai/v1", 400, msg, {}, None)
+
+    with pytest.raises(urllib.error.HTTPError):
+        run(tmp_path, "2026-09-25", deps=Deps(research_client=client))
+    assert sent[0].startswith("Stopped: Runware account has no credit: top up the Runware balance")

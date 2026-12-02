@@ -33,6 +33,10 @@ _RETRYABLE_STATUS = {429, 500, 502, 503, 504}
 DEFAULT_MODEL = "openai:gpt@5.4-mini"
 FALLBACK_MODEL = "google:gemini@3.1-flash-lite"
 
+# Runware refuses third-party models (OpenAI, Google) below this balance with a
+# 400 thirdPartyInsufficientCredits - observed 30 Nov 2026; its docs don't list it.
+MIN_BALANCE_USD = 5.0
+
 
 def complete(prompt: str, model: str = DEFAULT_MODEL) -> str:
     fallback_model = os.environ.get("WEARY_LLM_FALLBACK_MODEL") or FALLBACK_MODEL
@@ -92,6 +96,20 @@ def _complete_once(prompt: str, model: str) -> str:
     )
     costs.record_text_cost(result.get("cost"))
     return result["text"]
+
+
+def balance() -> float:
+    """The account's current Runware balance, in USD (Runware bills in USD)."""
+    payload = json.dumps(
+        [{"taskType": "accountManagement", "taskUUID": str(uuid.uuid4()), "operation": "getDetails"}]
+    ).encode()
+    raw = _http.post(
+        _ENDPOINT,
+        payload,
+        headers={"Authorization": f"Bearer {os.environ['RUNWARE_API_KEY']}", "Content-Type": "application/json"},
+        timeout=20,
+    )
+    return float(json.loads(raw)["data"][0]["balance"])
 
 
 def _error_detail(error: urllib.error.HTTPError) -> str:
