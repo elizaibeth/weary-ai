@@ -123,3 +123,20 @@ def test_runware_error_reason_is_kept_in_the_raised_error(monkeypatch):
     with pytest.raises(urllib.error.HTTPError) as raised:
         llm.complete("a prompt")
     assert str(raised.value) == f"HTTP Error 400: Bad Request ({llm.DEFAULT_MODEL}: invalidModel: Model not found)"
+
+
+def test_balance_reads_the_account_balance_from_runware(monkeypatch):
+    monkeypatch.setenv("RUNWARE_API_KEY", "test-key")
+    seen = {}
+
+    def fake_post(url, payload, headers, timeout):
+        seen["url"], seen["task"], seen["auth"] = url, json.loads(payload)[0], headers["Authorization"]
+        return json.dumps({"data": [{"taskType": "accountManagement", "balance": 3.21}]}).encode()
+
+    monkeypatch.setattr("agent.services.llm._http.post", fake_post)
+    assert llm.balance() == 3.21
+    assert seen["url"] == "https://api.runware.ai/v1"
+    assert seen["auth"] == "Bearer test-key"
+    assert seen["task"]["taskType"] == "accountManagement"
+    assert seen["task"]["operation"] == "getDetails"
+    assert seen["task"]["taskUUID"]

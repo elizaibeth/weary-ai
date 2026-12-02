@@ -27,7 +27,7 @@ from agent.publishing import archive, illustrator, notifier, publisher
 from agent.research import editions
 from agent.research.candidate import Candidate
 from agent.research.manual import candidate_from_url
-from agent.services import costs
+from agent.services import costs, llm
 from agent.writing import house_style, writer
 
 log = logging.getLogger(__name__)
@@ -53,6 +53,8 @@ def _fatal_reason(error: Exception) -> str | None:
         if error.code in {401, 403}:
             return "Runware rejected the API key: check the RUNWARE_API_KEY secret"
         if error.code == 402:
+            return "Runware account has no credit: top up the Runware balance"
+        if error.code == 400 and "InsufficientCredits" in str(error.msg):
             return "Runware account has no credit: top up the Runware balance"
         if error.code == 400:
             return "Runware rejected the request (often a retired model ID): check the WEARY_*_MODEL variables"
@@ -87,8 +89,30 @@ class Deps:
     paper_survey: Callable[[str], list[Candidate]] | None = None
     # Saturday opinion column, under the same rule as paper_survey.
     opinion_survey: Callable[[str], list[Candidate]] | None = None
+    # Pre-flight Runware balance check, under the same rule as paper_survey.
+    runware_balance: Callable[[], float] | None = None
     # Hosts that refused access during this run; shared by every candidate.
     blocked_hosts: set[str] = field(default_factory=set)
+
+
+def _check_runware_balance(deps: Deps) -> None:
+    """Stop before discovery when Runware would refuse every model call for lack of credit."""
+    real_models = deps.research_client is None and deps.research_recent_client is None and deps.writer_client is None
+    check = deps.runware_balance or (llm.balance if real_models else None)
+    if check is None:
+        return
+    try:
+        balance = check()
+    except Exception as error:
+        # A failed check must not cost the day's edition; the run itself reports real errors.
+        log.warning("Runware balance check failed: %s: %s; continuing", type(error).__name__, error)
+        return
+    log.info("Runware balance: $%.2f", balance)
+    if balance < llm.MIN_BALANCE_USD:
+        raise RunStopped(
+            f"Runware balance is ${balance:.2f}, below the ${llm.MIN_BALANCE_USD:.2f} needed for third-party "
+            "models: top up at https://my.runware.ai/wallet"
+        )
 
 
 PAPER_SERIES = "Research paper of the week"
@@ -324,6 +348,7 @@ def run(
     record = run_log.new_record(day, mode)
     with costs.tracking() as run_costs:
         try:
+            _check_runware_balance(deps)
             bundle = _run(root, day, live, deps, run_costs, recent_window, story_url, record)
             return bundle
         except Exception as error:
