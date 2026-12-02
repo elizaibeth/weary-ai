@@ -1,0 +1,1506 @@
+{
+  "day": "2026-12-01",
+  "mode": "backfill",
+  "started_at": "2026-12-02T09:33:25+00:00",
+  "discovered": [
+    {
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-01T23:45:58+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/"
+    },
+    {
+      "title": "You can now use Claude by talking to your Apple Watch",
+      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-01T23:25:16+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/"
+    },
+    {
+      "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+      "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-01T21:31:12+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/"
+    },
+    {
+      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-01T21:21:29+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
+    },
+    {
+      "title": "There’s a lot of open-source robotics data all of a sudden",
+      "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-01T20:50:04+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/"
+    },
+    {
+      "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+      "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-01T20:16:23+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/"
+    },
+    {
+      "title": "Meta’s Muse Charm is officially on sale",
+      "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-01T20:11:18+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/"
+    },
+    {
+      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+      "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-01T18:59:25+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/"
+    },
+    {
+      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-01T17:45:00+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+    },
+    {
+      "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
+      "url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-01T17:15:52+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/"
+    },
+    {
+      "title": "Google expands its tools for publishers as search traffic dries up",
+      "url": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-01T16:01:24+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/"
+    },
+    {
+      "title": "Huang defends China chip strategy, denies national security violations",
+      "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-01T15:10:22+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/"
+    },
+    {
+      "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
+      "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-01T14:00:00+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/"
+    },
+    {
+      "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+      "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-01T08:30:00+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/"
+    },
+    {
+      "title": "AI rollup startup Aries Global lands $500M in nondilutive funding from General Catalyst",
+      "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-01T08:00:00+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/"
+    },
+    {
+      "title": "Google will allow you to opt out of AI training without losing your search history",
+      "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+      "feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "published": "2026-12-01T22:15:33+00:00",
+      "official": false,
+      "event": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history"
+    },
+    {
+      "title": "Anthropic seemed poised to end privacy — then its research dropped",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+      "feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "published": "2026-12-01T21:07:43+00:00",
+      "official": false,
+      "event": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped"
+    },
+    {
+      "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+      "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+      "feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "published": "2026-12-01T20:45:10+00:00",
+      "official": false,
+      "event": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report"
+    },
+    {
+      "title": "Muse Charm launches this week, and it’s going on sale today",
+      "url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
+      "feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "published": "2026-12-01T17:34:13+00:00",
+      "official": false,
+      "event": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date"
+    },
+    {
+      "title": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
+      "url": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+      "feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "published": "2026-12-01T15:21:28+00:00",
+      "official": false,
+      "event": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress"
+    },
+    {
+      "title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
+      "url": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+      "feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "published": "2026-12-01T14:55:32+00:00",
+      "official": false,
+      "event": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space"
+    },
+    {
+      "title": "Valve cancels indie game showcase amid a deluge of AI slop",
+      "url": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
+      "feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "published": "2026-12-01T11:48:41+00:00",
+      "official": false,
+      "event": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop"
+    },
+    {
+      "title": "Building the next cognitive network",
+      "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+      "feed": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+      "published": "2026-12-01T15:00:00+00:00",
+      "official": false,
+      "event": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/"
+    },
+    {
+      "title": "Securing the enterprise with AI detection and response",
+      "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+      "feed": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+      "published": "2026-12-01T13:00:00+00:00",
+      "official": false,
+      "event": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/"
+    },
+    {
+      "title": "Raising the stakes for enterprise networks with AI modernization",
+      "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+      "feed": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+      "published": "2026-12-01T12:00:00+00:00",
+      "official": false,
+      "event": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/"
+    },
+    {
+      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+      "feed": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+      "published": "2026-12-01T10:25:16+00:00",
+      "official": false,
+      "event": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/"
+    },
+    {
+      "title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
+      "url": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
+      "feed": "https://www.wired.com/feed/tag/ai/latest/rss",
+      "published": "2026-12-01T20:42:45+00:00",
+      "official": false,
+      "event": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/"
+    },
+    {
+      "title": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date",
+      "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
+      "feed": "https://www.wired.com/feed/tag/ai/latest/rss",
+      "published": "2026-12-01T17:35:16+00:00",
+      "official": false,
+      "event": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/"
+    },
+    {
+      "title": "‘Get a Grip!’ David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI",
+      "url": "https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/",
+      "feed": "https://www.wired.com/feed/tag/ai/latest/rss",
+      "published": "2026-12-01T16:08:37+00:00",
+      "official": false,
+      "event": "https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/"
+    },
+    {
+      "title": "YouTube Used AI to Make Your Year-End Recap Extremely Personal",
+      "url": "https://www.wired.com/story/youtube-year-end-recaps-generative-ai/",
+      "feed": "https://www.wired.com/feed/tag/ai/latest/rss",
+      "published": "2026-12-01T14:00:00+00:00",
+      "official": false,
+      "event": "https://www.wired.com/story/youtube-year-end-recaps-generative-ai/"
+    },
+    {
+      "title": "Hunter Schafer and Michelle Yeoh Are Sci-Fi’s New Favorite Duo",
+      "url": "https://www.wired.com/story/hunter-schafer-and-michelle-yeoh-blade-runner-2099/",
+      "feed": "https://www.wired.com/feed/tag/ai/latest/rss",
+      "published": "2026-12-01T11:00:00+00:00",
+      "official": false,
+      "event": "https://www.wired.com/story/hunter-schafer-and-michelle-yeoh-blade-runner-2099/"
+    },
+    {
+      "title": "The Inside Story of How ‘Blade Runner 2099’ Re-Creates One of Sci-Fi’s Most Iconic Worlds",
+      "url": "https://www.wired.com/story/blade-runner-2099-behind-the-scenes/",
+      "feed": "https://www.wired.com/feed/tag/ai/latest/rss",
+      "published": "2026-12-01T11:00:00+00:00",
+      "official": false,
+      "event": "https://www.wired.com/story/blade-runner-2099-behind-the-scenes/"
+    },
+    {
+      "title": "Canada warns some public websites may go offline after AI cyber threats",
+      "url": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
+      "feed": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+      "published": "2026-12-01T19:35:47+00:00",
+      "official": false,
+      "event": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+      "feed": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+      "published": "2026-12-01T08:40:34+00:00",
+      "official": false,
+      "event": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "OpenAI's latest models compromised a network simulation without human help or a built-in flaw",
+      "url": "https://www.theregister.com/security/2026/12/01/openais-latest-models-compromised-a-network-simulation-without-human-help-or-a-built-in-flaw/5313838",
+      "feed": "https://www.theregister.com/security/headlines.atom",
+      "published": "2026-12-01T23:38:28+00:00",
+      "official": false,
+      "event": "https://www.theregister.com/security/2026/12/01/openais-latest-models-compromised-a-network-simulation-without-human-help-or-a-built-in-flaw/5313838"
+    },
+    {
+      "title": "CISA warns of 'numerous' AI attacks on US government, critical infrastructure systems",
+      "url": "https://www.theregister.com/security/2026/12/01/cisa-warns-of-numerous-ai-attacks-on-us-government-critical-infrastructure-systems/5313752",
+      "feed": "https://www.theregister.com/security/headlines.atom",
+      "published": "2026-12-01T19:15:38+00:00",
+      "official": false,
+      "event": "https://www.theregister.com/security/2026/12/01/cisa-warns-of-numerous-ai-attacks-on-us-government-critical-infrastructure-systems/5313752"
+    },
+    {
+      "title": "Canada joins UK, European Commission, 'fesses up to being pwned by AI-enabled attackers",
+      "url": "https://www.theregister.com/security/2026/12/01/canada-joins-uk-european-commission-fesses-up-to-being-pwned-by-ai-enabled-attackers/5313677",
+      "feed": "https://www.theregister.com/security/headlines.atom",
+      "published": "2026-12-01T17:23:00+00:00",
+      "official": false,
+      "event": "https://www.theregister.com/security/2026/12/01/canada-joins-uk-european-commission-fesses-up-to-being-pwned-by-ai-enabled-attackers/5313677"
+    },
+    {
+      "title": "AWS presents a new way to rein in rogue agents",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/01/aws-presents-a-new-way-to-rein-in-rogue-agents/5313531",
+      "feed": "https://www.theregister.com/security/headlines.atom",
+      "published": "2026-12-01T16:30:00+00:00",
+      "official": false,
+      "event": "https://www.theregister.com/ai-and-ml/2026/12/01/aws-presents-a-new-way-to-rein-in-rogue-agents/5313531"
+    },
+    {
+      "title": "Raspberry Pi moves to daily OS images in the name of security",
+      "url": "https://www.theregister.com/security/2026/12/01/raspberry-pi-moves-to-daily-os-images-in-the-name-of-security/5313625",
+      "feed": "https://www.theregister.com/security/headlines.atom",
+      "published": "2026-12-01T14:02:00+00:00",
+      "official": false,
+      "event": "https://www.theregister.com/security/2026/12/01/raspberry-pi-moves-to-daily-os-images-in-the-name-of-security/5313625"
+    },
+    {
+      "title": "UK ministers blame AI-assisted hackers for benefits system meltdown",
+      "url": "https://www.theregister.com/public-sector/2026/12/01/uk-ministers-blame-ai-assisted-hackers-for-benefits-system-meltdown/5313605",
+      "feed": "https://www.theregister.com/security/headlines.atom",
+      "published": "2026-12-01T11:00:00+00:00",
+      "official": false,
+      "event": "https://www.theregister.com/public-sector/2026/12/01/uk-ministers-blame-ai-assisted-hackers-for-benefits-system-meltdown/5313605"
+    },
+    {
+      "title": "Phew! AI hasn’t broken encryption and thrown the world into chaos",
+      "url": "https://www.theregister.com/security/2026/12/01/phew-ai-hasnt-broken-encryption-and-thrown-the-world-into-chaos/5313561",
+      "feed": "https://www.theregister.com/security/headlines.atom",
+      "published": "2026-12-01T04:19:46+00:00",
+      "official": false,
+      "event": "https://www.theregister.com/security/2026/12/01/phew-ai-hasnt-broken-encryption-and-thrown-the-world-into-chaos/5313561"
+    },
+    {
+      "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
+      "url": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-01T21:59:05+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/"
+    },
+    {
+      "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-01T20:35:25+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/"
+    },
+    {
+      "title": "UK probes suspected AI-powered cyberattack on pensions department",
+      "url": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-01T19:59:41+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/"
+    },
+    {
+      "title": "Canada says AI-driven attack breached its export permit system",
+      "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-01T18:07:57+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/"
+    },
+    {
+      "title": "Anthropic cryptography disclosure draws backlash after RSA panic",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-01T17:50:15+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/"
+    },
+    {
+      "title": "Google lets users opt out of AI training on Search activity without disabling Search history",
+      "url": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-01T16:10:33+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/"
+    },
+    {
+      "title": "Why the Service Desk Must Rethink Identity Verification",
+      "url": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-01T15:01:11+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/"
+    },
+    {
+      "title": "Japan's largest power company JERA hacked, operations unaffected",
+      "url": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-01T14:18:36+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/"
+    },
+    {
+      "title": "CISA orders federal agencies to patch HFS servers by Thursday",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-01T13:08:08+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/"
+    },
+    {
+      "title": "Microsoft rolls out Entra ID MFA checks to block automated fraud",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-01T11:56:28+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/"
+    },
+    {
+      "title": "CISA warns of hackers using AI tools to target federal agencies",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-01T10:47:28+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/"
+    },
+    {
+      "title": "Xerox replacing UK printer QR labels after old domain serves porn",
+      "url": "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-01T07:00:00+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/"
+    },
+    {
+      "title": "Canada Spots AI Threats to Government Networks",
+      "url": "https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks",
+      "feed": "https://www.darkreading.com/rss.xml",
+      "published": "2026-12-01T21:33:10+00:00",
+      "official": false,
+      "event": "https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks"
+    },
+    {
+      "title": "ArtexPot Looks to Turn Tables on AI Pen Testing Tool",
+      "url": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool",
+      "feed": "https://www.darkreading.com/rss.xml",
+      "published": "2026-12-01T21:09:18+00:00",
+      "official": false,
+      "event": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool"
+    },
+    {
+      "title": "Pro-Iran Adversary Builds Attack Platform to Target US Water Systems",
+      "url": "https://www.darkreading.com/threat-intelligence/iran-adversary-attack-us-water-systems",
+      "feed": "https://www.darkreading.com/rss.xml",
+      "published": "2026-12-01T15:42:30+00:00",
+      "official": false,
+      "event": "https://www.darkreading.com/threat-intelligence/iran-adversary-attack-us-water-systems"
+    },
+    {
+      "title": "easyDNS Data Breach Impacts Customer Information",
+      "url": "https://www.securityweek.com/easydns-data-breach-impacts-customer-information/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-01T13:37:38+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/easydns-data-breach-impacts-customer-information/"
+    },
+    {
+      "title": "Typo3 CMS Vulnerability Exploited in Attacks",
+      "url": "https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-01T13:27:50+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/"
+    },
+    {
+      "title": "Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC",
+      "url": "https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-01T13:17:08+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc/"
+    },
+    {
+      "title": "React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation",
+      "url": "https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-01T11:22:16+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/"
+    },
+    {
+      "title": "Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline",
+      "url": "https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-01T11:11:46+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/"
+    },
+    {
+      "title": "Critical WordPress WP Rocket Vulnerability Exploited Days After Patching",
+      "url": "https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-01T10:59:57+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/"
+    },
+    {
+      "title": "Hackers Exfiltrate Data From Japanese Power Giant JERA",
+      "url": "https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-01T09:01:01+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera/"
+    },
+    {
+      "title": "Anthropic Delays the Training of Its Latest AI Model Over Safety Concerns",
+      "url": "https://www.securityweek.com/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-01T06:56:20+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/"
+    },
+    {
+      "title": "Russia’s VK sneaks back onto App Store disguised as an app for dog owners",
+      "url": "https://therecord.media/vkontakte-sneaks-back-onto-app-store-dog-owner-app",
+      "feed": "https://therecord.media/feed",
+      "published": "2026-12-01T19:30:00+00:00",
+      "official": false,
+      "event": "https://therecord.media/vkontakte-sneaks-back-onto-app-store-dog-owner-app"
+    },
+    {
+      "title": "Italian security firm fined for alleged secret tracking of workers’ geolocations",
+      "url": "https://therecord.media/securitalia-italy-security-company-fined-tracking-workers",
+      "feed": "https://therecord.media/feed",
+      "published": "2026-12-01T19:25:00+00:00",
+      "official": false,
+      "event": "https://therecord.media/securitalia-italy-security-company-fined-tracking-workers"
+    },
+    {
+      "title": "Government systems in Illinois, Alabama taken down after cybersecurity incidents",
+      "url": "https://therecord.media/cyberattacks-at-cook-county-circuit-court-alabama-pension-site",
+      "feed": "https://therecord.media/feed",
+      "published": "2026-12-01T18:39:00+00:00",
+      "official": false,
+      "event": "https://therecord.media/cyberattacks-at-cook-county-circuit-court-alabama-pension-site"
+    },
+    {
+      "title": "Tech startup founders get FBI warning about emerging crypto theft scam",
+      "url": "https://therecord.media/tech-startup-founders-crypto-scam-fbi-warning",
+      "feed": "https://therecord.media/feed",
+      "published": "2026-12-01T18:09:00+00:00",
+      "official": false,
+      "event": "https://therecord.media/tech-startup-founders-crypto-scam-fbi-warning"
+    },
+    {
+      "title": "CISA responding to ‘numerous’ AI attacks on federal, state agencies",
+      "url": "https://therecord.media/cisa-says-numerous-attacks-on-govs-artex-cairn-aofs",
+      "feed": "https://therecord.media/feed",
+      "published": "2026-12-01T16:59:00+00:00",
+      "official": false,
+      "event": "https://therecord.media/cisa-says-numerous-attacks-on-govs-artex-cairn-aofs"
+    },
+    {
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "feed": "https://deepmind.google/blog/rss.xml",
+      "published": "2026-12-01T17:01:46+00:00",
+      "official": true,
+      "event": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
+    },
+    {
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "feed": "https://deepmind.google/blog/rss.xml",
+      "published": "2026-12-01T16:58:29+00:00",
+      "official": true,
+      "event": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
+    },
+    {
+      "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
+      "feed": "https://blogs.nvidia.com/feed/",
+      "published": "2026-12-01T23:13:57+00:00",
+      "official": true,
+      "event": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/"
+    },
+    {
+      "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
+      "feed": "https://blogs.nvidia.com/feed/",
+      "published": "2026-12-01T22:23:50+00:00",
+      "official": true,
+      "event": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/"
+    },
+    {
+      "title": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
+      "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+      "feed": "https://blogs.nvidia.com/feed/",
+      "published": "2026-12-01T22:12:59+00:00",
+      "official": true,
+      "event": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/"
+    },
+    {
+      "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+      "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+      "feed": "https://blogs.nvidia.com/feed/",
+      "published": "2026-12-01T18:00:22+00:00",
+      "official": true,
+      "event": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/"
+    },
+    {
+      "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
+      "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
+      "feed": "https://blogs.nvidia.com/feed/",
+      "published": "2026-12-01T10:00:52+00:00",
+      "official": true,
+      "event": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/"
+    },
+    {
+      "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
+      "url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
+      "feed": "https://blogs.nvidia.com/feed/",
+      "published": "2026-12-01T10:00:47+00:00",
+      "official": true,
+      "event": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/"
+    },
+    {
+      "title": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
+      "url": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/",
+      "feed": "https://blogs.nvidia.com/feed/",
+      "published": "2026-12-01T10:00:31+00:00",
+      "official": true,
+      "event": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/"
+    },
+    {
+      "title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
+      "url": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
+      "feed": "https://blogs.nvidia.com/feed/",
+      "published": "2026-12-01T10:00:26+00:00",
+      "official": true,
+      "event": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/"
+    },
+    {
+      "title": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
+      "url": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/",
+      "feed": "https://blogs.nvidia.com/feed/",
+      "published": "2026-12-01T10:00:08+00:00",
+      "official": true,
+      "event": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/"
+    },
+    {
+      "title": "America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers",
+      "url": "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/",
+      "feed": "https://blogs.nvidia.com/feed/",
+      "published": "2026-12-01T10:00:05+00:00",
+      "official": true,
+      "event": "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/"
+    },
+    {
+      "title": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
+      "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/",
+      "feed": "https://blogs.nvidia.com/feed/",
+      "published": "2026-12-01T10:00:04+00:00",
+      "official": true,
+      "event": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/"
+    },
+    {
+      "title": "NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction",
+      "url": "https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction/",
+      "feed": "https://blogs.nvidia.com/feed/",
+      "published": "2026-12-01T10:00:02+00:00",
+      "official": true,
+      "event": "https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction/"
+    },
+    {
+      "title": "NVIDIA Local AI Systems Give America Private, Secure Access to Open Source Models, Agents and Operating Systems Running on Device",
+      "url": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/",
+      "feed": "https://blogs.nvidia.com/feed/",
+      "published": "2026-12-01T10:00:02+00:00",
+      "official": true,
+      "event": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/"
+    },
+    {
+      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "url": "https://allenai.org/blog/dr-tulu2",
+      "feed": "https://allenai.org/rss.xml",
+      "published": "2026-12-01T08:00:00+00:00",
+      "official": true,
+      "event": "https://allenai.org/blog/dr-tulu2"
+    },
+    {
+      "title": "The AI Bill You’re Not Watching: How to Manage the Real Operational Cost of AI Agents",
+      "url": "https://www.salesforce.com/blog/computewise/",
+      "feed": "https://www.salesforce.com/blog/category/ai-research/feed/",
+      "published": "2026-12-01T18:16:48+00:00",
+      "official": true,
+      "event": "https://www.salesforce.com/blog/computewise/"
+    },
+    {
+      "title": "Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
+      "url": "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/",
+      "feed": "https://developer.nvidia.com/blog/feed/",
+      "published": "2026-12-01T19:58:05+00:00",
+      "official": true,
+      "event": "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/"
+    },
+    {
+      "title": "NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents",
+      "url": "https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents/",
+      "feed": "https://developer.nvidia.com/blog/feed/",
+      "published": "2026-12-01T19:40:00+00:00",
+      "official": true,
+      "event": "https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents/"
+    },
+    {
+      "title": "NVIDIA Aerial Sense: Unlocking High-Fidelity Sensing in Cellular Networks",
+      "url": "https://developer.nvidia.com/blog/nvidia-aerial-sense-unlocking-high-fidelity-sensing-in-cellular-networks/",
+      "feed": "https://developer.nvidia.com/blog/feed/",
+      "published": "2026-12-01T19:00:00+00:00",
+      "official": true,
+      "event": "https://developer.nvidia.com/blog/nvidia-aerial-sense-unlocking-high-fidelity-sensing-in-cellular-networks/"
+    },
+    {
+      "title": "Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture",
+      "url": "https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture/",
+      "feed": "https://developer.nvidia.com/blog/feed/",
+      "published": "2026-12-01T19:00:00+00:00",
+      "official": true,
+      "event": "https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture/"
+    },
+    {
+      "title": "Designing Custom Evaluation Metrics in ADK for NL2SQL Data Agents",
+      "url": "https://cloud.google.com/blog/topics/developers-practitioners/designing-custom-evaluation-metrics-in-adk-for-nl2sql-data-agents/",
+      "feed": "https://cloudblog.withgoogle.com/products/ai-machine-learning/rss/",
+      "published": "2026-12-01T03:44:00+00:00",
+      "official": true,
+      "event": "https://cloud.google.com/blog/topics/developers-practitioners/designing-custom-evaluation-metrics-in-adk-for-nl2sql-data-agents/"
+    },
+    {
+      "title": "Children, AI, and chatbots",
+      "url": "https://news.mit.edu/2026/children-ai-and-chatbots-1201",
+      "feed": "https://news.mit.edu/rss/topic/artificial-intelligence2",
+      "published": "2026-12-01T22:00:00+00:00",
+      "official": true,
+      "event": "https://news.mit.edu/2026/children-ai-and-chatbots-1201"
+    },
+    {
+      "title": "A new form of memory helps robots learn complex skills",
+      "url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
+      "feed": "https://news.mit.edu/rss/topic/artificial-intelligence2",
+      "published": "2026-12-01T21:35:00+00:00",
+      "official": true,
+      "event": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201"
+    },
+    {
+      "title": "A major step change in AI's offensive cyber capability demands a response",
+      "url": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
+      "feed": "https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml",
+      "published": "2026-12-01T12:00:00+00:00",
+      "official": true,
+      "event": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response"
+    },
+    {
+      "title": "NCSC statement on recent post-quantum cryptography research",
+      "url": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
+      "feed": "https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml",
+      "published": "2026-12-01T12:00:00+00:00",
+      "official": true,
+      "event": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research"
+    }
+  ],
+  "passes": [
+    {
+      "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/": 0.69,
+      "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/": 0.74,
+      "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/": 0.81,
+      "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/": 0.56,
+      "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/": 0.58,
+      "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/": 0.63,
+      "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/": 0.77,
+      "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/": 0.52,
+      "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/": 0.46,
+      "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/": 0.34,
+      "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/": 0.38,
+      "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/": 0.44,
+      "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history": 0.7,
+      "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped": 0.49,
+      "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report": 0.78,
+      "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date": 0.55,
+      "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress": 0.72,
+      "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space": 0.76,
+      "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/": 0.4,
+      "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/": 0.64,
+      "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/": 0.48,
+      "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/": 0.75,
+      "https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/": 0.31,
+      "https://www.wired.com/story/youtube-year-end-recaps-generative-ai/": 0.42,
+      "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss": 0.67,
+      "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss": 0.59,
+      "https://www.theregister.com/security/2026/12/01/openais-latest-models-compromised-a-network-simulation-without-human-help-or-a-built-in-flaw/5313838": 0.79,
+      "https://www.theregister.com/security/2026/12/01/cisa-warns-of-numerous-ai-attacks-on-us-government-critical-infrastructure-systems/5313752": 0.92,
+      "https://www.theregister.com/security/2026/12/01/canada-joins-uk-european-commission-fesses-up-to-being-pwned-by-ai-enabled-attackers/5313677": 0.83,
+      "https://www.theregister.com/ai-and-ml/2026/12/01/aws-presents-a-new-way-to-rein-in-rogue-agents/5313531": 0.51,
+      "https://www.theregister.com/public-sector/2026/12/01/uk-ministers-blame-ai-assisted-hackers-for-benefits-system-meltdown/5313605": 0.68,
+      "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/": 0.57,
+      "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/": 0.73,
+      "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/": 0.74,
+      "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/": 0.84,
+      "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/": 0.66,
+      "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/": 0.46,
+      "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/": 0.9,
+      "https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks": 0.62,
+      "https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc/": 0.7,
+      "https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/": 0.86,
+      "https://www.securityweek.com/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/": 0.61,
+      "https://therecord.media/cisa-says-numerous-attacks-on-govs-artex-cairn-aofs": 0.91,
+      "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/": 0.58,
+      "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/": 0.45,
+      "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/": 0.39,
+      "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/": 0.72,
+      "https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents/": 0.6,
+      "https://news.mit.edu/2026/children-ai-and-chatbots-1201": 0.33,
+      "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response": 0.9
+    },
+    {
+      "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research": 0.74,
+      "https://allenai.org/blog/dr-tulu2": 0.62,
+      "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/": 0.71,
+      "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/": 0.67,
+      "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/": 0.88,
+      "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped": 0.38,
+      "https://www.wired.com/story/youtube-year-end-recaps-generative-ai/": 0.58,
+      "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history": 0.67,
+      "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/": 0.55,
+      "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/": 0.61,
+      "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/": 0.44,
+      "https://therecord.media/cisa-says-numerous-attacks-on-govs-artex-cairn-aofs": 0.9,
+      "https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture/": 0.36,
+      "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/": 0.33,
+      "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss": 0.82,
+      "https://blogs.nvidia.com/blog/open-model-risk-management-framework/": 0.49,
+      "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/": 0.35,
+      "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response": 0.84,
+      "https://www.securityweek.com/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/": 0.77,
+      "https://www.theregister.com/ai-and-ml/2026/12/01/aws-presents-a-new-way-to-rein-in-rogue-agents/5313531": 0.54,
+      "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/": 0.72,
+      "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/": 0.46,
+      "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report": 0.74,
+      "https://www.theregister.com/security/2026/12/01/openais-latest-models-compromised-a-network-simulation-without-human-help-or-a-built-in-flaw/5313838": 0.83,
+      "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss": 0.79,
+      "https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc/": 0.83,
+      "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/": 0.8,
+      "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/": 0.34,
+      "https://blogs.nvidia.com/blog/geonemo-open-toolkit/": 0.39,
+      "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201": 0.52,
+      "https://news.mit.edu/2026/children-ai-and-chatbots-1201": 0.4,
+      "https://developer.nvidia.com/blog/nvidia-aerial-sense-unlocking-high-fidelity-sensing-in-cellular-networks/": 0.28,
+      "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/": 0.29,
+      "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/": 0.63,
+      "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/": 0.31,
+      "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/": 0.66
+    }
+  ],
+  "second_look": [],
+  "ranking": [
+    {
+      "rank": 1,
+      "headline": "A major step change in AI's offensive cyber capability demands a response",
+      "url": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
+      "kind": "news",
+      "importance": 0.87,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.7411
+    },
+    {
+      "rank": 2,
+      "headline": "Canada says AI-driven attack breached its export permit system",
+      "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+      "kind": "news",
+      "importance": 1.22,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.695
+    },
+    {
+      "rank": 3,
+      "headline": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+      "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+      "kind": "news",
+      "importance": 0.675,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.5503
+    },
+    {
+      "rank": 4,
+      "headline": "CISA responding to ‘numerous’ AI attacks on federal, state agencies",
+      "url": "https://therecord.media/cisa-says-numerous-attacks-on-govs-artex-cairn-aofs",
+      "kind": "news",
+      "importance": 0.905,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.3586
+    },
+    {
+      "rank": 5,
+      "headline": "CISA warns of hackers using AI tools to target federal agencies",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
+      "kind": "news",
+      "importance": 0.89,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.3221
+    },
+    {
+      "rank": 6,
+      "headline": "OpenAI's latest models compromised a network simulation without human help or a built-in flaw",
+      "url": "https://www.theregister.com/security/2026/12/01/openais-latest-models-compromised-a-network-simulation-without-human-help-or-a-built-in-flaw/5313838",
+      "kind": "news",
+      "importance": 0.81,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.285
+    },
+    {
+      "rank": 7,
+      "headline": "Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC",
+      "url": "https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc/",
+      "kind": "news",
+      "importance": 0.765,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.24
+    },
+    {
+      "rank": 8,
+      "headline": "NCSC statement on recent post-quantum cryptography research",
+      "url": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
+      "kind": "news",
+      "importance": 0.37,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.2397
+    },
+    {
+      "rank": 9,
+      "headline": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
+      "kind": "news",
+      "importance": 0.34,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.2311
+    },
+    {
+      "rank": 10,
+      "headline": "Children, AI, and chatbots",
+      "url": "https://news.mit.edu/2026/children-ai-and-chatbots-1201",
+      "kind": "news",
+      "importance": 0.365,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.2261
+    },
+    {
+      "rank": 11,
+      "headline": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "kind": "news",
+      "importance": 0.745,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.22
+    },
+    {
+      "rank": 12,
+      "headline": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+      "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+      "kind": "news",
+      "importance": 0.76,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.2136
+    },
+    {
+      "rank": 13,
+      "headline": "Canada warns some public websites may go offline after AI cyber threats",
+      "url": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
+      "kind": "news",
+      "importance": 0.745,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.2012
+    },
+    {
+      "rank": 14,
+      "headline": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "url": "https://allenai.org/blog/dr-tulu2",
+      "kind": "news",
+      "importance": 0.31,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.1844
+    },
+    {
+      "rank": 15,
+      "headline": "NVIDIA Local AI Systems Give America Private, Secure Access to Open Source Models, Agents and Operating Systems Running on Device",
+      "url": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/",
+      "kind": "news",
+      "importance": 0.305,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.1841
+    },
+    {
+      "rank": 16,
+      "headline": "NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents",
+      "url": "https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents/",
+      "kind": "news",
+      "importance": 0.3,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.1753
+    },
+    {
+      "rank": 17,
+      "headline": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
+      "kind": "news",
+      "importance": 0.695,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.17
+    },
+    {
+      "rank": 18,
+      "headline": "Anthropic Delays the Training of Its Latest AI Model Over Safety Concerns",
+      "url": "https://www.securityweek.com/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/",
+      "kind": "news",
+      "importance": 0.69,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.165
+    },
+    {
+      "rank": 19,
+      "headline": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "kind": "news",
+      "importance": 0.29,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.1623
+    },
+    {
+      "rank": 20,
+      "headline": "A new form of memory helps robots learn complex skills",
+      "url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
+      "kind": "news",
+      "importance": 0.26,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.1511
+    },
+    {
+      "rank": 21,
+      "headline": "Google will allow you to opt out of AI training without losing your search history",
+      "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+      "kind": "news",
+      "importance": 0.685,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.1442
+    },
+    {
+      "rank": 22,
+      "headline": "Anthropic says it has found theoretical weaknesses in encryption technology",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+      "kind": "news",
+      "importance": 0.69,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.1436
+    },
+    {
+      "rank": 23,
+      "headline": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
+      "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/",
+      "kind": "news",
+      "importance": 0.245,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.1361
+    },
+    {
+      "rank": 24,
+      "headline": "Google lets users opt out of AI training on Search activity without disabling Search history",
+      "url": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
+      "kind": "news",
+      "importance": 0.665,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.1242
+    },
+    {
+      "rank": 25,
+      "headline": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "kind": "news",
+      "importance": 0.225,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.0973
+    },
+    {
+      "rank": 26,
+      "headline": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
+      "kind": "news",
+      "importance": 0.22,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.0953
+    },
+    {
+      "rank": 27,
+      "headline": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
+      "url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
+      "kind": "news",
+      "importance": 0.615,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.09
+    },
+    {
+      "rank": 28,
+      "headline": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
+      "url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
+      "kind": "news",
+      "importance": 0.195,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.0718
+    },
+    {
+      "rank": 29,
+      "headline": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
+      "url": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/",
+      "kind": "news",
+      "importance": 0.17,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.0611
+    },
+    {
+      "rank": 30,
+      "headline": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
+      "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+      "kind": "news",
+      "importance": 0.165,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.0561
+    },
+    {
+      "rank": 31,
+      "headline": "Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture",
+      "url": "https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture/",
+      "kind": "news",
+      "importance": 0.18,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.0511
+    },
+    {
+      "rank": 32,
+      "headline": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
+      "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
+      "kind": "news",
+      "importance": 0.175,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.0473
+    },
+    {
+      "rank": 33,
+      "headline": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
+      "url": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/",
+      "kind": "news",
+      "importance": 0.155,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.0461
+    },
+    {
+      "rank": 34,
+      "headline": "NVIDIA Aerial Sense: Unlocking High-Fidelity Sensing in Cellular Networks",
+      "url": "https://developer.nvidia.com/blog/nvidia-aerial-sense-unlocking-high-fidelity-sensing-in-cellular-networks/",
+      "kind": "news",
+      "importance": 0.14,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.0311
+    },
+    {
+      "rank": 35,
+      "headline": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+      "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+      "kind": "news",
+      "importance": 0.545,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.0042
+    },
+    {
+      "rank": 36,
+      "headline": "AWS presents a new way to rein in rogue agents",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/01/aws-presents-a-new-way-to-rein-in-rogue-agents/5313531",
+      "kind": "news",
+      "importance": 0.525,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.0214
+    },
+    {
+      "rank": 37,
+      "headline": "YouTube Used AI to Make Your Year-End Recap Extremely Personal",
+      "url": "https://www.wired.com/story/youtube-year-end-recaps-generative-ai/",
+      "kind": "news",
+      "importance": 0.5,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.025
+    },
+    {
+      "rank": 38,
+      "headline": "AI rollup startup Aries Global lands $500M in nondilutive funding from General Catalyst",
+      "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+      "kind": "news",
+      "importance": 0.495,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.03
+    },
+    {
+      "rank": 39,
+      "headline": "CISA warns of 'numerous' AI attacks on US government, critical infrastructure systems",
+      "url": "https://www.theregister.com/security/2026/12/01/cisa-warns-of-numerous-ai-attacks-on-us-government-critical-infrastructure-systems/5313752",
+      "kind": "news",
+      "importance": 0.46,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.085
+    },
+    {
+      "rank": 40,
+      "headline": "Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline",
+      "url": "https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/",
+      "kind": "news",
+      "importance": 0.43,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.095
+    },
+    {
+      "rank": 41,
+      "headline": "Anthropic seemed poised to end privacy — then its research dropped",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+      "kind": "news",
+      "importance": 0.435,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.1088
+    },
+    {
+      "rank": 42,
+      "headline": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+      "kind": "news",
+      "importance": 0.405,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.12
+    },
+    {
+      "rank": 43,
+      "headline": "Canada joins UK, European Commission, 'fesses up to being pwned by AI-enabled attackers",
+      "url": "https://www.theregister.com/security/2026/12/01/canada-joins-uk-european-commission-fesses-up-to-being-pwned-by-ai-enabled-attackers/5313677",
+      "kind": "news",
+      "importance": 0.415,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.1288
+    },
+    {
+      "rank": 44,
+      "headline": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
+      "url": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+      "kind": "news",
+      "importance": 0.38,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.145
+    },
+    {
+      "rank": 45,
+      "headline": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date",
+      "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
+      "kind": "news",
+      "importance": 0.375,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.15
+    },
+    {
+      "rank": 46,
+      "headline": "SpaceX is planning to launch $19 billion of chips into space every year",
+      "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+      "kind": "news",
+      "importance": 0.37,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.155
+    },
+    {
+      "rank": 47,
+      "headline": "UK probes suspected AI-powered cyberattack on pensions department",
+      "url": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
+      "kind": "news",
+      "importance": 0.37,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.155
+    },
+    {
+      "rank": 48,
+      "headline": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
+      "url": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+      "kind": "news",
+      "importance": 0.36,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.165
+    },
+    {
+      "rank": 49,
+      "headline": "You can now use Claude by talking to your Apple Watch",
+      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+      "kind": "news",
+      "importance": 0.345,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.18
+    },
+    {
+      "rank": 50,
+      "headline": "UK ministers blame AI-assisted hackers for benefits system meltdown",
+      "url": "https://www.theregister.com/public-sector/2026/12/01/uk-ministers-blame-ai-assisted-hackers-for-benefits-system-meltdown/5313605",
+      "kind": "news",
+      "importance": 0.34,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.185
+    },
+    {
+      "rank": 51,
+      "headline": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+      "kind": "news",
+      "importance": 0.32,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.205
+    },
+    {
+      "rank": 52,
+      "headline": "Canada Spots AI Threats to Government Networks",
+      "url": "https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks",
+      "kind": "news",
+      "importance": 0.31,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.215
+    },
+    {
+      "rank": 53,
+      "headline": "Meta’s Muse Charm is officially on sale",
+      "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+      "kind": "news",
+      "importance": 0.29,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.235
+    },
+    {
+      "rank": 54,
+      "headline": "Docker Sandboxes bug could leak AI API keys via malicious updates",
+      "url": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
+      "kind": "news",
+      "importance": 0.285,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.24
+    },
+    {
+      "rank": 55,
+      "headline": "There’s a lot of open-source robotics data all of a sudden",
+      "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+      "kind": "news",
+      "importance": 0.28,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.245
+    },
+    {
+      "rank": 56,
+      "headline": "Muse Charm launches this week, and it’s going on sale today",
+      "url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
+      "kind": "news",
+      "importance": 0.275,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.25
+    },
+    {
+      "rank": 57,
+      "headline": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
+      "url": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
+      "kind": "news",
+      "importance": 0.24,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.285
+    },
+    {
+      "rank": 58,
+      "headline": "Microsoft rolls out Entra ID MFA checks to block automated fraud",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
+      "kind": "news",
+      "importance": 0.23,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.295
+    },
+    {
+      "rank": 59,
+      "headline": "Google expands its tools for publishers as search traffic dries up",
+      "url": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
+      "kind": "news",
+      "importance": 0.23,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.3164
+    },
+    {
+      "rank": 60,
+      "headline": "Building the next cognitive network",
+      "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+      "kind": "news",
+      "importance": 0.2,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.325
+    },
+    {
+      "rank": 61,
+      "headline": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+      "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+      "kind": "news",
+      "importance": 0.19,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.335
+    },
+    {
+      "rank": 62,
+      "headline": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
+      "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
+      "kind": "news",
+      "importance": 0.17,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.355
+    },
+    {
+      "rank": 63,
+      "headline": "‘Get a Grip!’ David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI",
+      "url": "https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/",
+      "kind": "news",
+      "importance": 0.155,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.37
+    }
+  ],
+  "tries": [
+    {
+      "headline": "A major step change in AI's offensive cyber capability demands a response",
+      "url": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
+      "kind": "news",
+      "official": true,
+      "outcome": "verified",
+      "reason": ""
+    }
+  ],
+  "outcome": {
+    "published": "uk-cyber-agency-says-frontier-ai-has-sharply-raised-offensive-capability",
+    "live": true
+  }
+}
