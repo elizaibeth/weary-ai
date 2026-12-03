@@ -1,0 +1,598 @@
+{
+  "day": "2026-12-03",
+  "mode": "live",
+  "started_at": "2026-12-03T15:50:17+00:00",
+  "discovered": [
+    {
+      "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+      "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-03T15:48:02+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/"
+    },
+    {
+      "title": "Dew’s new web browser is an Arc alternative with AI agents",
+      "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-03T15:17:42+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/"
+    },
+    {
+      "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+      "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-03T14:20:33+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/"
+    },
+    {
+      "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
+      "url": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
+      "feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "published": "2026-12-03T15:16:24+00:00",
+      "official": false,
+      "event": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security"
+    },
+    {
+      "title": "The head of Zocdoc is preparing for a world without websites",
+      "url": "https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps",
+      "feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "published": "2026-12-03T15:00:00+00:00",
+      "official": false,
+      "event": "https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps"
+    },
+    {
+      "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+      "feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "published": "2026-12-03T10:28:30+00:00",
+      "official": false,
+      "event": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement"
+    },
+    {
+      "title": "Rethinking governance for AI at scale",
+      "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+      "feed": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+      "published": "2026-12-03T14:00:00+00:00",
+      "official": false,
+      "event": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/"
+    },
+    {
+      "title": "Building for two complementary modes of AI work",
+      "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+      "feed": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+      "published": "2026-12-03T14:00:00+00:00",
+      "official": false,
+      "event": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/"
+    },
+    {
+      "title": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
+      "url": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/",
+      "feed": "https://www.wired.com/feed/tag/ai/latest/rss",
+      "published": "2026-12-03T14:00:00+00:00",
+      "official": false,
+      "event": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/"
+    },
+    {
+      "title": "The Jensen Huang Scandal Has Only Gotten Worse",
+      "url": "https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/",
+      "feed": "https://www.wired.com/feed/tag/ai/latest/rss",
+      "published": "2026-12-03T10:00:00+00:00",
+      "official": false,
+      "event": "https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/"
+    },
+    {
+      "title": "Tech companies issue urgent call for advanced security over AI threat",
+      "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+      "feed": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+      "published": "2026-12-03T14:55:41+00:00",
+      "official": false,
+      "event": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "UK tells public services to stop paying the ransomware racket",
+      "url": "https://www.theregister.com/security/2026/12/03/uk-tells-public-services-to-stop-paying-the-ransomware-racket/5314266",
+      "feed": "https://www.theregister.com/security/headlines.atom",
+      "published": "2026-12-03T14:44:00+00:00",
+      "official": false,
+      "event": "https://www.theregister.com/security/2026/12/03/uk-tells-public-services-to-stop-paying-the-ransomware-racket/5314266"
+    },
+    {
+      "title": "Foxconn confirms cyberattack as extortion crew demands $15M",
+      "url": "https://www.theregister.com/cyber-crime/2026/12/03/foxconn-confirms-cyberattack-as-extortion-crew-demands-15m/5314238",
+      "feed": "https://www.theregister.com/security/headlines.atom",
+      "published": "2026-12-03T14:01:00+00:00",
+      "official": false,
+      "event": "https://www.theregister.com/cyber-crime/2026/12/03/foxconn-confirms-cyberattack-as-extortion-crew-demands-15m/5314238"
+    },
+    {
+      "title": "IT guy emailed passwords to his wife, who promptly lost them in a phishing attack",
+      "url": "https://www.theregister.com/security/2026/12/03/it-guy-emailed-passwords-to-his-wife-who-promptly-lost-them-in-a-phishing-attack/5314101",
+      "feed": "https://www.theregister.com/security/headlines.atom",
+      "published": "2026-12-03T10:30:00+00:00",
+      "official": false,
+      "event": "https://www.theregister.com/security/2026/12/03/it-guy-emailed-passwords-to-his-wife-who-promptly-lost-them-in-a-phishing-attack/5314101"
+    },
+    {
+      "title": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
+      "url": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-03T15:01:11+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/"
+    },
+    {
+      "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
+      "url": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-03T14:14:17+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/"
+    },
+    {
+      "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
+      "url": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-03T13:30:00+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/"
+    },
+    {
+      "title": "UK announces ransomware payment ban for public sector orgs",
+      "url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-03T11:33:14+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/"
+    },
+    {
+      "title": "Microsoft: November Windows updates break Autodesk cloud sync",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-03T10:20:08+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/"
+    },
+    {
+      "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-03T09:08:34+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/"
+    },
+    {
+      "title": "Microsoft: Recent Windows updates cause boot issues on some PCs",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-03T07:25:58+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/"
+    },
+    {
+      "title": "Cyberattacks on Ghanaian Banks Spark Fears of 'AI Swarms'",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms",
+      "feed": "https://www.darkreading.com/rss.xml",
+      "published": "2026-12-03T09:00:00+00:00",
+      "official": false,
+      "event": "https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms"
+    },
+    {
+      "title": "Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography",
+      "url": "https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-03T13:51:00+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/"
+    },
+    {
+      "title": "CISO Conversations: Pascal Andrei – Why Airbus Has a CSO and Not a CISO",
+      "url": "https://www.securityweek.com/ciso-conversations-pascal-andrei-why-airbus-has-a-cso-and-not-a-ciso/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-03T12:23:15+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/ciso-conversations-pascal-andrei-why-airbus-has-a-cso-and-not-a-ciso/"
+    },
+    {
+      "title": "Django Patches ‘Django4Shell’ Flaw Leading to RCE",
+      "url": "https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-03T12:13:50+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/"
+    },
+    {
+      "title": "Accenture Responds to INC Ransomware Group’s Data Theft Claims",
+      "url": "https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-03T12:01:49+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/"
+    },
+    {
+      "title": "HPE Patches Critical Flaws in Central On-Premises Platform",
+      "url": "https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-03T10:54:19+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/"
+    },
+    {
+      "title": "Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections",
+      "url": "https://www.securityweek.com/androids-december-2026-updates-patch-vulnerabilities-improve-protections/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-03T10:32:11+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/androids-december-2026-updates-patch-vulnerabilities-improve-protections/"
+    },
+    {
+      "title": "Aikido Security’s Valuation Climbs to $4B With $370M Funding Round",
+      "url": "https://www.securityweek.com/aikido-securitys-valuation-climbs-to-4b-with-370m-funding-round/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-03T09:29:48+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/aikido-securitys-valuation-climbs-to-4b-with-370m-funding-round/"
+    },
+    {
+      "title": "UK cyber agency confirms new encryption threat, separate from Anthropic research",
+      "url": "https://therecord.media/uk-cryptography-cyber-encryption",
+      "feed": "https://therecord.media/feed",
+      "published": "2026-12-03T15:15:00+00:00",
+      "official": false,
+      "event": "https://therecord.media/uk-cryptography-cyber-encryption"
+    },
+    {
+      "title": "UK moves forward on ransomware ban, waters down reporting requirements",
+      "url": "https://therecord.media/ransomware-united-kingdom-ban",
+      "feed": "https://therecord.media/feed",
+      "published": "2026-12-03T13:30:00+00:00",
+      "official": false,
+      "event": "https://therecord.media/ransomware-united-kingdom-ban"
+    },
+    {
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "feed": "https://www.anthropic.com/news",
+      "published": "2026-12-02T23:59:59+00:00",
+      "official": true,
+      "event": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+    },
+    {
+      "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
+      "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
+      "feed": "https://blogs.nvidia.com/feed/",
+      "published": "2026-12-02T21:58:18+00:00",
+      "official": true,
+      "event": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/"
+    },
+    {
+      "title": "HyperTransport: Amortized Conditioning of T2I Generative Models",
+      "url": "https://machinelearning.apple.com/research/hypertransport-amortized-conditioning",
+      "feed": "https://machinelearning.apple.com/rss.xml",
+      "published": "2026-12-03T00:00:00+00:00",
+      "official": true,
+      "event": "https://machinelearning.apple.com/research/hypertransport-amortized-conditioning"
+    },
+    {
+      "title": "Enable Reasoning-Based Robotic Navigation with NVIDIA Alpamayo",
+      "url": "https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo/",
+      "feed": "https://developer.nvidia.com/blog/feed/",
+      "published": "2026-12-03T15:00:00+00:00",
+      "official": true,
+      "event": "https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo/"
+    },
+    {
+      "title": "Boost Protein Expression and Predict Variant Effects with CodonFM 5B",
+      "url": "https://developer.nvidia.com/blog/boost-protein-expression-and-predict-variant-effects-with-codonfm-5b/",
+      "feed": "https://developer.nvidia.com/blog/feed/",
+      "published": "2026-12-02T18:00:00+00:00",
+      "official": true,
+      "event": "https://developer.nvidia.com/blog/boost-protein-expression-and-predict-variant-effects-with-codonfm-5b/"
+    },
+    {
+      "title": "Post-Training NVIDIA Nemotron to Increase Accuracy in Your Scientific Domain",
+      "url": "https://developer.nvidia.com/blog/post-training-nvidia-nemotron-to-increase-accuracy-in-your-scientific-domain/",
+      "feed": "https://developer.nvidia.com/blog/feed/",
+      "published": "2026-12-02T17:00:00+00:00",
+      "official": true,
+      "event": "https://developer.nvidia.com/blog/post-training-nvidia-nemotron-to-increase-accuracy-in-your-scientific-domain/"
+    },
+    {
+      "title": "Announcing Conversational Analytics for Bigtable and Firestore",
+      "url": "https://cloud.google.com/blog/products/databases/conversational-analytics-for-bigtable--firestore-on-google-cloud/",
+      "feed": "https://cloudblog.withgoogle.com/products/ai-machine-learning/rss/",
+      "published": "2026-12-02T17:00:00+00:00",
+      "official": true,
+      "event": "https://cloud.google.com/blog/products/databases/conversational-analytics-for-bigtable--firestore-on-google-cloud/"
+    },
+    {
+      "title": "Cryptographic agility: part of your PQC migration",
+      "url": "https://www.ncsc.gov.uk/blogs/cryptographic-agility-part-of-your-pqc-migration",
+      "feed": "https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml",
+      "published": "2026-12-03T12:00:00+00:00",
+      "official": true,
+      "event": "https://www.ncsc.gov.uk/blogs/cryptographic-agility-part-of-your-pqc-migration"
+    }
+  ],
+  "passes": [
+    {
+      "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement": 0.86,
+      "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography": 0.83,
+      "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/": 0.72,
+      "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/": 0.44,
+      "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/": 0.38,
+      "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/": 0.33,
+      "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/": 0.2,
+      "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/": 0.12,
+      "https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/": 0.18,
+      "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss": 0.79,
+      "https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms": 0.41,
+      "https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/": 0.74,
+      "https://therecord.media/uk-cryptography-cyber-encryption": 0.52,
+      "https://www.ncsc.gov.uk/blogs/cryptographic-agility-part-of-your-pqc-migration": 0.57,
+      "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/": 0.29,
+      "https://machinelearning.apple.com/research/hypertransport-amortized-conditioning": 0.23,
+      "https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo/": 0.3,
+      "https://developer.nvidia.com/blog/boost-protein-expression-and-predict-variant-effects-with-codonfm-5b/": 0.31,
+      "https://developer.nvidia.com/blog/post-training-nvidia-nemotron-to-increase-accuracy-in-your-scientific-domain/": 0.25,
+      "https://cloud.google.com/blog/products/databases/conversational-analytics-for-bigtable--firestore-on-google-cloud/": 0.34
+    },
+    {
+      "https://developer.nvidia.com/blog/boost-protein-expression-and-predict-variant-effects-with-codonfm-5b/": 0.54,
+      "https://machinelearning.apple.com/research/hypertransport-amortized-conditioning": 0.42,
+      "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/": 0.61,
+      "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/": 0.48,
+      "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss": 0.63,
+      "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/": 0.31,
+      "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/": 0.36,
+      "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security": 0.52,
+      "https://www.ncsc.gov.uk/blogs/cryptographic-agility-part-of-your-pqc-migration": 0.27,
+      "https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms": 0.57,
+      "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/": 0.86,
+      "https://cloud.google.com/blog/products/databases/conversational-analytics-for-bigtable--firestore-on-google-cloud/": 0.58,
+      "https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo/": 0.46,
+      "https://developer.nvidia.com/blog/post-training-nvidia-nemotron-to-increase-accuracy-in-your-scientific-domain/": 0.45,
+      "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography": 0.34,
+      "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement": 0.56
+    }
+  ],
+  "second_look": [],
+  "ranking": [
+    {
+      "rank": 1,
+      "headline": "Joint statement on transition to post-quantum cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "kind": "news",
+      "importance": 0.585,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.4538
+    },
+    {
+      "rank": 2,
+      "headline": "Announcing Conversational Analytics for Bigtable and Firestore",
+      "url": "https://cloud.google.com/blog/products/databases/conversational-analytics-for-bigtable--firestore-on-google-cloud/",
+      "kind": "news",
+      "importance": 0.46,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.3519
+    },
+    {
+      "rank": 3,
+      "headline": "Boost Protein Expression and Predict Variant Effects with CodonFM 5B",
+      "url": "https://developer.nvidia.com/blog/boost-protein-expression-and-predict-variant-effects-with-codonfm-5b/",
+      "kind": "news",
+      "importance": 0.425,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.3169
+    },
+    {
+      "rank": 4,
+      "headline": "Cryptographic agility: part of your PQC migration",
+      "url": "https://www.ncsc.gov.uk/blogs/cryptographic-agility-part-of-your-pqc-migration",
+      "kind": "news",
+      "importance": 0.42,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.3119
+    },
+    {
+      "rank": 5,
+      "headline": "Enable Reasoning-Based Robotic Navigation with NVIDIA Alpamayo",
+      "url": "https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo/",
+      "kind": "news",
+      "importance": 0.38,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.2719
+    },
+    {
+      "rank": 6,
+      "headline": "Post-Training NVIDIA Nemotron to Increase Accuracy in Your Scientific Domain",
+      "url": "https://developer.nvidia.com/blog/post-training-nvidia-nemotron-to-increase-accuracy-in-your-scientific-domain/",
+      "kind": "news",
+      "importance": 0.35,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.2231
+    },
+    {
+      "rank": 7,
+      "headline": "HyperTransport: Amortized Conditioning of T2I Generative Models",
+      "url": "https://machinelearning.apple.com/research/hypertransport-amortized-conditioning",
+      "kind": "news",
+      "importance": 0.325,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.2169
+    },
+    {
+      "rank": 8,
+      "headline": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+      "kind": "news",
+      "importance": 0.71,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.185
+    },
+    {
+      "rank": 9,
+      "headline": "Tech companies issue urgent call for advanced security over AI threat",
+      "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+      "kind": "news",
+      "importance": 0.71,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.165
+    },
+    {
+      "rank": 10,
+      "headline": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
+      "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
+      "kind": "news",
+      "importance": 0.145,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.0369
+    },
+    {
+      "rank": 11,
+      "headline": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+      "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
+      "kind": "news",
+      "importance": 0.495,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.03
+    },
+    {
+      "rank": 12,
+      "headline": "Cyberattacks on Ghanaian Banks Spark Fears of 'AI Swarms'",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms",
+      "kind": "news",
+      "importance": 0.49,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.035
+    },
+    {
+      "rank": 13,
+      "headline": "Dew’s new web browser is an Arc alternative with AI agents",
+      "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+      "kind": "news",
+      "importance": 0.46,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.0838
+    },
+    {
+      "rank": 14,
+      "headline": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
+      "url": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
+      "kind": "news",
+      "importance": 0.43,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.095
+    },
+    {
+      "rank": 15,
+      "headline": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+      "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+      "kind": "news",
+      "importance": 0.36,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.165
+    },
+    {
+      "rank": 16,
+      "headline": "Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography",
+      "url": "https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/",
+      "kind": "news",
+      "importance": 0.37,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.1738
+    },
+    {
+      "rank": 17,
+      "headline": "Rethinking governance for AI at scale",
+      "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+      "kind": "news",
+      "importance": 0.345,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.18
+    },
+    {
+      "rank": 18,
+      "headline": "Bitcoin prices plunge after warnings of AI cryptography risks",
+      "url": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
+      "kind": "news",
+      "importance": 0.26,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.265
+    },
+    {
+      "rank": 19,
+      "headline": "Building for two complementary modes of AI work",
+      "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+      "kind": "news",
+      "importance": 0.255,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.27
+    },
+    {
+      "rank": 20,
+      "headline": "UK cyber agency confirms new encryption threat, separate from Anthropic research",
+      "url": "https://therecord.media/uk-cryptography-cyber-encryption",
+      "kind": "news",
+      "importance": 0.26,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.3079
+    },
+    {
+      "rank": 21,
+      "headline": "The Jensen Huang Scandal Has Only Gotten Worse",
+      "url": "https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/",
+      "kind": "news",
+      "importance": 0.09,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.4564
+    },
+    {
+      "rank": 22,
+      "headline": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
+      "url": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/",
+      "kind": "news",
+      "importance": 0.06,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.465
+    }
+  ],
+  "tries": [
+    {
+      "headline": "Joint statement on transition to post-quantum cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "kind": "news",
+      "official": true,
+      "outcome": "verified",
+      "reason": ""
+    }
+  ],
+  "outcome": {
+    "published": "tech-companies-back-move-to-post-quantum-cryptography-standards",
+    "live": true
+  }
+}
