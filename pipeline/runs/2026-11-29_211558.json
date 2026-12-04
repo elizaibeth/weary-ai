@@ -1,0 +1,126 @@
+{
+  "day": "2026-11-29",
+  "mode": "live",
+  "started_at": "2026-11-29T21:15:58+00:00",
+  "discovered": [
+    {
+      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-11-29T15:36:00+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+    },
+    {
+      "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+      "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-11-29T15:16:42+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/"
+    },
+    {
+      "title": "Webz.io launches self-service dark web APIs with free monthly credits",
+      "url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-11-29T14:20:29+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/"
+    }
+  ],
+  "passes": [
+    {
+      "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/": 0.72
+    },
+    {
+      "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/": 0.78
+    }
+  ],
+  "second_look": [],
+  "ranking": [
+    {
+      "rank": 1,
+      "headline": "OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms",
+      "url": "https://arxiv.org/abs/2611.34232",
+      "kind": "paper",
+      "importance": 0.81,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.7006
+    },
+    {
+      "rank": 2,
+      "headline": "Don't Sleep, Keep Watch: Proactive Perception for Computer-Use Agents",
+      "url": "https://arxiv.org/abs/2611.28947",
+      "kind": "paper",
+      "importance": 0.725,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.6156
+    },
+    {
+      "rank": 3,
+      "headline": "Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models",
+      "url": "https://arxiv.org/abs/2611.34813",
+      "kind": "paper",
+      "importance": 0.695,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.5856
+    },
+    {
+      "rank": 4,
+      "headline": "Sage-Med: Scaling Medical Multimodal Intelligence",
+      "url": "https://arxiv.org/abs/2611.34575",
+      "kind": "paper",
+      "importance": 0.69,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.5806
+    },
+    {
+      "rank": 5,
+      "headline": "WorldLeague: Benchmarking Physical Agency",
+      "url": "https://arxiv.org/abs/2611.30989",
+      "kind": "paper",
+      "importance": 0.39,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.2806
+    },
+    {
+      "rank": 6,
+      "headline": "Lazy Agents Answer Against Their Own Beliefs: Reinforcement Learning with Verifiable Beliefs Teaches Them to Act on What They Believe",
+      "url": "https://arxiv.org/abs/2611.32884",
+      "kind": "paper",
+      "importance": 0.32,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.2106
+    },
+    {
+      "rank": 7,
+      "headline": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "kind": "news",
+      "importance": 0.75,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.225
+    }
+  ],
+  "tries": [
+    {
+      "headline": "OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms",
+      "url": "https://arxiv.org/abs/2611.34232",
+      "kind": "paper",
+      "official": true,
+      "outcome": "verified",
+      "reason": ""
+    }
+  ],
+  "outcome": {
+    "published": "researchers-release-os-omni-benchmark-for-long-horizon-computer-using-agents-across-platforms",
+    "live": true
+  }
+}
