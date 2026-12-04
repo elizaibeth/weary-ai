@@ -376,3 +376,9 @@ def test_court_packet_preserves_outcome_date_and_separate_opinion(tmp_path, monk
     assert dissent
     assert all("dissenting" in p.context.lower() for p in dissent)
     assert len(source.text) <= 8000
+
+
+def test_default_limits_give_the_writer_enough_passages_for_a_full_story(monkeypatch):
+    monkeypatch.delenv("WEARY_MAX_PASSAGES", raising=False)
+    assert EvidenceLimits().max_passages == 6
+    assert EvidenceLimits.from_env().max_passages == 6

@@ -152,7 +152,7 @@ Defaults, overridable with environment variables:
 | `WEARY_MAX_SEARCHES` | 2 | 10 |
 | `WEARY_MAX_FETCHES` | 8 | 20 |
 | `WEARY_MAX_SOURCES` | 3 | 6 |
-| `WEARY_MAX_PASSAGES` | 4 per source | 8 |
+| `WEARY_MAX_PASSAGES` | 6 per source | 8 |
 | `WEARY_MAX_PDF_PAGES` | 120 per PDF | 300 |
 
 Search network limits can also be set locally with `WEARY_SEARCH_REQUESTS_PER_RUN` (6), `WEARY_SEARCH_REQUESTS_PER_DAY` (6), and `WEARY_SEARCH_REQUESTS_PER_MONTH` (100). Setting any request limit to zero disables new network requests while allowing cache hits.
