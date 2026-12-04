@@ -1,0 +1,777 @@
+{
+  "day": "2026-12-04",
+  "mode": "live",
+  "started_at": "2026-12-04T21:28:05+00:00",
+  "discovered": [
+    {
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-04T21:02:42+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
+    },
+    {
+      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-04T18:52:15+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/"
+    },
+    {
+      "title": "The biggest obstacle to runaway AI is paying for compute",
+      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-04T13:00:00+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/"
+    },
+    {
+      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+      "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+      "feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "published": "2026-12-04T18:45:03+00:00",
+      "official": false,
+      "event": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth"
+    },
+    {
+      "title": "DoorDash systems were hacked using ‘automated AI tools’",
+      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+      "feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "published": "2026-12-04T13:57:34+00:00",
+      "official": false,
+      "event": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
+    },
+    {
+      "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+      "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+      "feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "published": "2026-12-04T12:00:00+00:00",
+      "official": false,
+      "event": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat"
+    },
+    {
+      "title": "AI Kids Toys Are Close to Extinction This Christmas",
+      "url": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
+      "feed": "https://www.wired.com/feed/tag/ai/latest/rss",
+      "published": "2026-12-04T11:00:00+00:00",
+      "official": false,
+      "event": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/"
+    },
+    {
+      "title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
+      "url": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
+      "feed": "https://www.wired.com/feed/tag/ai/latest/rss",
+      "published": "2026-12-04T10:30:00+00:00",
+      "official": false,
+      "event": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/"
+    },
+    {
+      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+      "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+      "feed": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+      "published": "2026-12-04T21:14:42+00:00",
+      "official": false,
+      "event": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Tech giants agree to 10 rules for AI development after meeting with the King",
+      "url": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss",
+      "feed": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+      "published": "2026-12-04T18:26:00+00:00",
+      "official": false,
+      "event": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+      "feed": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+      "published": "2026-12-04T12:41:08+00:00",
+      "official": false,
+      "event": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Bitcoin hits two-year low over AI encryption fears",
+      "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+      "feed": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+      "published": "2026-12-04T10:09:32+00:00",
+      "official": false,
+      "event": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Google, Mozilla kicking out P-256 in wake of mystery cryptographic algo weakness",
+      "url": "https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707",
+      "feed": "https://www.theregister.com/security/headlines.atom",
+      "published": "2026-12-04T17:02:00+00:00",
+      "official": false,
+      "event": "https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707"
+    },
+    {
+      "title": "AI-wielding crooks help themselves to DoorDash user data",
+      "url": "https://www.theregister.com/cyber-crime/2026/12/04/ai-wielding-crooks-help-themselves-to-doordash-user-data/5314694",
+      "feed": "https://www.theregister.com/security/headlines.atom",
+      "published": "2026-12-04T14:46:00+00:00",
+      "official": false,
+      "event": "https://www.theregister.com/cyber-crime/2026/12/04/ai-wielding-crooks-help-themselves-to-doordash-user-data/5314694"
+    },
+    {
+      "title": "Microsoft 365 phishers make themselves at home in hundreds of corporate networks",
+      "url": "https://www.theregister.com/security/2026/12/04/microsoft-365-phishers-make-themselves-at-home-in-hundreds-of-corporate-networks/5314595",
+      "feed": "https://www.theregister.com/security/headlines.atom",
+      "published": "2026-12-04T14:01:00+00:00",
+      "official": false,
+      "event": "https://www.theregister.com/security/2026/12/04/microsoft-365-phishers-make-themselves-at-home-in-hundreds-of-corporate-networks/5314595"
+    },
+    {
+      "title": "Eurocops crack cash-cleaning platform used by Conti, Trickbot, arrest 4",
+      "url": "https://www.theregister.com/security/2026/12/04/eurocops-crack-cash-cleaning-platform-used-by-conti-trickbot-arrest-4/5314622",
+      "feed": "https://www.theregister.com/security/headlines.atom",
+      "published": "2026-12-04T12:29:00+00:00",
+      "official": false,
+      "event": "https://www.theregister.com/security/2026/12/04/eurocops-crack-cash-cleaning-platform-used-by-conti-trickbot-arrest-4/5314622"
+    },
+    {
+      "title": "Project Gutenberg stuck offline after vandal turns book pages into smut link farm",
+      "url": "https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326",
+      "feed": "https://www.theregister.com/security/headlines.atom",
+      "published": "2026-12-04T11:44:00+00:00",
+      "official": false,
+      "event": "https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326"
+    },
+    {
+      "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-04T19:18:19+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/"
+    },
+    {
+      "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+      "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-04T18:09:49+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/"
+    },
+    {
+      "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+      "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-04T15:00:10+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/"
+    },
+    {
+      "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-04T14:15:23+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/"
+    },
+    {
+      "title": "OpenEMR healthcare software bugs exploited for credential theft",
+      "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-04T13:05:24+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/"
+    },
+    {
+      "title": "Hackers now exploiting critical Veeam flaws patched in August",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-04T10:50:25+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/"
+    },
+    {
+      "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
+      "url": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-04T09:44:22+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/"
+    },
+    {
+      "title": "Millions of PLCs At Risk From 40 New CODESYS Bugs",
+      "url": "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
+      "feed": "https://www.darkreading.com/rss.xml",
+      "published": "2026-12-04T20:39:25+00:00",
+      "official": false,
+      "event": "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs"
+    },
+    {
+      "title": "November's Outages Are a Resilience Wake-up Call",
+      "url": "https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call",
+      "feed": "https://www.darkreading.com/rss.xml",
+      "published": "2026-12-04T16:25:19+00:00",
+      "official": false,
+      "event": "https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call"
+    },
+    {
+      "title": "Who's Responsible for the AI Agents Running in Your Network?",
+      "url": "https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network",
+      "feed": "https://www.darkreading.com/rss.xml",
+      "published": "2026-12-04T15:00:00+00:00",
+      "official": false,
+      "event": "https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network"
+    },
+    {
+      "title": "Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor",
+      "url": "https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor",
+      "feed": "https://www.darkreading.com/rss.xml",
+      "published": "2026-12-04T14:14:58+00:00",
+      "official": false,
+      "event": "https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor"
+    },
+    {
+      "title": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
+      "url": "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-04T15:13:53+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/"
+    },
+    {
+      "title": "Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday",
+      "url": "https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-04T13:18:36+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/"
+    },
+    {
+      "title": "DoorDash User Information Compromised in AI-Assisted Attack",
+      "url": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-04T11:50:11+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/"
+    },
+    {
+      "title": "Acquia Data Breach Puts Customer Credentials at Risk",
+      "url": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-04T11:34:01+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/"
+    },
+    {
+      "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
+      "url": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-04T10:51:24+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/"
+    },
+    {
+      "title": "UK Advances Targeted Ransomware Payment Ban",
+      "url": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-04T10:42:06+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/"
+    },
+    {
+      "title": "American Bar Association: ‘AI-powered malicious activity’ has kept website down for 10 days",
+      "url": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
+      "feed": "https://therecord.media/feed",
+      "published": "2026-12-04T21:00:00+00:00",
+      "official": false,
+      "event": "https://therecord.media/american-bar-extended-website-outage-ai-attacks"
+    },
+    {
+      "title": "DOJ issues guidance on corporate use of AI, saying it will not be a ‘general regulator’ of deployment",
+      "url": "https://therecord.media/artificial-intelligence-doj-regulation",
+      "feed": "https://therecord.media/feed",
+      "published": "2026-12-04T17:30:00+00:00",
+      "official": false,
+      "event": "https://therecord.media/artificial-intelligence-doj-regulation"
+    },
+    {
+      "title": "DoorDash says AI tools used to steal user data",
+      "url": "https://therecord.media/doordash-data-breach-used-ai-tools",
+      "feed": "https://therecord.media/feed",
+      "published": "2026-12-04T16:47:00+00:00",
+      "official": false,
+      "event": "https://therecord.media/doordash-data-breach-used-ai-tools"
+    },
+    {
+      "title": "Texas investigating cyberattack on state environmental agency",
+      "url": "https://therecord.media/texas-cyberattack-environmental-outage",
+      "feed": "https://therecord.media/feed",
+      "published": "2026-12-04T15:00:00+00:00",
+      "official": false,
+      "event": "https://therecord.media/texas-cyberattack-environmental-outage"
+    },
+    {
+      "title": "Polish public health institute restricts IT access after cyber incident",
+      "url": "https://therecord.media/polish-national-public-health-institute-cyber-disruption",
+      "feed": "https://therecord.media/feed",
+      "published": "2026-12-04T14:13:00+00:00",
+      "official": false,
+      "event": "https://therecord.media/polish-national-public-health-institute-cyber-disruption"
+    },
+    {
+      "title": "Commitment tuning: Training reasoning models without annotated rationales",
+      "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+      "feed": "https://research.google/blog/rss/",
+      "published": "2026-12-04T16:05:12+00:00",
+      "official": true,
+      "event": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/"
+    },
+    {
+      "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+      "feed": "https://blogs.nvidia.com/feed/",
+      "published": "2026-12-03T23:53:06+00:00",
+      "official": true,
+      "event": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/"
+    },
+    {
+      "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+      "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
+      "feed": "https://blogs.nvidia.com/feed/",
+      "published": "2026-12-03T23:41:53+00:00",
+      "official": true,
+      "event": "https://blogs.nvidia.com/blog/grid-data-centers/"
+    },
+    {
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "url": "https://huggingface.co/blog/qwen4",
+      "feed": "https://huggingface.co/blog/feed.xml",
+      "published": "2026-12-04T00:00:00+00:00",
+      "official": true,
+      "event": "https://huggingface.co/blog/qwen4"
+    },
+    {
+      "title": "When Agents Meet: How Persuasion and Negotiation Play Out in Commerce",
+      "url": "https://www.salesforce.com/blog/a2a-persuasion/",
+      "feed": "https://www.salesforce.com/blog/category/ai-research/feed/",
+      "published": "2026-12-04T18:14:51+00:00",
+      "official": true,
+      "event": "https://www.salesforce.com/blog/a2a-persuasion/"
+    },
+    {
+      "title": "Writing Your AI Use Policy: An Easy How-To for Growing Teams",
+      "url": "https://www.salesforce.com/blog/small-business/ai-use-policy-strategy/",
+      "feed": "https://www.salesforce.com/blog/category/ai-research/feed/",
+      "published": "2026-12-04T14:00:00+00:00",
+      "official": true,
+      "event": "https://www.salesforce.com/blog/small-business/ai-use-policy-strategy/"
+    },
+    {
+      "title": "Monitor AWS Quick and Kiro usage and adoption across your organization",
+      "url": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/",
+      "feed": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "published": "2026-12-04T15:47:36+00:00",
+      "official": true,
+      "event": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/"
+    },
+    {
+      "title": "AWS Trainium4 delivers the full value of 4-bit AI, with almost nothing wasted",
+      "url": "https://www.amazon.science/blog/aws-trainium4-delivers-the-full-value-of-4-bit-ai-with-almost-nothing-wasted",
+      "feed": "https://www.amazon.science/index.rss",
+      "published": "2026-12-04T00:13:54+00:00",
+      "official": true,
+      "event": "https://www.amazon.science/blog/aws-trainium4-delivers-the-full-value-of-4-bit-ai-with-almost-nothing-wasted"
+    },
+    {
+      "title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
+      "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/",
+      "feed": "https://developer.nvidia.com/blog/feed/",
+      "published": "2026-12-04T17:49:23+00:00",
+      "official": true,
+      "event": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/"
+    },
+    {
+      "title": "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization",
+      "url": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/",
+      "feed": "https://developer.nvidia.com/blog/feed/",
+      "published": "2026-12-04T16:00:00+00:00",
+      "official": true,
+      "event": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/"
+    },
+    {
+      "title": "How GKE customers use Managed Lustre to keep accelerators busy during AI training and inference",
+      "url": "https://cloud.google.com/blog/products/containers-kubernetes/ai-training-and-kv-cache-inference-on-gke-with-managed-lustre/",
+      "feed": "https://cloudblog.withgoogle.com/products/ai-machine-learning/rss/",
+      "published": "2026-12-04T17:00:00+00:00",
+      "official": true,
+      "event": "https://cloud.google.com/blog/products/containers-kubernetes/ai-training-and-kv-cache-inference-on-gke-with-managed-lustre/"
+    },
+    {
+      "title": "Add a knowledge and context layer to Gemini with the Neo4j Agent",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/add-knowledge-graphs-to-your-context-layer-in-gemini-with-the-neo4j-agent/",
+      "feed": "https://cloudblog.withgoogle.com/products/ai-machine-learning/rss/",
+      "published": "2026-12-04T17:00:00+00:00",
+      "official": true,
+      "event": "https://cloud.google.com/blog/products/ai-machine-learning/add-knowledge-graphs-to-your-context-layer-in-gemini-with-the-neo4j-agent/"
+    },
+    {
+      "title": "Could AI be used to predict pregnancy complications?",
+      "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
+      "feed": "https://news.mit.edu/rss/topic/artificial-intelligence2",
+      "published": "2026-12-03T22:00:00+00:00",
+      "official": true,
+      "event": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203"
+    },
+    {
+      "title": "Seeing the future with enterprise AI",
+      "url": "https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203",
+      "feed": "https://news.mit.edu/rss/topic/artificial-intelligence2",
+      "published": "2026-12-03T21:35:00+00:00",
+      "official": true,
+      "event": "https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203"
+    },
+    {
+      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+      "feed": "https://www.cisa.gov/cybersecurity-advisories/alerts.xml",
+      "published": "2026-12-04T12:00:00+00:00",
+      "official": true,
+      "event": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+    }
+  ],
+  "passes": [
+    {
+      "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/": 0.72,
+      "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/": 0.64,
+      "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/": 0.48,
+      "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach": 0.76,
+      "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat": 0.55,
+      "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/": 0.22,
+      "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/": 0.31,
+      "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss": 0.58,
+      "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss": 0.68,
+      "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss": 0.34,
+      "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/": 0.57,
+      "https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network": 0.29,
+      "https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor": 0.44,
+      "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/": 0.76,
+      "https://therecord.media/artificial-intelligence-doj-regulation": 0.71,
+      "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/": 0.41,
+      "https://huggingface.co/blog/qwen4": 0.49,
+      "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/": 0.12,
+      "https://www.amazon.science/blog/aws-trainium4-delivers-the-full-value-of-4-bit-ai-with-almost-nothing-wasted": 0.36,
+      "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/": 0.35,
+      "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/": 0.11,
+      "https://cloud.google.com/blog/products/containers-kubernetes/ai-training-and-kv-cache-inference-on-gke-with-managed-lustre/": 0.18,
+      "https://cloud.google.com/blog/products/ai-machine-learning/add-knowledge-graphs-to-your-context-layer-in-gemini-with-the-neo4j-agent/": 0.17,
+      "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203": 0.46,
+      "https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203": 0.14
+    },
+    {
+      "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/": 0.88,
+      "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203": 0.63,
+      "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/": 0.54,
+      "https://therecord.media/artificial-intelligence-doj-regulation": 0.77,
+      "https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor": 0.59,
+      "https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network": 0.45,
+      "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/": 0.34,
+      "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/": 0.72,
+      "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss": 0.61,
+      "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/": 0.58,
+      "https://cloud.google.com/blog/products/containers-kubernetes/ai-training-and-kv-cache-inference-on-gke-with-managed-lustre/": 0.31,
+      "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss": 0.84,
+      "https://huggingface.co/blog/qwen4": 0.55,
+      "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/": 0.28,
+      "https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203": 0.33,
+      "https://cloud.google.com/blog/products/ai-machine-learning/add-knowledge-graphs-to-your-context-layer-in-gemini-with-the-neo4j-agent/": 0.36,
+      "https://www.salesforce.com/blog/small-business/ai-use-policy-strategy/": 0.22,
+      "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/": 0.41,
+      "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/": 0.18,
+      "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat": 0.66
+    }
+  ],
+  "second_look": [],
+  "ranking": [
+    {
+      "rank": 1,
+      "headline": "Could AI be used to predict pregnancy complications?",
+      "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
+      "kind": "news",
+      "importance": 0.545,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.4372
+    },
+    {
+      "rank": 2,
+      "headline": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "url": "https://huggingface.co/blog/qwen4",
+      "kind": "news",
+      "importance": 0.52,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.4122
+    },
+    {
+      "rank": 3,
+      "headline": "Commitment tuning: Training reasoning models without annotated rationales",
+      "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+      "kind": "news",
+      "importance": 0.495,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.3872
+    },
+    {
+      "rank": 4,
+      "headline": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
+      "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/",
+      "kind": "news",
+      "importance": 0.38,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.2722
+    },
+    {
+      "rank": 5,
+      "headline": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+      "kind": "news",
+      "importance": 0.76,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.235
+    },
+    {
+      "rank": 6,
+      "headline": "DOJ issues guidance on corporate use of AI, saying it will not be a ‘general regulator’ of deployment",
+      "url": "https://therecord.media/artificial-intelligence-doj-regulation",
+      "kind": "news",
+      "importance": 0.74,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.215
+    },
+    {
+      "rank": 7,
+      "headline": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "kind": "news",
+      "importance": 0.72,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.195
+    },
+    {
+      "rank": 8,
+      "headline": "Add a knowledge and context layer to Gemini with the Neo4j Agent",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/add-knowledge-graphs-to-your-context-layer-in-gemini-with-the-neo4j-agent/",
+      "kind": "news",
+      "importance": 0.265,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.1572
+    },
+    {
+      "rank": 9,
+      "headline": "The biggest obstacle to runaway AI is paying for compute",
+      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "kind": "news",
+      "importance": 0.68,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.155
+    },
+    {
+      "rank": 10,
+      "headline": "How GKE customers use Managed Lustre to keep accelerators busy during AI training and inference",
+      "url": "https://cloud.google.com/blog/products/containers-kubernetes/ai-training-and-kv-cache-inference-on-gke-with-managed-lustre/",
+      "kind": "news",
+      "importance": 0.245,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.1372
+    },
+    {
+      "rank": 11,
+      "headline": "Seeing the future with enterprise AI",
+      "url": "https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203",
+      "kind": "news",
+      "importance": 0.235,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.1272
+    },
+    {
+      "rank": 12,
+      "headline": "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization",
+      "url": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/",
+      "kind": "news",
+      "importance": 0.195,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.0872
+    },
+    {
+      "rank": 13,
+      "headline": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+      "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+      "kind": "news",
+      "importance": 0.605,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.08
+    },
+    {
+      "rank": 14,
+      "headline": "AWS Trainium4 delivers the full value of 4-bit AI, with almost nothing wasted",
+      "url": "https://www.amazon.science/blog/aws-trainium4-delivers-the-full-value-of-4-bit-ai-with-almost-nothing-wasted",
+      "kind": "news",
+      "importance": 0.18,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.0722
+    },
+    {
+      "rank": 15,
+      "headline": "Tech giants agree to 10 rules for AI development after meeting with the King",
+      "url": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss",
+      "kind": "news",
+      "importance": 0.595,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.0486
+    },
+    {
+      "rank": 16,
+      "headline": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+      "kind": "news",
+      "importance": 0.17,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.0465
+    },
+    {
+      "rank": 17,
+      "headline": "Monitor AWS Quick and Kiro usage and adoption across your organization",
+      "url": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/",
+      "kind": "news",
+      "importance": 0.15,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.0265
+    },
+    {
+      "rank": 18,
+      "headline": "Writing Your AI Use Policy: An Easy How-To for Growing Teams",
+      "url": "https://www.salesforce.com/blog/small-business/ai-use-policy-strategy/",
+      "kind": "news",
+      "importance": 0.11,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.0022
+    },
+    {
+      "rank": 19,
+      "headline": "Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor",
+      "url": "https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor",
+      "kind": "news",
+      "importance": 0.515,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.01
+    },
+    {
+      "rank": 20,
+      "headline": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
+      "url": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
+      "kind": "news",
+      "importance": 0.425,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.1214
+    },
+    {
+      "rank": 21,
+      "headline": "DoorDash User Information Compromised in AI-Assisted Attack",
+      "url": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/",
+      "kind": "news",
+      "importance": 0.38,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.145
+    },
+    {
+      "rank": 22,
+      "headline": "DoorDash systems were hacked using ‘automated AI tools’",
+      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+      "kind": "news",
+      "importance": 0.38,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.1681
+    },
+    {
+      "rank": 23,
+      "headline": "Who's Responsible for the AI Agents Running in Your Network?",
+      "url": "https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network",
+      "kind": "news",
+      "importance": 0.37,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.175
+    },
+    {
+      "rank": 24,
+      "headline": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "kind": "news",
+      "importance": 0.32,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.2238
+    },
+    {
+      "rank": 25,
+      "headline": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+      "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+      "kind": "news",
+      "importance": 0.285,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.24
+    },
+    {
+      "rank": 26,
+      "headline": "Bitcoin hits two-year low over AI encryption fears",
+      "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+      "kind": "news",
+      "importance": 0.17,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.355
+    },
+    {
+      "rank": 27,
+      "headline": "AI Kids Toys Are Close to Extinction This Christmas",
+      "url": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
+      "kind": "news",
+      "importance": 0.11,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.415
+    }
+  ],
+  "tries": [
+    {
+      "headline": "Could AI be used to predict pregnancy complications?",
+      "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
+      "kind": "news",
+      "official": true,
+      "outcome": "verified",
+      "reason": ""
+    }
+  ],
+  "outcome": {
+    "published": "mit-and-kaiser-permanente-study-tests-ai-for-pregnancy-risk-prediction",
+    "live": true
+  }
+}
