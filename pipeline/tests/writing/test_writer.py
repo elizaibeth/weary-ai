@@ -644,3 +644,27 @@ def test_a_weak_outage_title_gets_a_corrected_retry():
     first = " ".join(prompts[0].split())
     assert "name the service that failed (Microsoft)" in first
     assert '"Anthropic said", not "Claude said"' in first
+
+
+def test_a_news_prompt_asks_for_the_house_length_without_padding():
+    # Stories ran a median of ~210 words in Oct-Nov with no length in the prompt.
+    from agent.writing.house_style import NEWS_PARAGRAPHS, NEWS_WORDS
+
+    prompts = []
+    with pytest.raises(ValueError):
+        writer.draft(CANDIDATE, EVIDENCE, lambda prompt: prompts.append(prompt) or "not json")
+    low, high = NEWS_PARAGRAPHS
+    assert f"{low}-{high} paragraphs" in prompts[0]
+    assert f"{NEWS_WORDS[0]}-{NEWS_WORDS[1]} words" in prompts[0]
+    assert "shorter" in prompts[0]
+
+
+def test_an_opinion_prompt_keeps_its_own_length_rule():
+    from dataclasses import replace
+
+    from agent.writing.house_style import NEWS_WORDS
+
+    prompts = []
+    column = replace(CANDIDATE, kind="opinion")
+    writer.draft(column, EVIDENCE, lambda prompt: prompts.append(prompt) or json.dumps(_column_payload()))
+    assert f"{NEWS_WORDS[0]}-{NEWS_WORDS[1]} words" not in prompts[0]

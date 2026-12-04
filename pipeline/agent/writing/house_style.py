@@ -81,6 +81,9 @@ def replace_dashes(text: str) -> str:
     return _DASH_RE.sub(", ", text)
 
 
+# A target, not a check: a story the evidence cannot fill runs shorter rather than padded.
+NEWS_PARAGRAPHS = (5, 7)
+NEWS_WORDS = (350, 500)
 OPINION_TITLE_MAX_WORDS = 10
 OPINION_PARAGRAPHS = (4, 7)
 

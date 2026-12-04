@@ -8,7 +8,14 @@ aliases (P1, P2, ...) the model must cite.
 import json
 
 from agent.research.candidate import Candidate
-from agent.writing.house_style import ALLOWED_CATEGORIES, OPINION_PARAGRAPHS, OPINION_TITLE_MAX_WORDS, SLOP_PHRASES
+from agent.writing.house_style import (
+    ALLOWED_CATEGORIES,
+    NEWS_PARAGRAPHS,
+    NEWS_WORDS,
+    OPINION_PARAGRAPHS,
+    OPINION_TITLE_MAX_WORDS,
+    SLOP_PHRASES,
+)
 
 HOUSE_STYLE = (
     "flat vector editorial illustration: solid flat colour fields only, no "
@@ -34,6 +41,16 @@ researchers report"); never present them as settled fact beyond the paper.
 Do not call the work a breakthrough, or the first of its kind, unless the
 paper itself says so. Use the category Research. For why_today, say why this
 paper stood out this week, using only what the passages support."""
+
+# The news length target; the Saturday column sets its own shape instead.
+NEWS_LENGTH = f"""Length: {NEWS_PARAGRAPHS[0]}-{NEWS_PARAGRAPHS[1]} paragraphs, about {NEWS_WORDS[0]}-{NEWS_WORDS[1]} words in all.
+Lead with what happened, then use the passages for the detail a reader needs:
+who is involved, what exactly was announced or found, the figures, dates and
+conditions, what the source says comes next, and any limits or caveats it
+states. Each paragraph should add something new. When the passages cannot
+support that length, write a shorter story; never pad, repeat or speculate
+to reach it.
+"""
 
 # Saturday column: replaces the news-reporting voice that opens NEWS_PROMPT; the
 # evidence rules and output format that follow it stay the same.
@@ -107,7 +124,7 @@ related programme cannot replace the new request, ruling, or announcement.
 For a court story, report the disposition of the case, not merely jurisdiction
 or a petition being filed. Attribute separate opinions to the dissenting or
 concurring judge; their reasoning is not the court's holding.
-Do not add facts absent from the passages. Cite every paragraph using one
+{length}Do not add facts absent from the passages. Cite every paragraph using one
 or more of the supplied passage IDs. Do not generate source URLs or source
 IDs; Python will derive them from the passage IDs. IDs are metadata only,
 never visible text. Do not reproduce the headline as fact unless supported.
@@ -242,6 +259,7 @@ def build_prompt(
         categories=", ".join(sorted(ALLOWED_CATEGORIES)),
         slop_phrases=", ".join(SLOP_PHRASES),
         existing_tags=", ".join(existing_tags) if existing_tags else "(none yet)",
+        length="" if candidate.kind == "opinion" else NEWS_LENGTH,
     )
     if ai_passages:
         named = [alias for alias, pid in aliases.items() if pid in ai_passages]

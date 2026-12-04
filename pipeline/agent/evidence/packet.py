@@ -122,7 +122,7 @@ class EvidenceLimits:
     max_searches: int = 2
     max_fetches: int = 8
     max_sources: int = 3
-    max_passages: int = 4
+    max_passages: int = 6
     max_pdf_pages: int = 120
 
     @classmethod
@@ -134,7 +134,7 @@ class EvidenceLimits:
                     ("max_searches", 2, 10),
                     ("max_fetches", 8, 20),
                     ("max_sources", 3, 6),
-                    ("max_passages", 4, 8),
+                    ("max_passages", 6, 8),
                     ("max_pdf_pages", 120, 300),
                 )
             }
