@@ -1,0 +1,290 @@
+{
+  "day": "2026-12-05",
+  "mode": "live",
+  "started_at": "2026-12-05T21:15:55+00:00",
+  "discovered": [
+    {
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-05T20:22:40+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+    },
+    {
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-05T18:51:03+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+    },
+    {
+      "title": "Jensen Huang does not recall",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-05T16:45:11+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
+    },
+    {
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "published": "2026-12-05T19:49:32+00:00",
+      "official": false,
+      "event": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+    },
+    {
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "published": "2026-12-05T15:00:00+00:00",
+      "official": false,
+      "event": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation"
+    },
+    {
+      "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
+      "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+      "feed": "https://www.wired.com/feed/tag/ai/latest/rss",
+      "published": "2026-12-05T13:00:00+00:00",
+      "official": false,
+      "event": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/"
+    },
+    {
+      "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+      "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+      "feed": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+      "published": "2026-12-05T20:56:26+00:00",
+      "official": false,
+      "event": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+      "feed": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+      "published": "2026-12-05T10:59:40+00:00",
+      "official": false,
+      "event": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Mixpanel discloses new security breach impacting customers",
+      "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-05T20:33:30+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/"
+    },
+    {
+      "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-05T19:29:11+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/"
+    },
+    {
+      "title": "GL.iNet admits using reverse shells on routers during breach response",
+      "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-05T15:05:15+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/"
+    },
+    {
+      "title": "CTM360: Fake Google Play and App Store pages push casino scams",
+      "url": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-05T14:10:19+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/"
+    },
+    {
+      "title": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
+      "url": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-05T18:48:22+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/"
+    },
+    {
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "feed": "https://www.anthropic.com/news",
+      "published": "2026-12-05T23:59:59+00:00",
+      "official": true,
+      "event": "https://www.anthropic.com/news/joint-statement-cryptography"
+    },
+    {
+      "title": "CoRe: Jointly Learning Contextual Representations for Understanding and Generation",
+      "url": "https://machinelearning.apple.com/research/core-contextual-representations",
+      "feed": "https://machinelearning.apple.com/rss.xml",
+      "published": "2026-12-05T00:00:00+00:00",
+      "official": true,
+      "event": "https://machinelearning.apple.com/research/core-contextual-representations"
+    },
+    {
+      "title": "Introducing Chronos-3: Steering forecasts with natural language",
+      "url": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
+      "feed": "https://www.amazon.science/index.rss",
+      "published": "2026-12-04T21:43:06+00:00",
+      "official": true,
+      "event": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language"
+    },
+    {
+      "title": "Fantastic ML Discoveries and Where to Find Them",
+      "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
+      "feed": "https://bair.berkeley.edu/blog/feed.xml",
+      "published": "2026-12-05T09:00:00+00:00",
+      "official": true,
+      "event": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/"
+    }
+  ],
+  "passes": [
+    {
+      "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/": 0.88,
+      "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/": 0.78,
+      "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography": 0.76,
+      "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss": 0.8,
+      "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss": 0.55,
+      "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/": 0.77,
+      "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/": 0.7,
+      "https://www.anthropic.com/news/joint-statement-cryptography": 0.84
+    },
+    {
+      "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/": 0.92,
+      "https://www.anthropic.com/news/joint-statement-cryptography": 0.94,
+      "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language": 0.55,
+      "https://machinelearning.apple.com/research/core-contextual-representations": 0.42,
+      "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/": 0.64,
+      "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/": 0.89
+    }
+  ],
+  "second_look": [],
+  "ranking": [
+    {
+      "rank": 1,
+      "headline": "Big tech is selling urgency for post-quantum migration it will not have to complete for you",
+      "url": "https://weary.ai/posts/tech-companies-back-move-to-post-quantum-cryptography-standards/",
+      "kind": "opinion",
+      "importance": 1.0,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.0
+    },
+    {
+      "rank": 2,
+      "headline": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "kind": "news",
+      "importance": 0.89,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.7611
+    },
+    {
+      "rank": 3,
+      "headline": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+      "kind": "news",
+      "importance": 0.845,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.2986
+    },
+    {
+      "rank": 4,
+      "headline": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "kind": "news",
+      "importance": 0.835,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.2912
+    },
+    {
+      "rank": 5,
+      "headline": "Introducing Chronos-3: Steering forecasts with natural language",
+      "url": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
+      "kind": "news",
+      "importance": 0.275,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.1676
+    },
+    {
+      "rank": 6,
+      "headline": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
+      "url": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
+      "kind": "news",
+      "importance": 0.67,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.1262
+    },
+    {
+      "rank": 7,
+      "headline": "CoRe: Jointly Learning Contextual Representations for Understanding and Generation",
+      "url": "https://machinelearning.apple.com/research/core-contextual-representations",
+      "kind": "news",
+      "importance": 0.21,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.1026
+    },
+    {
+      "rank": 8,
+      "headline": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "kind": "news",
+      "importance": 0.44,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.085
+    },
+    {
+      "rank": 9,
+      "headline": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+      "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+      "kind": "news",
+      "importance": 0.4,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.125
+    },
+    {
+      "rank": 10,
+      "headline": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "kind": "news",
+      "importance": 0.38,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.1681
+    },
+    {
+      "rank": 11,
+      "headline": "Keep AI under human control or risk extinction, Anthropic investor warns",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+      "kind": "news",
+      "importance": 0.275,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.2687
+    }
+  ],
+  "tries": [
+    {
+      "headline": "Big tech is selling urgency for post-quantum migration it will not have to complete for you",
+      "url": "https://weary.ai/posts/tech-companies-back-move-to-post-quantum-cryptography-standards/",
+      "kind": "opinion",
+      "official": false,
+      "outcome": "verified",
+      "reason": ""
+    }
+  ],
+  "outcome": {
+    "published": "big-tech-sells-post-quantum-urgency-not-completion",
+    "live": true
+  }
+}
