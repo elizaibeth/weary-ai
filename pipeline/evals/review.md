@@ -374,3 +374,139 @@ Edit `gold.qrels` to change a grade. Grade 3 = best lead.
 - **2** Why data centers are at the center of the Big Tech backlash <https://techcrunch.com/2026/11/22/why-data-centers-are-at-the-center-of-the-big-tech-backlash/>
 - **2** Signal to block Siri, Gemini AI from capturing chats on iOS, Android <https://www.bleepingcomputer.com/news/security/signal-to-block-siri-gemini-ai-from-capturing-chats-on-ios-android/>
 - 6 more graded 0-1
+
+## 2026-11-25 (Weary published: Verifiable Social Reasoning for LLM Assistants)
+- **3** FCC signs off on SpaceX’s plan to put up to 1 million data center satellites into space <https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers>
+- **2** OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work <https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/>
+- **2** Want to buy your kid an AI toy this Christmas? Not in New York <https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/>
+- **2** Character.AI’s plan to auction off users’ private chats challenged by state AGs <https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/>
+- **2** Italy and Switzerland warn of autonomous AI-driven cyberattacks <https://www.bleepingcomputer.com/news/security/italy-and-switzerland-warn-of-autonomous-ai-driven-cyberattacks/>
+- **2** Microsoft: China’s Salt Typhoon hackers are using Artex <https://therecord.media/microsoft-china-salt-typhoon-using-artex-ai-tool>
+- 39 more graded 0-1
+
+## 2026-11-26 (Weary published: Microsoft: Hackers in China, N Korea using ARTEX AI tool to break into global tech systems)
+- **3** Nvidia hits pause on chip shipments to Southeast Asia <https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/>
+- **2** Meta Refused to Share Muse for Testing, UK Financial Watchdog Complains <https://www.wired.com/story/meta-refused-to-share-muse-for-testing-uk-financial-watchdog-complains/>
+- **2** Microsoft: Hackers in China, N Korea using ARTEX AI tool to break into global tech systems <https://www.theregister.com/security/2026/11/26/microsoft-hackers-in-china-n-korea-using-artex-ai-tool-to-break-into-global-tech-systems/5312433>
+- 16 more graded 0-1
+
+## 2026-11-27 (Weary published: Taking Trainium3 to the Track: Generating Videos with LTX-2.5)
+- 19 more graded 0-1
+
+## 2026-11-28 (Weary published: AI is making old security holes cheaper to exploit, not creating a new kind of cyber threat)
+- **3** OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’ <https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/>
+- **3** OpenAI counter-sues Apple over alleged theft of trade secrets <https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss>
+- 5 more graded 0-1
+
+## 2026-11-29 (Weary published: OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms)
+- 3 more graded 0-1
+
+## 2026-11-30 (Weary published: Defending Against Malicious Use of Agentic Offensive Frameworks)
+- **3** OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future. <https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/>
+- **3** AI has helped crack the No. 1 problem in math. What now? <https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/>
+- **2** OpenAI echoes Anthropic’s call to pace AI, minus the details <https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/>
+- **2** New AI-driven chemistry discovery points the way to ‘alien science’ <https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/>
+- **2** Google backtracks on controversial AI training policy <https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/>
+- **2** Nvidia tightens chip controls with new hires and tracking requirements <https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/>
+- **2** Anthropic delays its next AI model as Amodei calls for laws to slow the frontier <https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/>
+- **2** The College Board says SAT test taker data was breached with help from AI <https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach>
+- **2** OpenAI countersues Apple for allegedly stealing trade secrets <https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit>
+- **2** Apple’s improving Siri AI responses through licensing deals with several news publishers <https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc>
+- **2** 'TrojanPony' Targets AI Coding Tools, Sends Malware Galloping Across 400+ Repos <https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos>
+- **2** We're rolling out a new model training control for Search Services History. <https://blog.google/products-and-platforms/products/search/search-services-history-controls/>
+- **2** Defending Against Malicious Use of Agentic Offensive Frameworks <https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks>
+- 37 more graded 0-1
+
+## 2026-12-01 (Weary published: A major step change in AI's offensive cyber capability demands a response)
+- **3** CISA warns of 'numerous' AI attacks on US government, critical infrastructure systems <https://www.theregister.com/security/2026/12/01/cisa-warns-of-numerous-ai-attacks-on-us-government-critical-infrastructure-systems/5313752>
+- **3** Canada joins UK, European Commission, 'fesses up to being pwned by AI-enabled attackers <https://www.theregister.com/security/2026/12/01/canada-joins-uk-european-commission-fesses-up-to-being-pwned-by-ai-enabled-attackers/5313677>
+- **3** UK ministers blame AI-assisted hackers for benefits system meltdown <https://www.theregister.com/public-sector/2026/12/01/uk-ministers-blame-ai-assisted-hackers-for-benefits-system-meltdown/5313605>
+- **3** CISA warns of hackers using AI tools to target federal agencies <https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/>
+- **3** CISA responding to ‘numerous’ AI attacks on federal, state agencies <https://therecord.media/cisa-says-numerous-attacks-on-govs-artex-cairn-aofs>
+- **3** A major step change in AI's offensive cyber capability demands a response <https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response>
+- **2** The unfolding Jensen Huang scandal: a timeline <https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/>
+- **2** SpaceX is planning to launch $19 billion of chips into space every year <https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/>
+- **2** Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder <https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/>
+- **2** SpaceX wants to power Starmind data center by skirting major source air pollution regulations <https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/>
+- **2** Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’ <https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/>
+- **2** Huang defends China chip strategy, denies national security violations <https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/>
+- **2** AI rollup startup Aries Global lands $500M in nondilutive funding from General Catalyst <https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/>
+- **2** Google will allow you to opt out of AI training without losing your search history <https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history>
+- **2** Anthropic seemed poised to end privacy — then its research dropped <https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped>
+- **2** Google reportedly plans to ‘fundamentally shift’ Search with AI <https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report>
+- **2** Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’ <https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress>
+- **2** Nvidia reveals AI servers designed for SpaceX satellites that will launch next year <https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space>
+- **2** Anthropic’s bombshell cryptography breakthrough is kind of fine, actually <https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/>
+- **2** Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date <https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/>
+- **2** Canada warns some public websites may go offline after AI cyber threats <https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss>
+- **2** Anthropic says it has found theoretical weaknesses in encryption technology <https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss>
+- **2** OpenAI's latest models compromised a network simulation without human help or a built-in flaw <https://www.theregister.com/security/2026/12/01/openais-latest-models-compromised-a-network-simulation-without-human-help-or-a-built-in-flaw/5313838>
+- **2** Phew! AI hasn’t broken encryption and thrown the world into chaos <https://www.theregister.com/security/2026/12/01/phew-ai-hasnt-broken-encryption-and-thrown-the-world-into-chaos/5313561>
+- **2** UK probes suspected AI-powered cyberattack on pensions department <https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/>
+- **2** Canada says AI-driven attack breached its export permit system <https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/>
+- **2** Anthropic cryptography disclosure draws backlash after RSA panic <https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/>
+- **2** Google lets users opt out of AI training on Search activity without disabling Search history <https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/>
+- **2** Canada Spots AI Threats to Government Networks <https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks>
+- **2** Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC <https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc/>
+- **2** Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline <https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/>
+- **2** Anthropic Delays the Training of Its Latest AI Model Over Safety Concerns <https://www.securityweek.com/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/>
+- **2** NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI <https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/>
+- **2** NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents <https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents/>
+- **2** NCSC statement on recent post-quantum cryptography research <https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research>
+- 60 more graded 0-1
+
+## 2026-12-02 (Weary published: CellGemma: Predicting cell responses to help accelerate cancer research)
+- **3** The unfolding Jensen Huang scandal: a timeline <https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/>
+- **2** Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance <https://www.securityweek.com/federal-agencies-targeted-in-ai-assisted-attacks-as-cisa-fbi-release-guidance/>
+- **2** UK’s Hardest AI Hacking Test Doesn’t Survive Its First Round <https://www.securityweek.com/uks-hardest-ai-hacking-test-doesnt-survive-its-first-round/>
+- **2** NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI <https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/>
+- **2** A major step change in AI's offensive cyber capability demands a response <https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response>
+- 24 more graded 0-1
+
+## 2026-12-03 (Weary published: Joint statement on transition to post-quantum cryptography)
+- **3** Bitcoin prices plunge after warnings of AI cryptography risks <https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security>
+- **3** Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption <https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement>
+- **3** Tech companies issue urgent call for advanced security over AI threat <https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss>
+- **3** Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography <https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/>
+- **3** Joint statement on transition to post-quantum cryptography <https://www.anthropic.com/news/joint-statement-post-quantum-cryptography>
+- **2** Warren tears into Nvidia’s Huang over China chip sales and Trump ties <https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/>
+- **2** The Jensen Huang Scandal Has Only Gotten Worse <https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/>
+- **2** Zero-Click attacks in Microsoft 365 Copilot enabled data theft <https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/>
+- **2** UK cyber agency confirms new encryption threat, separate from Anthropic research <https://therecord.media/uk-cryptography-cyber-encryption>
+- 30 more graded 0-1
+
+## 2026-12-04 (Weary published: Could AI be used to predict pregnancy complications?)
+- **3** Jensen Huang’s testimony has made Nvidia’s mess a lot bigger <https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/>
+- **3** Nvidia shares tumble and US markets slide on ongoing AI concerns <https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss>
+- **3** Jensen Huang says AI chips were smuggled into China in bruising Senate hearing <https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss>
+- **2** OpenAI is restricting its independent evaluators, Apollo Research exec says <https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/>
+- **2** Trump is flip-flopping on Jensen Huang — or is he? <https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth>
+- **2** DoorDash systems were hacked using ‘automated AI tools’ <https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach>
+- **2** Tech giants agree to 10 rules for AI development after meeting with the King <https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss>
+- **2** Bitcoin hits two-year low over AI encryption fears <https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss>
+- **2** AI-wielding crooks help themselves to DoorDash user data <https://www.theregister.com/cyber-crime/2026/12/04/ai-wielding-crooks-help-themselves-to-doordash-user-data/5314694>
+- **2** Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor <https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor>
+- **2** DoorDash User Information Compromised in AI-Assisted Attack <https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/>
+- **2** American Bar Association: ‘AI-powered malicious activity’ has kept website down for 10 days <https://therecord.media/american-bar-extended-website-outage-ai-attacks>
+- **2** DOJ issues guidance on corporate use of AI, saying it will not be a ‘general regulator’ of deployment <https://therecord.media/artificial-intelligence-doj-regulation>
+- **2** DoorDash says AI tools used to steal user data <https://therecord.media/doordash-data-breach-used-ai-tools>
+- **2** Welcome Qwen 4: Cutting-edge intelligence on-device <https://huggingface.co/blog/qwen4>
+- 39 more graded 0-1
+
+## 2026-12-05 (Weary published: Big tech is selling urgency for post-quantum migration it will not have to complete for you)
+- **3** OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’ <https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/>
+- **3** OpenAI and Anthropic found ‘weaknesses’ in internet cryptography <https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography>
+- **3** Vagueposting Is Fueling AI-Related Encryption Panic <https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/>
+- **3** OpenAI and Anthropic say their discovery prompted US encryption warning <https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss>
+- **3** Anthropic, OpenAI confirm flaws in cryptography securing the internet <https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/>
+- **3** Joint statement from Anthropic and OpenAI on recent advances in cryptography <https://www.anthropic.com/news/joint-statement-cryptography>
+- **2** YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts <https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/>
+- **2** British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead <https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/>
+- 9 more graded 0-1
+
+## 2026-12-06 (Weary published: Time to Ground: Can GUI Grounding Match Human Efficiency?)
+- **3** Joint statement from Anthropic and OpenAI on recent advances in cryptography <https://www.anthropic.com/news/joint-statement-cryptography>
+- **2** Attorney General Todd Blanche doesn’t think Nvidia committed any crimes <https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/>
+- **2** YouTube is demonetizing AI music <https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music>
+- **2** FBI urges automated defenses against AI-powered cyberattacks <https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/>
+- 7 more graded 0-1
