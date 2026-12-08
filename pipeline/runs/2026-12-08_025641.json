@@ -1,0 +1,917 @@
+{
+  "day": "2026-12-08",
+  "mode": "live",
+  "started_at": "2026-12-08T02:56:41+00:00",
+  "discovered": [
+    {
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
+      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-07T23:21:34+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/"
+    },
+    {
+      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-07T21:23:35+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
+    },
+    {
+      "title": "Suno wants to redefine what counts as AI-generated music with new label",
+      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-07T20:00:00+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/"
+    },
+    {
+      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-07T15:47:33+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/"
+    },
+    {
+      "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "published": "2026-12-07T18:26:12+00:00",
+      "official": false,
+      "event": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
+    },
+    {
+      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "feed": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+      "published": "2026-12-07T18:28:21+00:00",
+      "official": false,
+      "event": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/"
+    },
+    {
+      "title": "Korea’s national AI datacenter cracked through an insecure Nvidia driver",
+      "url": "https://www.theregister.com/security/2026/12/08/koreas-national-ai-datacenter-cracked-through-an-insecure-nvidia-driver/5315179",
+      "feed": "https://www.theregister.com/security/headlines.atom",
+      "published": "2026-12-08T01:44:54+00:00",
+      "official": false,
+      "event": "https://www.theregister.com/security/2026/12/08/koreas-national-ai-datacenter-cracked-through-an-insecure-nvidia-driver/5315179"
+    },
+    {
+      "title": "Now we’re starting to see AI bots fake sign-in credentials after learning from past attacks",
+      "url": "https://www.theregister.com/security/2026/12/07/now-were-starting-to-see-ai-bots-fake-sign-in-credentials-after-learning-from-past-attacks/5315159",
+      "feed": "https://www.theregister.com/security/headlines.atom",
+      "published": "2026-12-07T22:38:15+00:00",
+      "official": false,
+      "event": "https://www.theregister.com/security/2026/12/07/now-were-starting-to-see-ai-bots-fake-sign-in-credentials-after-learning-from-past-attacks/5315159"
+    },
+    {
+      "title": "Google pays $75K bounty for executing code in feedback forms",
+      "url": "https://www.theregister.com/security/2026/12/07/google-pays-75k-bounty-for-executing-code-in-feedback-forms/5315091",
+      "feed": "https://www.theregister.com/security/headlines.atom",
+      "published": "2026-12-07T20:03:00+00:00",
+      "official": false,
+      "event": "https://www.theregister.com/security/2026/12/07/google-pays-75k-bounty-for-executing-code-in-feedback-forms/5315091"
+    },
+    {
+      "title": "OpenText offloads Webroot, Carbonite and Zix to private equity-backed Securonix",
+      "url": "https://www.theregister.com/security/2026/12/07/opentext-offloads-webroot-carbonite-and-zix-to-private-equity-backed-securonix/5315073",
+      "feed": "https://www.theregister.com/security/headlines.atom",
+      "published": "2026-12-07T19:30:00+00:00",
+      "official": false,
+      "event": "https://www.theregister.com/security/2026/12/07/opentext-offloads-webroot-carbonite-and-zix-to-private-equity-backed-securonix/5315073"
+    },
+    {
+      "title": "Max-severity TeamViewer bug chain gives attackers RCE: patch now",
+      "url": "https://www.theregister.com/security/2026/12/07/max-severity-teamviewer-bug-chain-gives-attackers-rce-patch-now/5315077",
+      "feed": "https://www.theregister.com/security/headlines.atom",
+      "published": "2026-12-07T19:02:00+00:00",
+      "official": false,
+      "event": "https://www.theregister.com/security/2026/12/07/max-severity-teamviewer-bug-chain-gives-attackers-rce-patch-now/5315077"
+    },
+    {
+      "title": "DoorDash data haul tops 273M email addresses",
+      "url": "https://www.theregister.com/security/2026/12/07/doordash-data-haul-tops-273m-email-addresses/5314992",
+      "feed": "https://www.theregister.com/security/headlines.atom",
+      "published": "2026-12-07T17:42:00+00:00",
+      "official": false,
+      "event": "https://www.theregister.com/security/2026/12/07/doordash-data-haul-tops-273m-email-addresses/5314992"
+    },
+    {
+      "title": "Ethereum Foundation flags BN254 as insecure and urges Tornado Cash withdrawals",
+      "url": "https://www.theregister.com/security/2026/12/07/ethereum-foundation-flags-bn254-as-insecure-and-urges-tornado-cash-withdrawals/5314941",
+      "feed": "https://www.theregister.com/security/headlines.atom",
+      "published": "2026-12-07T16:15:00+00:00",
+      "official": false,
+      "event": "https://www.theregister.com/security/2026/12/07/ethereum-foundation-flags-bn254-as-insecure-and-urges-tornado-cash-withdrawals/5314941"
+    },
+    {
+      "title": "Raising the stakes: Why trusted, action-grade data is non-negotiable for AI agents",
+      "url": "https://www.theregister.com/security/2026/12/07/sponsored-raising-the-stakes-why-trusted-action-grade-data-is-non-negotiable-for-ai-agents/5314650",
+      "feed": "https://www.theregister.com/security/headlines.atom",
+      "published": "2026-12-07T16:00:00+00:00",
+      "official": false,
+      "event": "https://www.theregister.com/security/2026/12/07/sponsored-raising-the-stakes-why-trusted-action-grade-data-is-non-negotiable-for-ai-agents/5314650"
+    },
+    {
+      "title": "AARP takes systems offline over AI-related security concerns",
+      "url": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-08T01:25:53+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/"
+    },
+    {
+      "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-07T22:32:02+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/"
+    },
+    {
+      "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-07T22:15:18+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/"
+    },
+    {
+      "title": "LG Energy Solution cyberattack disrupts global production",
+      "url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-07T20:30:40+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/"
+    },
+    {
+      "title": "HashiCorp GitHub breach exposes keys used to publish software",
+      "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-07T18:25:28+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/"
+    },
+    {
+      "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
+      "url": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-07T15:00:10+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/"
+    },
+    {
+      "title": "CISA Adds Critical Azure API Flaw to KEV Catalog",
+      "url": "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog",
+      "feed": "https://www.darkreading.com/rss.xml",
+      "published": "2026-12-07T22:53:21+00:00",
+      "official": false,
+      "event": "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog"
+    },
+    {
+      "title": "FBI: Artex Won't Wait for Human-Speed Containment Measures",
+      "url": "https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures",
+      "feed": "https://www.darkreading.com/rss.xml",
+      "published": "2026-12-07T21:35:47+00:00",
+      "official": false,
+      "event": "https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures"
+    },
+    {
+      "title": "Access Reviews Are Compliance Theater; Here's What Actually Reduces Risk",
+      "url": "https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk",
+      "feed": "https://www.darkreading.com/rss.xml",
+      "published": "2026-12-07T18:20:28+00:00",
+      "official": false,
+      "event": "https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk"
+    },
+    {
+      "title": "Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw",
+      "url": "https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day",
+      "feed": "https://www.darkreading.com/rss.xml",
+      "published": "2026-12-07T15:55:18+00:00",
+      "official": false,
+      "event": "https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day"
+    },
+    {
+      "title": "Under pressure from Australia, Meta says it has removed 1.5 million under-16 accounts",
+      "url": "https://therecord.media/australia-under-16-social-media-ban-meta",
+      "feed": "https://therecord.media/feed",
+      "published": "2026-12-07T20:44:00+00:00",
+      "official": false,
+      "event": "https://therecord.media/australia-under-16-social-media-ban-meta"
+    },
+    {
+      "title": "UN Refugee Agency says 660,000 impacted by data breach",
+      "url": "https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees",
+      "feed": "https://therecord.media/feed",
+      "published": "2026-12-07T16:22:00+00:00",
+      "official": false,
+      "event": "https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees"
+    },
+    {
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "feed": "https://blog.google/technology/ai/rss/",
+      "published": "2026-12-07T18:00:00+00:00",
+      "official": true,
+      "event": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/"
+    },
+    {
+      "title": "Meet Muse: Your Personal AI Agent, Now in the EU",
+      "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+      "feed": "https://about.fb.com/news/feed/",
+      "published": "2026-12-07T14:00:55+00:00",
+      "official": true,
+      "event": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/"
+    },
+    {
+      "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+      "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+      "feed": "https://blogs.nvidia.com/feed/",
+      "published": "2026-12-07T23:05:46+00:00",
+      "official": true,
+      "event": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/"
+    },
+    {
+      "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+      "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+      "feed": "https://blogs.nvidia.com/feed/",
+      "published": "2026-12-07T22:09:17+00:00",
+      "official": true,
+      "event": "https://blogs.nvidia.com/blog/neurips-open-models-research/"
+    },
+    {
+      "title": "Introducing Vernier, our new model that learns how the land shapes surface weather at high resolutions",
+      "url": "https://allenai.org/blog/weather-downscaling",
+      "feed": "https://allenai.org/rss.xml",
+      "published": "2026-12-07T08:00:00+00:00",
+      "official": true,
+      "event": "https://allenai.org/blog/weather-downscaling"
+    },
+    {
+      "title": "Why 65% of the Trust Work Behind One AI Agent Can Be Reused for the Next",
+      "url": "https://www.salesforce.com/blog/agentic-ai-trust-reuse/",
+      "feed": "https://www.salesforce.com/blog/category/ai-research/feed/",
+      "published": "2026-12-07T21:33:50+00:00",
+      "official": true,
+      "event": "https://www.salesforce.com/blog/agentic-ai-trust-reuse/"
+    },
+    {
+      "title": "Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
+      "feed": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "published": "2026-12-07T21:20:42+00:00",
+      "official": true,
+      "event": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/"
+    },
+    {
+      "title": "High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache",
+      "url": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/",
+      "feed": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "published": "2026-12-07T17:08:31+00:00",
+      "official": true,
+      "event": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/"
+    },
+    {
+      "title": "Unify multi-service authentication for AI agents with AgentCore Gateway",
+      "url": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/",
+      "feed": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "published": "2026-12-07T16:54:18+00:00",
+      "official": true,
+      "event": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/"
+    },
+    {
+      "title": "How Commonwealth Bank of Australia built agentic data lineage",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/",
+      "feed": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "published": "2026-12-07T16:45:13+00:00",
+      "official": true,
+      "event": "https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/"
+    },
+    {
+      "title": "Phoenix AWS Quick User Group gets hands-on with agentic AI",
+      "url": "https://aws.amazon.com/blogs/machine-learning/phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai/",
+      "feed": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "published": "2026-12-07T16:25:10+00:00",
+      "official": true,
+      "event": "https://aws.amazon.com/blogs/machine-learning/phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai/"
+    },
+    {
+      "title": "Bring dashboards, datasets, and agents into one AWS Quick conversation",
+      "url": "https://aws.amazon.com/blogs/machine-learning/bring-dashboards-datasets-and-agents-into-one-aws-quick-conversation/",
+      "feed": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "published": "2026-12-07T16:24:34+00:00",
+      "official": true,
+      "event": "https://aws.amazon.com/blogs/machine-learning/bring-dashboards-datasets-and-agents-into-one-aws-quick-conversation/"
+    },
+    {
+      "title": "Migrate your Microsoft Copilot agents to AWS Quick",
+      "url": "https://aws.amazon.com/blogs/machine-learning/migrate-your-microsoft-copilot-agents-to-aws-quick/",
+      "feed": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "published": "2026-12-07T16:24:27+00:00",
+      "official": true,
+      "event": "https://aws.amazon.com/blogs/machine-learning/migrate-your-microsoft-copilot-agents-to-aws-quick/"
+    },
+    {
+      "title": "Enforce content safety with guardrails with Policy in Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/enforce-content-safety-with-guardrails-with-policy-in-amazon-bedrock-agentcore/",
+      "feed": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "published": "2026-12-07T16:22:10+00:00",
+      "official": true,
+      "event": "https://aws.amazon.com/blogs/machine-learning/enforce-content-safety-with-guardrails-with-policy-in-amazon-bedrock-agentcore/"
+    },
+    {
+      "title": "Best practices for reducing image summarization costs with prompt engineering strategies",
+      "url": "https://aws.amazon.com/blogs/machine-learning/best-practices-for-reducing-image-summarization-costs-with-prompt-engineering-strategies/",
+      "feed": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "published": "2026-12-07T16:20:50+00:00",
+      "official": true,
+      "event": "https://aws.amazon.com/blogs/machine-learning/best-practices-for-reducing-image-summarization-costs-with-prompt-engineering-strategies/"
+    },
+    {
+      "title": "Governed AI at scale: How CNX built Dwight on Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/governed-ai-at-scale-how-cnx-built-dwight-on-amazon-bedrock/",
+      "feed": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "published": "2026-12-07T16:20:15+00:00",
+      "official": true,
+      "event": "https://aws.amazon.com/blogs/machine-learning/governed-ai-at-scale-how-cnx-built-dwight-on-amazon-bedrock/"
+    },
+    {
+      "title": "How to use prompt caching for LLMs on Amazon SageMaker AI",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-to-use-prompt-caching-for-llms-on-amazon-sagemaker-ai/",
+      "feed": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "published": "2026-12-07T16:19:03+00:00",
+      "official": true,
+      "event": "https://aws.amazon.com/blogs/machine-learning/how-to-use-prompt-caching-for-llms-on-amazon-sagemaker-ai/"
+    },
+    {
+      "title": "Governed AI access to file data with Nasuni and Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/governed-ai-access-to-file-data-with-nasuni-and-amazon-bedrock-agentcore/",
+      "feed": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "published": "2026-12-07T16:16:39+00:00",
+      "official": true,
+      "event": "https://aws.amazon.com/blogs/machine-learning/governed-ai-access-to-file-data-with-nasuni-and-amazon-bedrock-agentcore/"
+    },
+    {
+      "title": "Optimize biomedical database agents on AgentCore with reinforcement learning",
+      "url": "https://aws.amazon.com/blogs/machine-learning/optimize-biomedical-database-agents-on-agentcore-with-reinforcement-learning/",
+      "feed": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "published": "2026-12-07T16:15:32+00:00",
+      "official": true,
+      "event": "https://aws.amazon.com/blogs/machine-learning/optimize-biomedical-database-agents-on-agentcore-with-reinforcement-learning/"
+    },
+    {
+      "title": "Agentic OS: How AWS Quick runs and coordinates agents",
+      "url": "https://aws.amazon.com/blogs/machine-learning/agentic-os-how-aws-quick-runs-and-coordinates-agents/",
+      "feed": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "published": "2026-12-07T16:13:29+00:00",
+      "official": true,
+      "event": "https://aws.amazon.com/blogs/machine-learning/agentic-os-how-aws-quick-runs-and-coordinates-agents/"
+    },
+    {
+      "title": "Foundation first: an agentic approach to foundation model development",
+      "url": "https://aws.amazon.com/blogs/machine-learning/foundation-first-an-agentic-approach-to-foundation-model-development/",
+      "feed": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "published": "2026-12-07T16:12:16+00:00",
+      "official": true,
+      "event": "https://aws.amazon.com/blogs/machine-learning/foundation-first-an-agentic-approach-to-foundation-model-development/"
+    },
+    {
+      "title": "Build a governed generative AI inference solution on Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-a-governed-generative-ai-inference-solution-on-amazon-bedrock/",
+      "feed": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "published": "2026-12-07T16:10:22+00:00",
+      "official": true,
+      "event": "https://aws.amazon.com/blogs/machine-learning/build-a-governed-generative-ai-inference-solution-on-amazon-bedrock/"
+    },
+    {
+      "title": "Scale your existing agent CLI with AWS Batch and Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/scale-your-existing-agent-cli-with-aws-batch-and-amazon-bedrock/",
+      "feed": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "published": "2026-12-07T16:07:56+00:00",
+      "official": true,
+      "event": "https://aws.amazon.com/blogs/machine-learning/scale-your-existing-agent-cli-with-aws-batch-and-amazon-bedrock/"
+    },
+    {
+      "title": "How Telia scales team-owned AI agents on Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-telia-scales-team-owned-ai-agents-on-amazon-bedrock-agentcore/",
+      "feed": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "published": "2026-12-07T16:04:49+00:00",
+      "official": true,
+      "event": "https://aws.amazon.com/blogs/machine-learning/how-telia-scales-team-owned-ai-agents-on-amazon-bedrock-agentcore/"
+    },
+    {
+      "title": "How Carbon Arc builds data pipelines in hours with Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-carbon-arc-builds-data-pipelines-in-hours-with-amazon-bedrock-agentcore/",
+      "feed": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "published": "2026-12-07T16:03:32+00:00",
+      "official": true,
+      "event": "https://aws.amazon.com/blogs/machine-learning/how-carbon-arc-builds-data-pipelines-in-hours-with-amazon-bedrock-agentcore/"
+    },
+    {
+      "title": "Cross-agent semantic memory with Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/cross-agent-semantic-memory-with-amazon-bedrock-agentcore/",
+      "feed": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "published": "2026-12-07T16:01:53+00:00",
+      "official": true,
+      "event": "https://aws.amazon.com/blogs/machine-learning/cross-agent-semantic-memory-with-amazon-bedrock-agentcore/"
+    },
+    {
+      "title": "How enterprises are scaling agentic work with Gemini 4 Hydrogen and Neon on Google Cloud",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/gemini-4-hydrogen-and-gemini-4-neon-on-google-cloud/",
+      "feed": "https://cloudblog.withgoogle.com/products/ai-machine-learning/rss/",
+      "published": "2026-12-07T23:00:00+00:00",
+      "official": true,
+      "event": "https://cloud.google.com/blog/products/ai-machine-learning/gemini-4-hydrogen-and-gemini-4-neon-on-google-cloud/"
+    },
+    {
+      "title": "Automating CI/CD and AgentOps for BigQuery data agents",
+      "url": "https://cloud.google.com/blog/products/data-analytics/how-to-build-cicd-pipelines-for-bigquery-data-agents/",
+      "feed": "https://cloudblog.withgoogle.com/products/ai-machine-learning/rss/",
+      "published": "2026-12-07T17:00:00+00:00",
+      "official": true,
+      "event": "https://cloud.google.com/blog/products/data-analytics/how-to-build-cicd-pipelines-for-bigquery-data-agents/"
+    },
+    {
+      "title": "What does it mean to be a scientist in a world with AI?",
+      "url": "https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207",
+      "feed": "https://news.mit.edu/rss/topic/artificial-intelligence2",
+      "published": "2026-12-07T14:00:00+00:00",
+      "official": true,
+      "event": "https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207"
+    },
+    {
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
+      "feed": "https://www.cisa.gov/cybersecurity-advisories/alerts.xml",
+      "published": "2026-12-07T12:00:00+00:00",
+      "official": true,
+      "event": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog"
+    }
+  ],
+  "passes": [
+    {
+      "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/": 0.93,
+      "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/": 0.85,
+      "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect": 0.78,
+      "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/": 0.54,
+      "https://www.theregister.com/security/2026/12/08/koreas-national-ai-datacenter-cracked-through-an-insecure-nvidia-driver/5315179": 0.88,
+      "https://www.theregister.com/security/2026/12/07/now-were-starting-to-see-ai-bots-fake-sign-in-credentials-after-learning-from-past-attacks/5315159": 0.73,
+      "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/": 0.62,
+      "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/": 0.71,
+      "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/": 0.32,
+      "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/": 0.67,
+      "https://blogs.nvidia.com/blog/neurips-open-models-research/": 0.41,
+      "https://allenai.org/blog/weather-downscaling": 0.39,
+      "https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207": 0.22,
+      "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog": 0.58
+    },
+    {
+      "https://allenai.org/blog/weather-downscaling": 0.72,
+      "https://aws.amazon.com/blogs/machine-learning/build-a-governed-generative-ai-inference-solution-on-amazon-bedrock/": 0.42,
+      "https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207": 0.16,
+      "https://www.salesforce.com/blog/agentic-ai-trust-reuse/": 0.18,
+      "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/": 0.78,
+      "https://aws.amazon.com/blogs/machine-learning/how-to-use-prompt-caching-for-llms-on-amazon-sagemaker-ai/": 0.12,
+      "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/": 0.63,
+      "https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/": 0.11,
+      "https://blogs.nvidia.com/blog/neurips-open-models-research/": 0.55,
+      "https://aws.amazon.com/blogs/machine-learning/agentic-os-how-aws-quick-runs-and-coordinates-agents/": 0.22,
+      "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/": 0.09,
+      "https://aws.amazon.com/blogs/machine-learning/foundation-first-an-agentic-approach-to-foundation-model-development/": 0.08,
+      "https://aws.amazon.com/blogs/machine-learning/enforce-content-safety-with-guardrails-with-policy-in-amazon-bedrock-agentcore/": 0.14,
+      "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/": 0.74,
+      "https://aws.amazon.com/blogs/machine-learning/best-practices-for-reducing-image-summarization-costs-with-prompt-engineering-strategies/": 0.07,
+      "https://aws.amazon.com/blogs/machine-learning/migrate-your-microsoft-copilot-agents-to-aws-quick/": 0.16,
+      "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/": 0.37,
+      "https://aws.amazon.com/blogs/machine-learning/governed-ai-at-scale-how-cnx-built-dwight-on-amazon-bedrock/": 0.1,
+      "https://aws.amazon.com/blogs/machine-learning/how-carbon-arc-builds-data-pipelines-in-hours-with-amazon-bedrock-agentcore/": 0.08,
+      "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/": 0.13,
+      "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/": 0.31,
+      "https://www.theregister.com/security/2026/12/07/sponsored-raising-the-stakes-why-trusted-action-grade-data-is-non-negotiable-for-ai-agents/5314650": 0.03,
+      "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/": 0.52,
+      "https://aws.amazon.com/blogs/machine-learning/how-telia-scales-team-owned-ai-agents-on-amazon-bedrock-agentcore/": 0.09,
+      "https://aws.amazon.com/blogs/machine-learning/governed-ai-access-to-file-data-with-nasuni-and-amazon-bedrock-agentcore/": 0.1,
+      "https://cloud.google.com/blog/products/ai-machine-learning/gemini-4-hydrogen-and-gemini-4-neon-on-google-cloud/": 0.34,
+      "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/": 0.2,
+      "https://cloud.google.com/blog/products/data-analytics/how-to-build-cicd-pipelines-for-bigquery-data-agents/": 0.08,
+      "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect": 0.66,
+      "https://aws.amazon.com/blogs/machine-learning/scale-your-existing-agent-cli-with-aws-batch-and-amazon-bedrock/": 0.08,
+      "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/": 0.12,
+      "https://www.theregister.com/security/2026/12/07/now-were-starting-to-see-ai-bots-fake-sign-in-credentials-after-learning-from-past-attacks/5315159": 0.64,
+      "https://aws.amazon.com/blogs/machine-learning/optimize-biomedical-database-agents-on-agentcore-with-reinforcement-learning/": 0.09,
+      "https://aws.amazon.com/blogs/machine-learning/cross-agent-semantic-memory-with-amazon-bedrock-agentcore/": 0.14,
+      "https://aws.amazon.com/blogs/machine-learning/bring-dashboards-datasets-and-agents-into-one-aws-quick-conversation/": 0.1
+    }
+  ],
+  "second_look": [],
+  "ranking": [
+    {
+      "rank": 1,
+      "headline": "Meet Muse: Your Personal AI Agent, Now in the EU",
+      "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+      "kind": "news",
+      "importance": 0.65,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.5426
+    },
+    {
+      "rank": 2,
+      "headline": "Introducing Vernier, our new model that learns how the land shapes surface weather at high resolutions",
+      "url": "https://allenai.org/blog/weather-downscaling",
+      "kind": "news",
+      "importance": 0.555,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.4476
+    },
+    {
+      "rank": 3,
+      "headline": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+      "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+      "kind": "news",
+      "importance": 0.48,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.3538
+    },
+    {
+      "rank": 4,
+      "headline": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "kind": "news",
+      "importance": 0.835,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.31
+    },
+    {
+      "rank": 5,
+      "headline": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "kind": "news",
+      "importance": 0.815,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.29
+    },
+    {
+      "rank": 6,
+      "headline": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "kind": "news",
+      "importance": 0.72,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.195
+    },
+    {
+      "rank": 7,
+      "headline": "Now we’re starting to see AI bots fake sign-in credentials after learning from past attacks",
+      "url": "https://www.theregister.com/security/2026/12/07/now-were-starting-to-see-ai-bots-fake-sign-in-credentials-after-learning-from-past-attacks/5315159",
+      "kind": "news",
+      "importance": 0.685,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.16
+    },
+    {
+      "rank": 8,
+      "headline": "Build a governed generative AI inference solution on Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-a-governed-generative-ai-inference-solution-on-amazon-bedrock/",
+      "kind": "news",
+      "importance": 0.21,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.1026
+    },
+    {
+      "rank": 9,
+      "headline": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "kind": "news",
+      "importance": 0.22,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.0853
+    },
+    {
+      "rank": 10,
+      "headline": "What does it mean to be a scientist in a world with AI?",
+      "url": "https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207",
+      "kind": "news",
+      "importance": 0.19,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.0826
+    },
+    {
+      "rank": 11,
+      "headline": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+      "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+      "kind": "news",
+      "importance": 0.185,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.0776
+    },
+    {
+      "rank": 12,
+      "headline": "Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
+      "kind": "news",
+      "importance": 0.155,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.0476
+    },
+    {
+      "rank": 13,
+      "headline": "How enterprises are scaling agentic work with Gemini 4 Hydrogen and Neon on Google Cloud",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/gemini-4-hydrogen-and-gemini-4-neon-on-google-cloud/",
+      "kind": "news",
+      "importance": 0.17,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.0426
+    },
+    {
+      "rank": 14,
+      "headline": "Agentic OS: How AWS Quick runs and coordinates agents",
+      "url": "https://aws.amazon.com/blogs/machine-learning/agentic-os-how-aws-quick-runs-and-coordinates-agents/",
+      "kind": "news",
+      "importance": 0.11,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.0026
+    },
+    {
+      "rank": 15,
+      "headline": "Why 65% of the Trust Work Behind One AI Agent Can Be Reused for the Next",
+      "url": "https://www.salesforce.com/blog/agentic-ai-trust-reuse/",
+      "kind": "news",
+      "importance": 0.09,
+      "official": true,
+      "coverage": 1,
+      "rank_key": -0.0174
+    },
+    {
+      "rank": 16,
+      "headline": "Migrate your Microsoft Copilot agents to AWS Quick",
+      "url": "https://aws.amazon.com/blogs/machine-learning/migrate-your-microsoft-copilot-agents-to-aws-quick/",
+      "kind": "news",
+      "importance": 0.08,
+      "official": true,
+      "coverage": 1,
+      "rank_key": -0.0274
+    },
+    {
+      "rank": 17,
+      "headline": "Enforce content safety with guardrails with Policy in Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/enforce-content-safety-with-guardrails-with-policy-in-amazon-bedrock-agentcore/",
+      "kind": "news",
+      "importance": 0.07,
+      "official": true,
+      "coverage": 1,
+      "rank_key": -0.0374
+    },
+    {
+      "rank": 18,
+      "headline": "Cross-agent semantic memory with Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/cross-agent-semantic-memory-with-amazon-bedrock-agentcore/",
+      "kind": "news",
+      "importance": 0.07,
+      "official": true,
+      "coverage": 1,
+      "rank_key": -0.0374
+    },
+    {
+      "rank": 19,
+      "headline": "Unify multi-service authentication for AI agents with AgentCore Gateway",
+      "url": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/",
+      "kind": "news",
+      "importance": 0.065,
+      "official": true,
+      "coverage": 1,
+      "rank_key": -0.0424
+    },
+    {
+      "rank": 20,
+      "headline": "How to use prompt caching for LLMs on Amazon SageMaker AI",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-to-use-prompt-caching-for-llms-on-amazon-sagemaker-ai/",
+      "kind": "news",
+      "importance": 0.06,
+      "official": true,
+      "coverage": 1,
+      "rank_key": -0.0474
+    },
+    {
+      "rank": 21,
+      "headline": "How Commonwealth Bank of Australia built agentic data lineage",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/",
+      "kind": "news",
+      "importance": 0.055,
+      "official": true,
+      "coverage": 1,
+      "rank_key": -0.0524
+    },
+    {
+      "rank": 22,
+      "headline": "Governed AI at scale: How CNX built Dwight on Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/governed-ai-at-scale-how-cnx-built-dwight-on-amazon-bedrock/",
+      "kind": "news",
+      "importance": 0.05,
+      "official": true,
+      "coverage": 1,
+      "rank_key": -0.0574
+    },
+    {
+      "rank": 23,
+      "headline": "Governed AI access to file data with Nasuni and Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/governed-ai-access-to-file-data-with-nasuni-and-amazon-bedrock-agentcore/",
+      "kind": "news",
+      "importance": 0.05,
+      "official": true,
+      "coverage": 1,
+      "rank_key": -0.0574
+    },
+    {
+      "rank": 24,
+      "headline": "Bring dashboards, datasets, and agents into one AWS Quick conversation",
+      "url": "https://aws.amazon.com/blogs/machine-learning/bring-dashboards-datasets-and-agents-into-one-aws-quick-conversation/",
+      "kind": "news",
+      "importance": 0.05,
+      "official": true,
+      "coverage": 1,
+      "rank_key": -0.0574
+    },
+    {
+      "rank": 25,
+      "headline": "High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache",
+      "url": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/",
+      "kind": "news",
+      "importance": 0.045,
+      "official": true,
+      "coverage": 1,
+      "rank_key": -0.0624
+    },
+    {
+      "rank": 26,
+      "headline": "How Telia scales team-owned AI agents on Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-telia-scales-team-owned-ai-agents-on-amazon-bedrock-agentcore/",
+      "kind": "news",
+      "importance": 0.045,
+      "official": true,
+      "coverage": 1,
+      "rank_key": -0.0624
+    },
+    {
+      "rank": 27,
+      "headline": "Optimize biomedical database agents on AgentCore with reinforcement learning",
+      "url": "https://aws.amazon.com/blogs/machine-learning/optimize-biomedical-database-agents-on-agentcore-with-reinforcement-learning/",
+      "kind": "news",
+      "importance": 0.045,
+      "official": true,
+      "coverage": 1,
+      "rank_key": -0.0624
+    },
+    {
+      "rank": 28,
+      "headline": "Foundation first: an agentic approach to foundation model development",
+      "url": "https://aws.amazon.com/blogs/machine-learning/foundation-first-an-agentic-approach-to-foundation-model-development/",
+      "kind": "news",
+      "importance": 0.04,
+      "official": true,
+      "coverage": 1,
+      "rank_key": -0.0674
+    },
+    {
+      "rank": 29,
+      "headline": "How Carbon Arc builds data pipelines in hours with Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-carbon-arc-builds-data-pipelines-in-hours-with-amazon-bedrock-agentcore/",
+      "kind": "news",
+      "importance": 0.04,
+      "official": true,
+      "coverage": 1,
+      "rank_key": -0.0674
+    },
+    {
+      "rank": 30,
+      "headline": "Automating CI/CD and AgentOps for BigQuery data agents",
+      "url": "https://cloud.google.com/blog/products/data-analytics/how-to-build-cicd-pipelines-for-bigquery-data-agents/",
+      "kind": "news",
+      "importance": 0.04,
+      "official": true,
+      "coverage": 1,
+      "rank_key": -0.0674
+    },
+    {
+      "rank": 31,
+      "headline": "Scale your existing agent CLI with AWS Batch and Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/scale-your-existing-agent-cli-with-aws-batch-and-amazon-bedrock/",
+      "kind": "news",
+      "importance": 0.04,
+      "official": true,
+      "coverage": 1,
+      "rank_key": -0.0674
+    },
+    {
+      "rank": 32,
+      "headline": "Best practices for reducing image summarization costs with prompt engineering strategies",
+      "url": "https://aws.amazon.com/blogs/machine-learning/best-practices-for-reducing-image-summarization-costs-with-prompt-engineering-strategies/",
+      "kind": "news",
+      "importance": 0.035,
+      "official": true,
+      "coverage": 1,
+      "rank_key": -0.0724
+    },
+    {
+      "rank": 33,
+      "headline": "Korea’s national AI datacenter cracked through an insecure Nvidia driver",
+      "url": "https://www.theregister.com/security/2026/12/08/koreas-national-ai-datacenter-cracked-through-an-insecure-nvidia-driver/5315179",
+      "kind": "news",
+      "importance": 0.44,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.085
+    },
+    {
+      "rank": 34,
+      "headline": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+      "kind": "news",
+      "importance": 0.355,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.17
+    },
+    {
+      "rank": 35,
+      "headline": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "kind": "news",
+      "importance": 0.37,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.175
+    },
+    {
+      "rank": 36,
+      "headline": "AARP takes systems offline over AI-related security concerns",
+      "url": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
+      "kind": "news",
+      "importance": 0.31,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.215
+    },
+    {
+      "rank": 37,
+      "headline": "CISA Adds Critical Azure API Flaw to KEV Catalog",
+      "url": "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog",
+      "kind": "news",
+      "importance": 0.29,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.235
+    },
+    {
+      "rank": 38,
+      "headline": "Suno wants to redefine what counts as AI-generated music with new label",
+      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+      "kind": "news",
+      "importance": 0.26,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.265
+    },
+    {
+      "rank": 39,
+      "headline": "Raising the stakes: Why trusted, action-grade data is non-negotiable for AI agents",
+      "url": "https://www.theregister.com/security/2026/12/07/sponsored-raising-the-stakes-why-trusted-action-grade-data-is-non-negotiable-for-ai-agents/5314650",
+      "kind": "news",
+      "importance": 0.015,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.51
+    }
+  ],
+  "tries": [
+    {
+      "headline": "Meet Muse: Your Personal AI Agent, Now in the EU",
+      "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+      "kind": "news",
+      "official": true,
+      "outcome": "verified",
+      "reason": ""
+    }
+  ],
+  "outcome": {
+    "published": "meta-makes-muse-personal-ai-agent-available-in-the-eu",
+    "live": true
+  }
+}
