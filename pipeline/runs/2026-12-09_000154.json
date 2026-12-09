@@ -1,0 +1,1080 @@
+{
+  "day": "2026-12-09",
+  "mode": "live",
+  "started_at": "2026-12-09T00:01:54+00:00",
+  "discovered": [
+    {
+      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+      "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-08T23:54:44+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/"
+    },
+    {
+      "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-08T23:06:51+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/"
+    },
+    {
+      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+      "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-08T20:32:13+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/"
+    },
+    {
+      "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+      "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-08T20:08:46+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/"
+    },
+    {
+      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-08T19:45:07+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
+    },
+    {
+      "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+      "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-08T18:04:02+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/"
+    },
+    {
+      "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+      "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-08T18:00:00+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/"
+    },
+    {
+      "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+      "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-08T17:00:38+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/"
+    },
+    {
+      "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
+      "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-08T17:00:00+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/"
+    },
+    {
+      "title": "Nori launches an AI agent to help families manage their everyday lives",
+      "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-08T16:00:00+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/"
+    },
+    {
+      "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
+      "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-08T16:00:00+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/"
+    },
+    {
+      "title": "Nvidia keeps finding out about chip diversion from journalists",
+      "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-08T15:47:40+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/"
+    },
+    {
+      "title": "Roblox brings its AI game creation tool Build to the US",
+      "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-08T15:41:08+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/"
+    },
+    {
+      "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+      "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-08T15:01:22+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/"
+    },
+    {
+      "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+      "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-08T14:00:00+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/"
+    },
+    {
+      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+      "feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "published": "2026-12-08T21:31:00+00:00",
+      "official": false,
+      "event": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
+    },
+    {
+      "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+      "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+      "feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "published": "2026-12-08T19:40:46+00:00",
+      "official": false,
+      "event": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj"
+    },
+    {
+      "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+      "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+      "feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "published": "2026-12-08T18:21:20+00:00",
+      "official": false,
+      "event": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety"
+    },
+    {
+      "title": "Canva’s new AI agent can design across its entire platform",
+      "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+      "feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "published": "2026-12-08T18:00:00+00:00",
+      "official": false,
+      "event": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch"
+    },
+    {
+      "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
+      "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+      "feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "published": "2026-12-08T17:00:00+00:00",
+      "official": false,
+      "event": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator"
+    },
+    {
+      "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
+      "url": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
+      "feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "published": "2026-12-08T16:00:00+00:00",
+      "official": false,
+      "event": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones"
+    },
+    {
+      "title": "The Verge’s 2026 in review",
+      "url": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
+      "feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "published": "2026-12-08T13:35:49+00:00",
+      "official": false,
+      "event": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables"
+    },
+    {
+      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+      "feed": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+      "published": "2026-12-08T17:00:00+00:00",
+      "official": false,
+      "event": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/"
+    },
+    {
+      "title": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
+      "url": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
+      "feed": "https://www.wired.com/feed/tag/ai/latest/rss",
+      "published": "2026-12-08T17:00:00+00:00",
+      "official": false,
+      "event": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/"
+    },
+    {
+      "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
+      "url": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
+      "feed": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+      "published": "2026-12-08T23:21:10+00:00",
+      "official": false,
+      "event": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "World on borrowed time with AI safety, Microsoft warns",
+      "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+      "feed": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+      "published": "2026-12-08T17:47:05+00:00",
+      "official": false,
+      "event": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Final Patch Tuesday of 2026 puts Microsoft on the naughty list with 1,329 CVEs, 2 zero-days",
+      "url": "https://www.theregister.com/patches/2026/12/08/final-patch-tuesday-of-2026-puts-microsoft-on-the-naughty-list-with-1329-cves-2-zero-days/5315419",
+      "feed": "https://www.theregister.com/security/headlines.atom",
+      "published": "2026-12-08T21:46:25+00:00",
+      "official": false,
+      "event": "https://www.theregister.com/patches/2026/12/08/final-patch-tuesday-of-2026-puts-microsoft-on-the-naughty-list-with-1329-cves-2-zero-days/5315419"
+    },
+    {
+      "title": "Nine-year-old Linux kernel bug could let attackers snoop, hijack network traffic",
+      "url": "https://www.theregister.com/security/2026/12/08/nine-year-old-linux-kernel-bug-could-let-attackers-snoop-hijack-network-traffic/5315371",
+      "feed": "https://www.theregister.com/security/headlines.atom",
+      "published": "2026-12-08T18:46:00+00:00",
+      "official": false,
+      "event": "https://www.theregister.com/security/2026/12/08/nine-year-old-linux-kernel-bug-could-let-attackers-snoop-hijack-network-traffic/5315371"
+    },
+    {
+      "title": "Fortra pulls Cobalt Strike licenses after suspected AI-powered intrusion",
+      "url": "https://www.theregister.com/security/2026/12/08/fortra-pulls-cobalt-strike-licenses-after-suspected-ai-powered-intrusion/5315353",
+      "feed": "https://www.theregister.com/security/headlines.atom",
+      "published": "2026-12-08T16:46:00+00:00",
+      "official": false,
+      "event": "https://www.theregister.com/security/2026/12/08/fortra-pulls-cobalt-strike-licenses-after-suspected-ai-powered-intrusion/5315353"
+    },
+    {
+      "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-08T22:56:57+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/"
+    },
+    {
+      "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-08T22:26:09+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/"
+    },
+    {
+      "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
+      "url": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-08T21:55:55+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/"
+    },
+    {
+      "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
+      "url": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-08T20:55:48+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/"
+    },
+    {
+      "title": "Microsoft releases Windows 10 KB5134642 extended security update",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-08T19:55:16+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/"
+    },
+    {
+      "title": "Texas Workforce Commission down for days amid account hijack reports",
+      "url": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-08T19:34:56+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/"
+    },
+    {
+      "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-08T19:03:53+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/"
+    },
+    {
+      "title": "New macOS malware hides remote access behind virtual display",
+      "url": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-08T18:55:03+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/"
+    },
+    {
+      "title": "Windows 11 KB5135566 & KB5131087 cumulative updates released",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-08T18:41:02+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/"
+    },
+    {
+      "title": "Nestlé investigates cyberattack claimed by two hacking groups",
+      "url": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-08T16:41:24+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/"
+    },
+    {
+      "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-08T15:01:11+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/"
+    },
+    {
+      "title": "Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes",
+      "url": "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes",
+      "feed": "https://www.darkreading.com/rss.xml",
+      "published": "2026-12-08T22:35:06+00:00",
+      "official": false,
+      "event": "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes"
+    },
+    {
+      "title": "Insecure, Vibe-Coded MCP Servers Are Jeopardizing the AI Ecosystem",
+      "url": "https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem",
+      "feed": "https://www.darkreading.com/rss.xml",
+      "published": "2026-12-08T21:38:32+00:00",
+      "official": false,
+      "event": "https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem"
+    },
+    {
+      "title": "Massive GitHub Infostealer Campaign Faked Legitimacy for Months",
+      "url": "https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months",
+      "feed": "https://www.darkreading.com/rss.xml",
+      "published": "2026-12-08T21:19:05+00:00",
+      "official": false,
+      "event": "https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months"
+    },
+    {
+      "title": "Ready, Set, Remediate! Lessons From the Outlook Outage & Beyond",
+      "url": "https://www.darkreading.com/cybersecurity-operations/lessons-outlook-outage-remediate-fast",
+      "feed": "https://www.darkreading.com/rss.xml",
+      "published": "2026-12-08T18:37:33+00:00",
+      "official": false,
+      "event": "https://www.darkreading.com/cybersecurity-operations/lessons-outlook-outage-remediate-fast"
+    },
+    {
+      "title": "Mirai's IoT/OT Threat Dominance Exposes Persistent Security Gaps",
+      "url": "https://www.darkreading.com/ics-ot-security/mirais-iot-ot-threat-dominance-security-gaps",
+      "feed": "https://www.darkreading.com/rss.xml",
+      "published": "2026-12-08T15:35:21+00:00",
+      "official": false,
+      "event": "https://www.darkreading.com/ics-ot-security/mirais-iot-ot-threat-dominance-security-gaps"
+    },
+    {
+      "title": "Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day",
+      "url": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-08T18:58:50+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/"
+    },
+    {
+      "title": "Kora Security Emerges From Stealth Mode With $20 Million in Funding",
+      "url": "https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-08T16:29:40+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/"
+    },
+    {
+      "title": "Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity",
+      "url": "https://www.securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-08T16:00:00+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity/"
+    },
+    {
+      "title": "SAP Patches Critical Flaws on December 2026 Patch Day",
+      "url": "https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-08T15:02:56+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/"
+    },
+    {
+      "title": "HashiCorp Restricts Software Releases Following Cyberattack",
+      "url": "https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-08T13:29:32+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/"
+    },
+    {
+      "title": "UK unveils rules to ban children under 16 from social media starting in May",
+      "url": "https://therecord.media/uk-unveils-rules-to-ban-children-under-16-from-social-media",
+      "feed": "https://therecord.media/feed",
+      "published": "2026-12-08T21:30:00+00:00",
+      "official": false,
+      "event": "https://therecord.media/uk-unveils-rules-to-ban-children-under-16-from-social-media"
+    },
+    {
+      "title": "Major cyber info-sharing law would get a brief reprieve under House spending bill",
+      "url": "https://therecord.media/cisa-2015-info-sharing-renewal-house-cr",
+      "feed": "https://therecord.media/feed",
+      "published": "2026-12-08T19:23:00+00:00",
+      "official": false,
+      "event": "https://therecord.media/cisa-2015-info-sharing-renewal-house-cr"
+    },
+    {
+      "title": "Australian postal service hack impacts 5 million, exposes employee salary and investment data",
+      "url": "https://therecord.media/australia-post-hacked-employee-customer-data-breached",
+      "feed": "https://therecord.media/feed",
+      "published": "2026-12-08T18:08:00+00:00",
+      "official": false,
+      "event": "https://therecord.media/australia-post-hacked-employee-customer-data-breached"
+    },
+    {
+      "title": "Farm equipment giant AGCO reports business and manufacturing disruption after cyberattack",
+      "url": "https://therecord.media/agco-agriculture-company-ptx-hacked",
+      "feed": "https://therecord.media/feed",
+      "published": "2026-12-08T15:45:00+00:00",
+      "official": false,
+      "event": "https://therecord.media/agco-agriculture-company-ptx-hacked"
+    },
+    {
+      "title": "California lawmakers push aggressive new AI safety legislation",
+      "url": "https://therecord.media/california-lawmakers-push-ai-safety-legislation",
+      "feed": "https://therecord.media/feed",
+      "published": "2026-12-08T15:08:00+00:00",
+      "official": false,
+      "event": "https://therecord.media/california-lawmakers-push-ai-safety-legislation"
+    },
+    {
+      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "feed": "https://blog.google/technology/ai/rss/",
+      "published": "2026-12-08T17:00:00+00:00",
+      "official": true,
+      "event": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
+    },
+    {
+      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+      "feed": "https://blog.google/technology/ai/rss/",
+      "published": "2026-12-08T17:00:00+00:00",
+      "official": true,
+      "event": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/"
+    },
+    {
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "feed": "https://deepmind.google/blog/rss.xml",
+      "published": "2026-12-08T14:20:38+00:00",
+      "official": true,
+      "event": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
+    },
+    {
+      "title": "Global models, local rivers: our flood forecasting pilot with the WMO",
+      "url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
+      "feed": "https://research.google/blog/rss/",
+      "published": "2026-12-08T22:34:04+00:00",
+      "official": true,
+      "event": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/"
+    },
+    {
+      "title": "AI safety can’t wait—We need bold action now to protect the public",
+      "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+      "feed": "https://blogs.microsoft.com/feed/",
+      "published": "2026-12-08T12:00:02+00:00",
+      "official": true,
+      "event": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+    },
+    {
+      "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+      "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+      "feed": "https://blogs.nvidia.com/feed/",
+      "published": "2026-12-08T16:12:03+00:00",
+      "official": true,
+      "event": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/"
+    },
+    {
+      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "url": "https://allenai.org/blog/specter3",
+      "feed": "https://allenai.org/rss.xml",
+      "published": "2026-12-08T08:00:00+00:00",
+      "official": true,
+      "event": "https://allenai.org/blog/specter3"
+    },
+    {
+      "title": "Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200",
+      "url": "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/",
+      "feed": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "published": "2026-12-08T21:36:23+00:00",
+      "official": true,
+      "event": "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/"
+    },
+    {
+      "title": "Get transcripts in seconds with the new Amazon Transcribe synchronous API",
+      "url": "https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api/",
+      "feed": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "published": "2026-12-08T21:31:51+00:00",
+      "official": true,
+      "event": "https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api/"
+    },
+    {
+      "title": "How CentralSquare builds and tests software with AI-driven development",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development/",
+      "feed": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "published": "2026-12-08T19:52:51+00:00",
+      "official": true,
+      "event": "https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development/"
+    },
+    {
+      "title": "Deploy AI agents with layered, policy-governed isolation using Strands Box on Amazon Bedrock AgentCore runtime",
+      "url": "https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/",
+      "feed": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "published": "2026-12-08T19:17:05+00:00",
+      "official": true,
+      "event": "https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/"
+    },
+    {
+      "title": "Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation",
+      "url": "https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/",
+      "feed": "https://developer.nvidia.com/blog/feed/",
+      "published": "2026-12-08T18:23:01+00:00",
+      "official": true,
+      "event": "https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/"
+    },
+    {
+      "title": "Reduce Reference Bias and Improve Splice Junction Detection with NVIDIA Parabricks and DeepSAP",
+      "url": "https://developer.nvidia.com/blog/reduce-reference-bias-and-improve-splice-junction-detection-with-nvidia-parabricks-and-deepsap/",
+      "feed": "https://developer.nvidia.com/blog/feed/",
+      "published": "2026-12-08T17:24:54+00:00",
+      "official": true,
+      "event": "https://developer.nvidia.com/blog/reduce-reference-bias-and-improve-splice-junction-detection-with-nvidia-parabricks-and-deepsap/"
+    },
+    {
+      "title": "Run Global Kilometer-Scale Weather Simulations with 50x More Energy Efficiency",
+      "url": "https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency/",
+      "feed": "https://developer.nvidia.com/blog/feed/",
+      "published": "2026-12-08T17:00:00+00:00",
+      "official": true,
+      "event": "https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency/"
+    },
+    {
+      "title": "Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell",
+      "url": "https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell/",
+      "feed": "https://developer.nvidia.com/blog/feed/",
+      "published": "2026-12-08T15:33:42+00:00",
+      "official": true,
+      "event": "https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell/"
+    },
+    {
+      "title": "Building a bug-fixing agent that proves its patches and gets better as it learns",
+      "url": "https://cloud.google.com/blog/topics/systems/bugfixagent-uses-gemini-to-automate-patch-remediation-at-scale/",
+      "feed": "https://cloudblog.withgoogle.com/products/ai-machine-learning/rss/",
+      "published": "2026-12-08T17:00:00+00:00",
+      "official": true,
+      "event": "https://cloud.google.com/blog/topics/systems/bugfixagent-uses-gemini-to-automate-patch-remediation-at-scale/"
+    },
+    {
+      "title": "Introducing Nano Banana 3: Precision and control over every image, at enterprise scale",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3/",
+      "feed": "https://cloudblog.withgoogle.com/products/ai-machine-learning/rss/",
+      "published": "2026-12-08T17:00:00+00:00",
+      "official": true,
+      "event": "https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3/"
+    },
+    {
+      "title": "The ultimate Nano Banana 3 prompting guide",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana/",
+      "feed": "https://cloudblog.withgoogle.com/products/ai-machine-learning/rss/",
+      "published": "2026-12-08T17:00:00+00:00",
+      "official": true,
+      "event": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana/"
+    },
+    {
+      "title": "Data centers can produce pollution that is detectable from space, MIT study finds",
+      "url": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208",
+      "feed": "https://news.mit.edu/rss/topic/artificial-intelligence2",
+      "published": "2026-12-09T19:20:00+00:00",
+      "official": true,
+      "event": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208"
+    },
+    {
+      "title": "MIT hosts first annual gathering of Leinweber Physics Postdoctoral Fellows to discuss the future of physics",
+      "url": "https://news.mit.edu/2026/mit-hosts-first-annual-gathering-leinweber-physics-postdoctoral-fellows-1208",
+      "feed": "https://news.mit.edu/rss/topic/artificial-intelligence2",
+      "published": "2026-12-08T21:50:00+00:00",
+      "official": true,
+      "event": "https://news.mit.edu/2026/mit-hosts-first-annual-gathering-leinweber-physics-postdoctoral-fellows-1208"
+    },
+    {
+      "title": "SIM swap fraud: how criminals use phone numbers to access your online accounts",
+      "url": "https://www.ncsc.gov.uk/blogs/sim-swap-fraud-how-criminals-use-phone-numbers-to-access-your-online-accounts",
+      "feed": "https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml",
+      "published": "2026-12-08T12:00:00+00:00",
+      "official": true,
+      "event": "https://www.ncsc.gov.uk/blogs/sim-swap-fraud-how-criminals-use-phone-numbers-to-access-your-online-accounts"
+    }
+  ],
+  "passes": [
+    {
+      "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/": 0.93,
+      "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/": 0.82,
+      "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/": 0.76,
+      "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/": 0.71,
+      "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/": 0.9,
+      "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/": 0.62,
+      "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/": 0.88,
+      "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/": 0.58,
+      "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss": 0.91,
+      "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss": 0.83,
+      "https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem": 0.66,
+      "https://www.securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity/": 0.56,
+      "https://therecord.media/california-lawmakers-push-ai-safety-legislation": 0.79,
+      "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/": 0.84,
+      "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/": 0.77,
+      "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/": 0.8,
+      "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/": 0.52,
+      "https://allenai.org/blog/specter3": 0.64,
+      "https://cloud.google.com/blog/topics/systems/bugfixagent-uses-gemini-to-automate-patch-remediation-at-scale/": 0.73,
+      "https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3/": 0.75,
+      "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana/": 0.41,
+      "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/": 0.55,
+      "https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api/": 0.57,
+      "https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/": 0.61,
+      "https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/": 0.49,
+      "https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency/": 0.6,
+      "https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell/": 0.53
+    },
+    {
+      "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/": 0.34,
+      "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/": 0.58,
+      "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety": 0.42,
+      "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/": 0.39,
+      "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/": 0.24,
+      "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana/": 0.18,
+      "https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem": 0.43,
+      "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/": 0.4,
+      "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch": 0.37,
+      "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/": 0.38,
+      "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research": 0.55,
+      "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/": 0.2,
+      "https://therecord.media/california-lawmakers-push-ai-safety-legislation": 0.64,
+      "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/": 0.56,
+      "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss": 0.43,
+      "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/": 0.21,
+      "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/": 0.53,
+      "https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/": 0.23,
+      "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/": 0.67,
+      "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator": 0.31,
+      "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/": 0.22,
+      "https://allenai.org/blog/specter3": 0.29,
+      "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/": 0.35,
+      "https://cloud.google.com/blog/topics/systems/bugfixagent-uses-gemini-to-automate-patch-remediation-at-scale/": 0.32,
+      "https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3/": 0.33,
+      "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/": 0.3,
+      "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/": 0.47,
+      "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/": 0.19,
+      "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/": 0.31
+    }
+  ],
+  "second_look": [
+    {
+      "headline": "Ready, Set, Remediate! Lessons From the Outlook Outage & Beyond",
+      "url": "https://www.darkreading.com/cybersecurity-operations/lessons-outlook-outage-remediate-fast",
+      "outcome": "unreadable: HTTPError: HTTP Error 403: Forbidden"
+    }
+  ],
+  "ranking": [
+    {
+      "rank": 1,
+      "headline": "AI safety can’t wait—We need bold action now to protect the public",
+      "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+      "kind": "news",
+      "importance": 0.6,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.4929
+    },
+    {
+      "rank": 2,
+      "headline": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "kind": "news",
+      "importance": 0.595,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.4879
+    },
+    {
+      "rank": 3,
+      "headline": "Introducing Nano Banana 3: Precision and control over every image, at enterprise scale",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3/",
+      "kind": "news",
+      "importance": 0.54,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.4329
+    },
+    {
+      "rank": 4,
+      "headline": "Nano Banana 3 brings precise creative control to your images",
+      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "kind": "news",
+      "importance": 0.535,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.4279
+    },
+    {
+      "rank": 5,
+      "headline": "Building a bug-fixing agent that proves its patches and gets better as it learns",
+      "url": "https://cloud.google.com/blog/topics/systems/bugfixagent-uses-gemini-to-automate-patch-remediation-at-scale/",
+      "kind": "news",
+      "importance": 0.525,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.3964
+    },
+    {
+      "rank": 6,
+      "headline": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "url": "https://allenai.org/blog/specter3",
+      "kind": "news",
+      "importance": 0.465,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.3579
+    },
+    {
+      "rank": 7,
+      "headline": "Deploy AI agents with layered, policy-governed isolation using Strands Box on Amazon Bedrock AgentCore runtime",
+      "url": "https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/",
+      "kind": "news",
+      "importance": 0.42,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.3129
+    },
+    {
+      "rank": 8,
+      "headline": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+      "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+      "kind": "news",
+      "importance": 0.365,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.2579
+    },
+    {
+      "rank": 9,
+      "headline": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+      "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+      "kind": "news",
+      "importance": 0.775,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.2313
+    },
+    {
+      "rank": 10,
+      "headline": "Run Global Kilometer-Scale Weather Simulations with 50x More Energy Efficiency",
+      "url": "https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency/",
+      "kind": "news",
+      "importance": 0.3,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.1929
+    },
+    {
+      "rank": 11,
+      "headline": "California lawmakers push aggressive new AI safety legislation",
+      "url": "https://therecord.media/california-lawmakers-push-ai-safety-legislation",
+      "kind": "news",
+      "importance": 0.715,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.19
+    },
+    {
+      "rank": 12,
+      "headline": "The ultimate Nano Banana 3 prompting guide",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana/",
+      "kind": "news",
+      "importance": 0.295,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.1879
+    },
+    {
+      "rank": 13,
+      "headline": "Global models, local rivers: our flood forecasting pilot with the WMO",
+      "url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
+      "kind": "news",
+      "importance": 0.29,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.1829
+    },
+    {
+      "rank": 14,
+      "headline": "Get transcripts in seconds with the new Amazon Transcribe synchronous API",
+      "url": "https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api/",
+      "kind": "news",
+      "importance": 0.285,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.1779
+    },
+    {
+      "rank": 15,
+      "headline": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "kind": "news",
+      "importance": 0.7,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.175
+    },
+    {
+      "rank": 16,
+      "headline": "Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200",
+      "url": "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/",
+      "kind": "news",
+      "importance": 0.275,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.1679
+    },
+    {
+      "rank": 17,
+      "headline": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "kind": "news",
+      "importance": 0.69,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.165
+    },
+    {
+      "rank": 18,
+      "headline": "Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell",
+      "url": "https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell/",
+      "kind": "news",
+      "importance": 0.265,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.1579
+    },
+    {
+      "rank": 19,
+      "headline": "Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation",
+      "url": "https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/",
+      "kind": "news",
+      "importance": 0.245,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.1379
+    },
+    {
+      "rank": 20,
+      "headline": "World on borrowed time with AI safety, Microsoft warns",
+      "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+      "kind": "news",
+      "importance": 0.63,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.105
+    },
+    {
+      "rank": 21,
+      "headline": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+      "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+      "kind": "news",
+      "importance": 0.55,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.025
+    },
+    {
+      "rank": 22,
+      "headline": "Insecure, Vibe-Coded MCP Servers Are Jeopardizing the AI Ecosystem",
+      "url": "https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem",
+      "kind": "news",
+      "importance": 0.545,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.02
+    },
+    {
+      "rank": 23,
+      "headline": "Google’s Nano Banana 3 adds layers to take on pro image editing",
+      "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+      "kind": "news",
+      "importance": 0.535,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.01
+    },
+    {
+      "rank": 24,
+      "headline": "AI warning from doctors as families blame ChatGPT for sons' deaths",
+      "url": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
+      "kind": "news",
+      "importance": 0.455,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.07
+    },
+    {
+      "rank": 25,
+      "headline": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+      "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+      "kind": "news",
+      "importance": 0.45,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.075
+    },
+    {
+      "rank": 26,
+      "headline": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
+      "url": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
+      "kind": "news",
+      "importance": 0.39,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.155
+    },
+    {
+      "rank": 27,
+      "headline": "Roblox brings its AI game creation tool Build to the US",
+      "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+      "kind": "news",
+      "importance": 0.31,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.215
+    },
+    {
+      "rank": 28,
+      "headline": "Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity",
+      "url": "https://www.securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity/",
+      "kind": "news",
+      "importance": 0.28,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.245
+    },
+    {
+      "rank": 29,
+      "headline": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+      "kind": "news",
+      "importance": 0.275,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.25
+    },
+    {
+      "rank": 30,
+      "headline": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
+      "kind": "news",
+      "importance": 0.265,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.26
+    },
+    {
+      "rank": 31,
+      "headline": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+      "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+      "kind": "news",
+      "importance": 0.21,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.315
+    },
+    {
+      "rank": 32,
+      "headline": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+      "kind": "news",
+      "importance": 0.19,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.335
+    },
+    {
+      "rank": 33,
+      "headline": "Canva’s new AI agent can design across its entire platform",
+      "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+      "kind": "news",
+      "importance": 0.185,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.365
+    },
+    {
+      "rank": 34,
+      "headline": "Nori launches an AI agent to help families manage their everyday lives",
+      "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+      "kind": "news",
+      "importance": 0.17,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.3764
+    },
+    {
+      "rank": 35,
+      "headline": "Google’s Nano Banana 3 AI image generator can match your custom style",
+      "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+      "kind": "news",
+      "importance": 0.155,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.3887
+    },
+    {
+      "rank": 36,
+      "headline": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+      "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+      "kind": "news",
+      "importance": 0.12,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.405
+    },
+    {
+      "rank": 37,
+      "headline": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
+      "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
+      "kind": "news",
+      "importance": 0.11,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.415
+    },
+    {
+      "rank": 38,
+      "headline": "Concept raises $18M to teach AI agents how to be good coworkers",
+      "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+      "kind": "news",
+      "importance": 0.095,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.43
+    }
+  ],
+  "tries": [
+    {
+      "headline": "AI safety can’t wait—We need bold action now to protect the public",
+      "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+      "kind": "news",
+      "official": true,
+      "outcome": "verified",
+      "reason": ""
+    }
+  ],
+  "outcome": {
+    "published": "microsoft-urges-government-ai-testing-and-release-limits-for-frontier-models",
+    "live": true
+  }
+}
