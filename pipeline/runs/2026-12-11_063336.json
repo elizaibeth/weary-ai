@@ -1,0 +1,802 @@
+{
+  "day": "2026-12-11",
+  "mode": "live",
+  "started_at": "2026-12-11T06:33:36+00:00",
+  "discovered": [
+    {
+      "title": "Nvidia’s stock gives back its Huang bump entirely",
+      "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-11T00:55:42+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/"
+    },
+    {
+      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-10T21:20:03+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
+    },
+    {
+      "title": "Google engineer resigns over ‘reckless pace of AI development’",
+      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-10T21:14:59+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
+    },
+    {
+      "title": "Gemini in Chrome can now automatically apply saved AI skills",
+      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-10T18:49:39+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/"
+    },
+    {
+      "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "published": "2026-12-10T21:59:56+00:00",
+      "official": false,
+      "event": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"
+    },
+    {
+      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "published": "2026-12-10T21:28:16+00:00",
+      "official": false,
+      "event": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
+    },
+    {
+      "title": "Google’s new Gemini transcription models are built right into the app",
+      "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+      "feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "published": "2026-12-10T19:29:32+00:00",
+      "official": false,
+      "event": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
+    },
+    {
+      "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
+      "url": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
+      "feed": "https://www.wired.com/feed/tag/ai/latest/rss",
+      "published": "2026-12-11T00:00:13+00:00",
+      "official": false,
+      "event": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/"
+    },
+    {
+      "title": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
+      "url": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/",
+      "feed": "https://www.wired.com/feed/tag/ai/latest/rss",
+      "published": "2026-12-10T23:21:20+00:00",
+      "official": false,
+      "event": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/"
+    },
+    {
+      "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
+      "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+      "feed": "https://www.wired.com/feed/tag/ai/latest/rss",
+      "published": "2026-12-10T20:31:32+00:00",
+      "official": false,
+      "event": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/"
+    },
+    {
+      "title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
+      "url": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
+      "feed": "https://www.wired.com/feed/tag/ai/latest/rss",
+      "published": "2026-12-10T18:38:50+00:00",
+      "official": false,
+      "event": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/"
+    },
+    {
+      "title": "AI firms want Australia to change copyright laws - artists are crying foul",
+      "url": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
+      "feed": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+      "published": "2026-12-10T19:28:58+00:00",
+      "official": false,
+      "event": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
+      "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-10T23:15:51+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/"
+    },
+    {
+      "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-10T22:37:40+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/"
+    },
+    {
+      "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
+      "url": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-10T21:38:10+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/"
+    },
+    {
+      "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-10T20:18:19+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/"
+    },
+    {
+      "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
+      "url": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-10T19:39:59+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/"
+    },
+    {
+      "title": "Researchers Trick Offensive AI Agents Into Playing Video Games",
+      "url": "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games",
+      "feed": "https://www.darkreading.com/rss.xml",
+      "published": "2026-12-10T21:43:49+00:00",
+      "official": false,
+      "event": "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games"
+    },
+    {
+      "title": "Who Knew DNA Could Secure Data Storage?",
+      "url": "https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage",
+      "feed": "https://www.darkreading.com/rss.xml",
+      "published": "2026-12-10T20:38:29+00:00",
+      "official": false,
+      "event": "https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage"
+    },
+    {
+      "title": "Sharing Isn't Caring: Break One System, Chill a Whole Industry",
+      "url": "https://www.darkreading.com/cyber-risk/sector-shared-systems-driving-risk",
+      "feed": "https://www.darkreading.com/rss.xml",
+      "published": "2026-12-10T19:38:50+00:00",
+      "official": false,
+      "event": "https://www.darkreading.com/cyber-risk/sector-shared-systems-driving-risk"
+    },
+    {
+      "title": "Researchers find novel Paragon spyware allowing unique ‘persistent’ snooping",
+      "url": "https://therecord.media/researchers-find-novel-paragon-spyware-persistent-snooping-thailand",
+      "feed": "https://therecord.media/feed",
+      "published": "2026-12-10T22:01:00+00:00",
+      "official": false,
+      "event": "https://therecord.media/researchers-find-novel-paragon-spyware-persistent-snooping-thailand"
+    },
+    {
+      "title": "Trump cyber chief nominee vows to address escalating threats, dodges questions about 2020 election",
+      "url": "https://therecord.media/national-cyber-director-trump",
+      "feed": "https://therecord.media/feed",
+      "published": "2026-12-10T18:45:00+00:00",
+      "official": false,
+      "event": "https://therecord.media/national-cyber-director-trump"
+    },
+    {
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "feed": "https://www.anthropic.com/news",
+      "published": "2026-12-10T23:59:59+00:00",
+      "official": true,
+      "event": "https://www.anthropic.com/news/risk-report-updates"
+    },
+    {
+      "title": "New updates to SynthID Detector",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "feed": "https://blog.google/technology/ai/rss/",
+      "published": "2026-12-10T17:00:00+00:00",
+      "official": true,
+      "event": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
+    },
+    {
+      "title": "Playground is expanding to more countries and languages around the world.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+      "feed": "https://blog.google/technology/ai/rss/",
+      "published": "2026-12-10T17:00:00+00:00",
+      "official": true,
+      "event": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/"
+    },
+    {
+      "title": "Search Live adds new visual responses for your voice conversations.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+      "feed": "https://blog.google/technology/ai/rss/",
+      "published": "2026-12-10T17:00:00+00:00",
+      "official": true,
+      "event": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/"
+    },
+    {
+      "title": "Our work with the Farm Bureau to support U.S. farmers",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+      "feed": "https://blog.google/technology/ai/rss/",
+      "published": "2026-12-10T16:00:00+00:00",
+      "official": true,
+      "event": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/"
+    },
+    {
+      "title": "Accurate, robust transcription for real-world audio",
+      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "feed": "https://deepmind.google/blog/rss.xml",
+      "published": "2026-12-10T17:06:40+00:00",
+      "official": true,
+      "event": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/"
+    },
+    {
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "feed": "https://deepmind.google/blog/rss.xml",
+      "published": "2026-12-10T13:59:25+00:00",
+      "official": true,
+      "event": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+    },
+    {
+      "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
+      "url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
+      "feed": "https://www.microsoft.com/en-us/research/feed/",
+      "published": "2026-12-11T02:00:19+00:00",
+      "official": true,
+      "event": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/"
+    },
+    {
+      "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+      "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
+      "feed": "https://blogs.nvidia.com/feed/",
+      "published": "2026-12-10T17:00:35+00:00",
+      "official": true,
+      "event": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/"
+    },
+    {
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "url": "https://allenai.org/blog/google-cloud-neurips",
+      "feed": "https://allenai.org/rss.xml",
+      "published": "2026-12-10T08:00:00+00:00",
+      "official": true,
+      "event": "https://allenai.org/blog/google-cloud-neurips"
+    },
+    {
+      "title": "DARL: Training Forecasting Models to Cut Operational Costs, Not Just Error",
+      "url": "https://www.salesforce.com/blog/darl/",
+      "feed": "https://www.salesforce.com/blog/category/ai-research/feed/",
+      "published": "2026-12-10T19:13:30+00:00",
+      "official": true,
+      "event": "https://www.salesforce.com/blog/darl/"
+    },
+    {
+      "title": "How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/",
+      "feed": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "published": "2026-12-10T22:29:27+00:00",
+      "official": true,
+      "event": "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/"
+    },
+    {
+      "title": "Build conversational voice agents on WebRTC with Amazon IVS",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs/",
+      "feed": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "published": "2026-12-10T21:29:28+00:00",
+      "official": true,
+      "event": "https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs/"
+    },
+    {
+      "title": "How Databox built personalization into Genie with Amazon Bedrock AgentCore Memory",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/",
+      "feed": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "published": "2026-12-10T20:12:17+00:00",
+      "official": true,
+      "event": "https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/"
+    },
+    {
+      "title": "Track agent failures with continuous insights in Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/",
+      "feed": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "published": "2026-12-10T19:11:01+00:00",
+      "official": true,
+      "event": "https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/"
+    },
+    {
+      "title": "Amazon SageMaker AI now announces integration with AWS Glue Data Catalog and AWS Context",
+      "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-announces-integration-with-aws-glue-data-catalog-and-aws-context/",
+      "feed": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "published": "2026-12-10T18:52:09+00:00",
+      "official": true,
+      "event": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-announces-integration-with-aws-glue-data-catalog-and-aws-context/"
+    },
+    {
+      "title": "Accelerate data preparation with the Amazon SageMaker AI optimizer",
+      "url": "https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer/",
+      "feed": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "published": "2026-12-10T17:09:29+00:00",
+      "official": true,
+      "event": "https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer/"
+    },
+    {
+      "title": "From approval to enforcement: How Hyland and AWS built AI agent governance with AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore/",
+      "feed": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "published": "2026-12-10T17:02:23+00:00",
+      "official": true,
+      "event": "https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore/"
+    },
+    {
+      "title": "How GUESS builds shoppable looks with Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-guess-builds-shoppable-looks-with-amazon-bedrock/",
+      "feed": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "published": "2026-12-10T16:52:43+00:00",
+      "official": true,
+      "event": "https://aws.amazon.com/blogs/machine-learning/how-guess-builds-shoppable-looks-with-amazon-bedrock/"
+    },
+    {
+      "title": "Formally verifying authorization decisions with Verus",
+      "url": "https://www.amazon.science/blog/formally-verifying-authorization-decisions-with-verus",
+      "feed": "https://www.amazon.science/index.rss",
+      "published": "2026-12-10T19:36:37+00:00",
+      "official": true,
+      "event": "https://www.amazon.science/blog/formally-verifying-authorization-decisions-with-verus"
+    },
+    {
+      "title": "Shoring up the AutomationBench benchmark",
+      "url": "https://www.amazon.science/blog/shoring-up-the-automationbench-benchmark",
+      "feed": "https://www.amazon.science/index.rss",
+      "published": "2026-12-10T19:34:56+00:00",
+      "official": true,
+      "event": "https://www.amazon.science/blog/shoring-up-the-automationbench-benchmark"
+    },
+    {
+      "title": "Develop NVIDIA OptiX Applications Faster with MockOptix",
+      "url": "https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix/",
+      "feed": "https://developer.nvidia.com/blog/feed/",
+      "published": "2026-12-10T17:00:00+00:00",
+      "official": true,
+      "event": "https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix/"
+    },
+    {
+      "title": "How to Evaluate Autonomous Vehicle Behavior and Safety Performance with NVIDIA Halos SAFE",
+      "url": "https://developer.nvidia.com/blog/how-to-evaluate-autonomous-vehicle-behavior-and-safety-performance-with-nvidia-halos-safe/",
+      "feed": "https://developer.nvidia.com/blog/feed/",
+      "published": "2026-12-10T17:00:00+00:00",
+      "official": true,
+      "event": "https://developer.nvidia.com/blog/how-to-evaluate-autonomous-vehicle-behavior-and-safety-performance-with-nvidia-halos-safe/"
+    },
+    {
+      "title": "Build and query Looker from Antigravity",
+      "url": "https://cloud.google.com/blog/products/business-intelligence/build-and-query-looker-from-antigravity-with-new-plugin/",
+      "feed": "https://cloudblog.withgoogle.com/products/ai-machine-learning/rss/",
+      "published": "2026-12-10T17:00:00+00:00",
+      "official": true,
+      "event": "https://cloud.google.com/blog/products/business-intelligence/build-and-query-looker-from-antigravity-with-new-plugin/"
+    },
+    {
+      "title": "Critical Vulnerability Impacting ASP.NET and .NET Framework Requires Immediate Patching",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching",
+      "feed": "https://www.cisa.gov/cybersecurity-advisories/alerts.xml",
+      "published": "2026-12-10T12:00:00+00:00",
+      "official": true,
+      "event": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching"
+    },
+    {
+      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+      "feed": "https://www.cisa.gov/cybersecurity-advisories/alerts.xml",
+      "published": "2026-12-10T12:00:00+00:00",
+      "official": true,
+      "event": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "title": "Testing ubiquitous binary formats, Part 1: zlib(s)",
+      "url": "https://projectzero.google/2026/12/ubiquitous-binary-zlib.html",
+      "feed": "https://googleprojectzero.blogspot.com/feeds/posts/default",
+      "published": "2026-12-10T08:00:00+00:00",
+      "official": true,
+      "event": "https://projectzero.google/2026/12/ubiquitous-binary-zlib.html"
+    }
+  ],
+  "passes": [
+    {
+      "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/": 0.93,
+      "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/": 0.72,
+      "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/": 0.63,
+      "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants": 0.59,
+      "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing": 0.9,
+      "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model": 0.66,
+      "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss": 0.84,
+      "https://www.anthropic.com/news/risk-report-updates": 0.68,
+      "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/": 0.61,
+      "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/": 0.52,
+      "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/": 0.56,
+      "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/": 0.62,
+      "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/": 0.58,
+      "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/": 0.5,
+      "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/": 0.49,
+      "https://allenai.org/blog/google-cloud-neurips": 0.64,
+      "https://www.salesforce.com/blog/darl/": 0.47,
+      "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/": 0.44,
+      "https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs/": 0.41,
+      "https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/": 0.4,
+      "https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/": 0.43,
+      "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-announces-integration-with-aws-glue-data-catalog-and-aws-context/": 0.46,
+      "https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer/": 0.39,
+      "https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore/": 0.45,
+      "https://aws.amazon.com/blogs/machine-learning/how-guess-builds-shoppable-looks-with-amazon-bedrock/": 0.37,
+      "https://www.amazon.science/blog/formally-verifying-authorization-decisions-with-verus": 0.42,
+      "https://www.amazon.science/blog/shoring-up-the-automationbench-benchmark": 0.38,
+      "https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix/": 0.34,
+      "https://developer.nvidia.com/blog/how-to-evaluate-autonomous-vehicle-behavior-and-safety-performance-with-nvidia-halos-safe/": 0.47,
+      "https://cloud.google.com/blog/products/business-intelligence/build-and-query-looker-from-antigravity-with-new-plugin/": 0.36
+    },
+    {
+      "https://cloud.google.com/blog/products/business-intelligence/build-and-query-looker-from-antigravity-with-new-plugin/": 0.71,
+      "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/": 0.64,
+      "https://allenai.org/blog/google-cloud-neurips": 0.66,
+      "https://aws.amazon.com/blogs/machine-learning/how-guess-builds-shoppable-looks-with-amazon-bedrock/": 0.52,
+      "https://www.salesforce.com/blog/darl/": 0.47,
+      "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants": 0.59,
+      "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss": 0.73,
+      "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model": 0.67,
+      "https://www.amazon.science/blog/shoring-up-the-automationbench-benchmark": 0.31,
+      "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/": 0.38,
+      "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/": 0.79,
+      "https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs/": 0.44,
+      "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/": 0.76,
+      "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/": 0.41,
+      "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-announces-integration-with-aws-glue-data-catalog-and-aws-context/": 0.39,
+      "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/": 0.36,
+      "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/": 0.57,
+      "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/": 0.58,
+      "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/": 0.55,
+      "https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer/": 0.35,
+      "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing": 0.77,
+      "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/": 0.63,
+      "https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore/": 0.34,
+      "https://developer.nvidia.com/blog/how-to-evaluate-autonomous-vehicle-behavior-and-safety-performance-with-nvidia-halos-safe/": 0.33,
+      "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/": 0.62,
+      "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/": 0.43,
+      "https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/": 0.32,
+      "https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/": 0.29,
+      "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/": 0.27,
+      "https://www.anthropic.com/news/risk-report-updates": 0.46
+    }
+  ],
+  "second_look": [],
+  "ranking": [
+    {
+      "rank": 1,
+      "headline": "Training the next Olmo with Google Cloud TPUs",
+      "url": "https://allenai.org/blog/google-cloud-neurips",
+      "kind": "news",
+      "importance": 0.65,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.5434
+    },
+    {
+      "rank": 2,
+      "headline": "New updates to SynthID Detector",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "kind": "news",
+      "importance": 0.625,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.5184
+    },
+    {
+      "rank": 3,
+      "headline": "Accurate, robust transcription for real-world audio",
+      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "kind": "news",
+      "importance": 0.62,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.5134
+    },
+    {
+      "rank": 4,
+      "headline": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "kind": "news",
+      "importance": 0.58,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.4734
+    },
+    {
+      "rank": 5,
+      "headline": "Search Live adds new visual responses for your voice conversations.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+      "kind": "news",
+      "importance": 0.555,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.4484
+    },
+    {
+      "rank": 6,
+      "headline": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "kind": "news",
+      "importance": 0.57,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.442
+    },
+    {
+      "rank": 7,
+      "headline": "Build and query Looker from Antigravity",
+      "url": "https://cloud.google.com/blog/products/business-intelligence/build-and-query-looker-from-antigravity-with-new-plugin/",
+      "kind": "news",
+      "importance": 0.535,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.4284
+    },
+    {
+      "rank": 8,
+      "headline": "DARL: Training Forecasting Models to Cut Operational Costs, Not Just Error",
+      "url": "https://www.salesforce.com/blog/darl/",
+      "kind": "news",
+      "importance": 0.47,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.3457
+    },
+    {
+      "rank": 9,
+      "headline": "How GUESS builds shoppable looks with Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-guess-builds-shoppable-looks-with-amazon-bedrock/",
+      "kind": "news",
+      "importance": 0.445,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.3384
+    },
+    {
+      "rank": 10,
+      "headline": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+      "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
+      "kind": "news",
+      "importance": 0.46,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.332
+    },
+    {
+      "rank": 11,
+      "headline": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "kind": "news",
+      "importance": 0.845,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.32
+    },
+    {
+      "rank": 12,
+      "headline": "Amazon SageMaker AI now announces integration with AWS Glue Data Catalog and AWS Context",
+      "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-announces-integration-with-aws-glue-data-catalog-and-aws-context/",
+      "kind": "news",
+      "importance": 0.425,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.3184
+    },
+    {
+      "rank": 13,
+      "headline": "How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/",
+      "kind": "news",
+      "importance": 0.425,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.3184
+    },
+    {
+      "rank": 14,
+      "headline": "Build conversational voice agents on WebRTC with Amazon IVS",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs/",
+      "kind": "news",
+      "importance": 0.425,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.3184
+    },
+    {
+      "rank": 15,
+      "headline": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "kind": "news",
+      "importance": 0.835,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.31
+    },
+    {
+      "rank": 16,
+      "headline": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
+      "url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
+      "kind": "news",
+      "importance": 0.43,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.3003
+    },
+    {
+      "rank": 17,
+      "headline": "How to Evaluate Autonomous Vehicle Behavior and Safety Performance with NVIDIA Halos SAFE",
+      "url": "https://developer.nvidia.com/blog/how-to-evaluate-autonomous-vehicle-behavior-and-safety-performance-with-nvidia-halos-safe/",
+      "kind": "news",
+      "importance": 0.4,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.2934
+    },
+    {
+      "rank": 18,
+      "headline": "Playground is expanding to more countries and languages around the world.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+      "kind": "news",
+      "importance": 0.395,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.2884
+    },
+    {
+      "rank": 19,
+      "headline": "From approval to enforcement: How Hyland and AWS built AI agent governance with AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore/",
+      "kind": "news",
+      "importance": 0.395,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.2653
+    },
+    {
+      "rank": 20,
+      "headline": "Accelerate data preparation with the Amazon SageMaker AI optimizer",
+      "url": "https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer/",
+      "kind": "news",
+      "importance": 0.37,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.2634
+    },
+    {
+      "rank": 21,
+      "headline": "AI firms want Australia to change copyright laws - artists are crying foul",
+      "url": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
+      "kind": "news",
+      "importance": 0.785,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.26
+    },
+    {
+      "rank": 22,
+      "headline": "How Databox built personalization into Genie with Amazon Bedrock AgentCore Memory",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/",
+      "kind": "news",
+      "importance": 0.36,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.2534
+    },
+    {
+      "rank": 23,
+      "headline": "Track agent failures with continuous insights in Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/",
+      "kind": "news",
+      "importance": 0.36,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.2303
+    },
+    {
+      "rank": 24,
+      "headline": "Shoring up the AutomationBench benchmark",
+      "url": "https://www.amazon.science/blog/shoring-up-the-automationbench-benchmark",
+      "kind": "news",
+      "importance": 0.345,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.2084
+    },
+    {
+      "rank": 25,
+      "headline": "Google’s new Gemini transcription models are built right into the app",
+      "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+      "kind": "news",
+      "importance": 0.665,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.1186
+    },
+    {
+      "rank": 26,
+      "headline": "Formally verifying authorization decisions with Verus",
+      "url": "https://www.amazon.science/blog/formally-verifying-authorization-decisions-with-verus",
+      "kind": "news",
+      "importance": 0.21,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.1034
+    },
+    {
+      "rank": 27,
+      "headline": "Gemini in Chrome can now automatically apply saved AI skills",
+      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+      "kind": "news",
+      "importance": 0.63,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.0874
+    },
+    {
+      "rank": 28,
+      "headline": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "kind": "news",
+      "importance": 0.59,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.065
+    },
+    {
+      "rank": 29,
+      "headline": "Develop NVIDIA OptiX Applications Faster with MockOptix",
+      "url": "https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix/",
+      "kind": "news",
+      "importance": 0.17,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.0634
+    },
+    {
+      "rank": 30,
+      "headline": "Google engineer resigns over ‘reckless pace of AI development’",
+      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+      "kind": "news",
+      "importance": 0.55,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.025
+    },
+    {
+      "rank": 31,
+      "headline": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
+      "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+      "kind": "news",
+      "importance": 0.395,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.13
+    },
+    {
+      "rank": 32,
+      "headline": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
+      "url": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
+      "kind": "news",
+      "importance": 0.285,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.26
+    }
+  ],
+  "tries": [
+    {
+      "headline": "Training the next Olmo with Google Cloud TPUs",
+      "url": "https://allenai.org/blog/google-cloud-neurips",
+      "kind": "news",
+      "official": true,
+      "outcome": "verified",
+      "reason": ""
+    }
+  ],
+  "outcome": {
+    "published": "ai2-says-next-olmo-model-will-be-trained-with-google-cloud-tpus",
+    "live": true
+  }
+}
