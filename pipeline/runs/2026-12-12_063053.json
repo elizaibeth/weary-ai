@@ -1,0 +1,287 @@
+{
+  "day": "2026-12-12",
+  "mode": "live",
+  "started_at": "2026-12-12T06:30:53+00:00",
+  "discovered": [
+    {
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-12T00:11:21+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/"
+    },
+    {
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-11T20:57:05+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/"
+    },
+    {
+      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "published": "2026-12-11T23:13:05+00:00",
+      "official": false,
+      "event": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
+    },
+    {
+      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "published": "2026-12-11T19:00:00+00:00",
+      "official": false,
+      "event": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+    },
+    {
+      "title": "Crypto-wizards beg OpenAI and Anthropic for access to latest super-models",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228",
+      "feed": "https://www.theregister.com/security/headlines.atom",
+      "published": "2026-12-11T21:14:28+00:00",
+      "official": false,
+      "event": "https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228"
+    },
+    {
+      "title": "Another critical Microsoft IIS zero-day under attack as crims keep hammering NemesIIS",
+      "url": "https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222",
+      "feed": "https://www.theregister.com/security/headlines.atom",
+      "published": "2026-12-11T19:31:02+00:00",
+      "official": false,
+      "event": "https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222"
+    },
+    {
+      "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+      "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-11T20:16:48+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/"
+    },
+    {
+      "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
+      "url": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-11T19:28:28+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/"
+    },
+    {
+      "title": "International Police Take Down Chaos Ransomware, Arrest 4",
+      "url": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
+      "feed": "https://www.darkreading.com/rss.xml",
+      "published": "2026-12-11T21:13:30+00:00",
+      "official": false,
+      "event": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4"
+    },
+    {
+      "title": "CISA failed to test cyber tools deployed to nearly 100 federal agencies, DHS watchdog says",
+      "url": "https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies",
+      "feed": "https://therecord.media/feed",
+      "published": "2026-12-11T21:22:00+00:00",
+      "official": false,
+      "event": "https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies"
+    },
+    {
+      "title": "Cyberattack on investment giant Principal bars millions from accessing retirement accounts",
+      "url": "https://therecord.media/principal-investments-cyberattack-disruption-for-customers",
+      "feed": "https://therecord.media/feed",
+      "published": "2026-12-11T21:02:00+00:00",
+      "official": false,
+      "event": "https://therecord.media/principal-investments-cyberattack-disruption-for-customers"
+    },
+    {
+      "title": "Think tank rejects idea of Cyber Force, saying it would ‘create new seams’",
+      "url": "https://therecord.media/nasem-report-rejects-idea-cyber-force",
+      "feed": "https://therecord.media/feed",
+      "published": "2026-12-11T19:44:00+00:00",
+      "official": false,
+      "event": "https://therecord.media/nasem-report-rejects-idea-cyber-force"
+    },
+    {
+      "title": "US Labor Department coordinating with states after cyberattacks on unemployment systems",
+      "url": "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident",
+      "feed": "https://therecord.media/feed",
+      "published": "2026-12-11T18:55:00+00:00",
+      "official": false,
+      "event": "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident"
+    },
+    {
+      "title": "Easing power grid congestion",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "feed": "https://deepmind.google/blog/rss.xml",
+      "published": "2026-12-11T14:59:34+00:00",
+      "official": true,
+      "event": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
+    },
+    {
+      "title": "10 years: From a landmark paper to one million AI eye screenings",
+      "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+      "feed": "https://research.google/blog/rss/",
+      "published": "2026-12-11T17:00:02+00:00",
+      "official": true,
+      "event": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/"
+    },
+    {
+      "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
+      "feed": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "published": "2026-12-11T16:12:47+00:00",
+      "official": true,
+      "event": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/"
+    },
+    {
+      "title": "Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron",
+      "url": "https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/",
+      "feed": "https://developer.nvidia.com/blog/feed/",
+      "published": "2026-12-11T22:35:56+00:00",
+      "official": true,
+      "event": "https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/"
+    },
+    {
+      "title": "MHRA seeks views on software and AI medical devices improvements",
+      "url": "https://www.gov.uk/government/news/mhra-seeks-views-on-software-and-ai-medical-devices-improvements",
+      "feed": "https://www.gov.uk/search/news-and-communications.atom?keywords=artificial+intelligence",
+      "published": "2026-12-11T10:01:47+00:00",
+      "official": true,
+      "event": "https://www.gov.uk/government/news/mhra-seeks-views-on-software-and-ai-medical-devices-improvements"
+    },
+    {
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
+      "feed": "https://www.cisa.gov/cybersecurity-advisories/alerts.xml",
+      "published": "2026-12-11T12:00:00+00:00",
+      "official": true,
+      "event": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog"
+    }
+  ],
+  "passes": [
+    {
+      "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video": 0.82,
+      "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra": 0.87,
+      "https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228": 0.55,
+      "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/": 0.76,
+      "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/": 0.73,
+      "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/": 0.69,
+      "https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/": 0.52,
+      "https://www.gov.uk/government/news/mhra-seeks-views-on-software-and-ai-medical-devices-improvements": 0.64
+    },
+    {
+      "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/": 0.92,
+      "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/": 0.86,
+      "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra": 0.89,
+      "https://www.gov.uk/government/news/mhra-seeks-views-on-software-and-ai-medical-devices-improvements": 0.77,
+      "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/": 0.8,
+      "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video": 0.72,
+      "https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/": 0.63
+    }
+  ],
+  "second_look": [],
+  "ranking": [
+    {
+      "rank": 1,
+      "headline": "Microsoft wants government testing that can delay rivals, while its own models keep advancing.",
+      "url": "https://weary.ai/posts/microsoft-urges-government-ai-testing-and-release-limits-for-frontier-models/",
+      "kind": "opinion",
+      "importance": 1.0,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.0
+    },
+    {
+      "rank": 2,
+      "headline": "10 years: From a landmark paper to one million AI eye screenings",
+      "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+      "kind": "news",
+      "importance": 0.825,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.7186
+    },
+    {
+      "rank": 3,
+      "headline": "Easing power grid congestion",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "kind": "news",
+      "importance": 0.78,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.6736
+    },
+    {
+      "rank": 4,
+      "headline": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
+      "kind": "news",
+      "importance": 0.775,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.6686
+    },
+    {
+      "rank": 5,
+      "headline": "MHRA seeks views on software and AI medical devices improvements",
+      "url": "https://www.gov.uk/government/news/mhra-seeks-views-on-software-and-ai-medical-devices-improvements",
+      "kind": "news",
+      "importance": 0.705,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.5986
+    },
+    {
+      "rank": 6,
+      "headline": "Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron",
+      "url": "https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/",
+      "kind": "news",
+      "importance": 0.575,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.4686
+    },
+    {
+      "rank": 7,
+      "headline": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "kind": "news",
+      "importance": 0.88,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.355
+    },
+    {
+      "rank": 8,
+      "headline": "Google’s SynthID Detector is checking for C2PA metadata now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "kind": "news",
+      "importance": 0.77,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.2236
+    },
+    {
+      "rank": 9,
+      "headline": "Crypto-wizards beg OpenAI and Anthropic for access to latest super-models",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228",
+      "kind": "news",
+      "importance": 0.275,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.2687
+    }
+  ],
+  "tries": [
+    {
+      "headline": "Microsoft wants government testing that can delay rivals, while its own models keep advancing.",
+      "url": "https://weary.ai/posts/microsoft-urges-government-ai-testing-and-release-limits-for-frontier-models/",
+      "kind": "opinion",
+      "official": false,
+      "outcome": "verified",
+      "reason": ""
+    }
+  ],
+  "outcome": {
+    "published": "microsoft-wants-a-government-release-brake",
+    "live": true
+  }
+}
