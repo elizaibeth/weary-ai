@@ -1,0 +1,206 @@
+{
+  "day": "2026-12-13",
+  "mode": "live",
+  "started_at": "2026-12-13T05:11:05+00:00",
+  "discovered": [
+    {
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-12T20:50:56+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
+    },
+    {
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-12T18:00:00+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+    },
+    {
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-12T17:27:55+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+    },
+    {
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "published": "2026-12-12T19:13:02+00:00",
+      "official": false,
+      "event": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
+    },
+    {
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "published": "2026-12-12T17:24:57+00:00",
+      "official": false,
+      "event": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
+    },
+    {
+      "title": "EVE Online data breach exposes players' real-world identities",
+      "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-12T17:50:56+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/"
+    },
+    {
+      "title": "Off-Channel Communications Safe Harbor for Investment Advisers, Broker-Dealers, Security-Based Swap Dealers, Major Security-Based Swap Participants, Municipal Advisors, and Nationally Recognized Statistical Rating Organizations; Investment Adviser Recordkeeping Rule",
+      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25395/off-channel-communications-safe-harbor-for-investment-advisers-broker-dealers-security-based-swap",
+      "feed": "https://www.federalregister.gov/api/v1/documents.rss?conditions%5Bterm%5D=%22artificial+intelligence%22&conditions%5Btype%5D%5B%5D=RULE&conditions%5Btype%5D%5B%5D=PRORULE&conditions%5Btype%5D%5B%5D=PRESDOCU&order=newest",
+      "published": "2026-12-14T05:00:00+00:00",
+      "official": true,
+      "event": "https://www.federalregister.gov/documents/2026/12/14/2026-25395/off-channel-communications-safe-harbor-for-investment-advisers-broker-dealers-security-based-swap"
+    }
+  ],
+  "passes": [
+    {
+      "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/": 0.56,
+      "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/": 0.67,
+      "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/": 0.78,
+      "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games": 0.61,
+      "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures": 0.45
+    },
+    {
+      "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/": 0.86,
+      "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/": 0.72,
+      "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/": 0.58,
+      "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures": 0.49,
+      "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games": 0.44
+    }
+  ],
+  "second_look": [],
+  "ranking": [
+    {
+      "rank": 1,
+      "headline": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+      "url": "https://arxiv.org/abs/2612.04464",
+      "kind": "paper",
+      "importance": 0.76,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.6536
+    },
+    {
+      "rank": 2,
+      "headline": "WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On",
+      "url": "https://arxiv.org/abs/2612.13700",
+      "kind": "paper",
+      "importance": 0.73,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.6236
+    },
+    {
+      "rank": 3,
+      "headline": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
+      "url": "https://arxiv.org/abs/2612.17246",
+      "kind": "paper",
+      "importance": 0.7,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.5936
+    },
+    {
+      "rank": 4,
+      "headline": "Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds",
+      "url": "https://arxiv.org/abs/2612.11222",
+      "kind": "paper",
+      "importance": 0.66,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.5536
+    },
+    {
+      "rank": 5,
+      "headline": "ECOS: Exploration-Calibrated On-Policy Self-Distillation",
+      "url": "https://arxiv.org/abs/2612.09310",
+      "kind": "paper",
+      "importance": 0.305,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.1986
+    },
+    {
+      "rank": 6,
+      "headline": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
+      "url": "https://arxiv.org/abs/2612.12838",
+      "kind": "paper",
+      "importance": 0.285,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.1786
+    },
+    {
+      "rank": 7,
+      "headline": "OpenAI reportedly sees major revenue slowdown",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "kind": "news",
+      "importance": 0.82,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.295
+    },
+    {
+      "rank": 8,
+      "headline": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "kind": "news",
+      "importance": 0.695,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.17
+    },
+    {
+      "rank": 9,
+      "headline": "Google may have paused its work with data labeling startup Mercor",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "kind": "news",
+      "importance": 0.57,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.0263
+    },
+    {
+      "rank": 10,
+      "headline": "Researchers derailed AI cyberattacks with video games",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "kind": "news",
+      "importance": 0.525,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.025
+    },
+    {
+      "rank": 11,
+      "headline": "OpenAI’s new water and power numbers are missing the big picture",
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "kind": "news",
+      "importance": 0.47,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.055
+    }
+  ],
+  "tries": [
+    {
+      "headline": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+      "url": "https://arxiv.org/abs/2612.04464",
+      "kind": "paper",
+      "official": true,
+      "outcome": "verified",
+      "reason": ""
+    }
+  ],
+  "outcome": {
+    "published": "researchers-benchmark-ai-agents-on-simulated-company-workdays",
+    "live": true
+  }
+}
