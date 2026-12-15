@@ -1,0 +1,373 @@
+{
+  "day": "2026-12-15",
+  "mode": "live",
+  "started_at": "2026-12-15T10:46:35+00:00",
+  "discovered": [
+    {
+      "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-15T00:46:47+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/"
+    },
+    {
+      "title": "AI taught robots to think. Now they need to learn to move.",
+      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+      "feed": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+      "published": "2026-12-15T08:24:23+00:00",
+      "official": false,
+      "event": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/"
+    },
+    {
+      "title": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
+      "url": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
+      "feed": "https://www.wired.com/feed/tag/ai/latest/rss",
+      "published": "2026-12-15T10:00:00+00:00",
+      "official": false,
+      "event": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/"
+    },
+    {
+      "title": "Dangerous AI incident could be weeks away, warns PM",
+      "url": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
+      "feed": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+      "published": "2026-12-15T10:02:26+00:00",
+      "official": false,
+      "event": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Karan Johar on ending 'Koffee', single parenting and AI",
+      "url": "https://www.bbc.co.uk/news/videos/ckx27ze80x2zo?at_medium=RSS&at_campaign=rss",
+      "feed": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+      "published": "2026-12-15T10:00:20+00:00",
+      "official": false,
+      "event": "https://www.bbc.co.uk/news/videos/ckx27ze80x2zo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "AJ Bell admits intruder accessed customer account information",
+      "url": "https://www.theregister.com/cyber-crime/2026/12/15/aj-bell-admits-intruder-accessed-customer-account-information/5316432",
+      "feed": "https://www.theregister.com/security/headlines.atom",
+      "published": "2026-12-15T09:28:00+00:00",
+      "official": false,
+      "event": "https://www.theregister.com/cyber-crime/2026/12/15/aj-bell-admits-intruder-accessed-customer-account-information/5316432"
+    },
+    {
+      "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-15T09:54:27+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/"
+    },
+    {
+      "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-15T08:55:30+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/"
+    },
+    {
+      "title": "Microsoft pushes emergency hotpatch for Windows startup issues",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-15T08:47:51+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/"
+    },
+    {
+      "title": "Barnes & Noble discloses data breach exposing customer info",
+      "url": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-15T07:29:12+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/"
+    },
+    {
+      "title": "Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel",
+      "url": "https://www.securityweek.com/hacker-conversations-alon-noy-growing-generations-of-hackers-for-israel/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-15T07:56:38+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/hacker-conversations-alon-noy-growing-generations-of-hackers-for-israel/"
+    },
+    {
+      "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
+      "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+      "feed": "https://www.microsoft.com/en-us/research/feed/",
+      "published": "2026-12-14T17:01:03+00:00",
+      "official": true,
+      "event": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/"
+    },
+    {
+      "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
+      "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+      "feed": "https://blogs.nvidia.com/feed/",
+      "published": "2026-12-14T17:00:57+00:00",
+      "official": true,
+      "event": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/"
+    },
+    {
+      "title": "From pilot to production: What it takes to deploy AWS Quick at enterprise scale",
+      "url": "https://aws.amazon.com/blogs/machine-learning/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale/",
+      "feed": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "published": "2026-12-14T20:02:11+00:00",
+      "official": true,
+      "event": "https://aws.amazon.com/blogs/machine-learning/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale/"
+    },
+    {
+      "title": "re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands",
+      "url": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/",
+      "feed": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "published": "2026-12-14T18:44:07+00:00",
+      "official": true,
+      "event": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/"
+    },
+    {
+      "title": "Personalizing Seller Forum discussions for over a million sellers across five stores",
+      "url": "https://www.amazon.science/blog/personalizing-seller-forum-discussions-for-over-a-million-sellers-across-five-stores",
+      "feed": "https://www.amazon.science/index.rss",
+      "published": "2026-12-14T21:03:38+00:00",
+      "official": true,
+      "event": "https://www.amazon.science/blog/personalizing-seller-forum-discussions-for-over-a-million-sellers-across-five-stores"
+    },
+    {
+      "title": "Proving the robustness of AWS Aurora’s data distribution protocol in Lean 4",
+      "url": "https://www.amazon.science/blog/proving-the-robustness-of-aws-auroras-data-distribution-protocol-in-lean-4",
+      "feed": "https://www.amazon.science/index.rss",
+      "published": "2026-12-14T18:11:39+00:00",
+      "official": true,
+      "event": "https://www.amazon.science/blog/proving-the-robustness-of-aws-auroras-data-distribution-protocol-in-lean-4"
+    },
+    {
+      "title": "NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin",
+      "url": "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/",
+      "feed": "https://developer.nvidia.com/blog/feed/",
+      "published": "2026-12-14T17:00:00+00:00",
+      "official": true,
+      "event": "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/"
+    },
+    {
+      "title": "Discover Reusable MIP Algorithms with Coding Agents and NVIDIA cuOpt",
+      "url": "https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt/",
+      "feed": "https://developer.nvidia.com/blog/feed/",
+      "published": "2026-12-14T17:00:00+00:00",
+      "official": true,
+      "event": "https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt/"
+    },
+    {
+      "title": "How Pyl.Tech automated its project delivery governance with the Gemini agent",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/how-pyltech-automated-its-project-delivery-governance-with-the-gemini-agent/",
+      "feed": "https://cloudblog.withgoogle.com/products/ai-machine-learning/rss/",
+      "published": "2026-12-14T14:00:00+00:00",
+      "official": true,
+      "event": "https://cloud.google.com/blog/products/ai-machine-learning/how-pyltech-automated-its-project-delivery-governance-with-the-gemini-agent/"
+    },
+    {
+      "title": "Why “fast wrong answers” break autonomous AI — and the right approach to fix it",
+      "url": "https://cloud.google.com/blog/products/media-entertainment/why-fast-wrong-answers-break-autonomous-ai-and-the-right-approach-to-fix-it/",
+      "feed": "https://cloudblog.withgoogle.com/products/ai-machine-learning/rss/",
+      "published": "2026-12-14T13:00:00+00:00",
+      "official": true,
+      "event": "https://cloud.google.com/blog/products/media-entertainment/why-fast-wrong-answers-break-autonomous-ai-and-the-right-approach-to-fix-it/"
+    },
+    {
+      "title": "Dan Huttenlocher to step down as dean of the MIT Schwarzman College of Computing",
+      "url": "https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214",
+      "feed": "https://news.mit.edu/rss/topic/artificial-intelligence2",
+      "published": "2026-12-14T18:00:00+00:00",
+      "official": true,
+      "event": "https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214"
+    }
+  ],
+  "passes": [
+    {
+      "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/": 0.61,
+      "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/": 0.79,
+      "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss": 0.88,
+      "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/": 0.73,
+      "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/": 0.32,
+      "https://aws.amazon.com/blogs/machine-learning/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale/": 0.25,
+      "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/": 0.36,
+      "https://www.amazon.science/blog/personalizing-seller-forum-discussions-for-over-a-million-sellers-across-five-stores": 0.28,
+      "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/": 0.41,
+      "https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt/": 0.22,
+      "https://cloud.google.com/blog/products/ai-machine-learning/how-pyltech-automated-its-project-delivery-governance-with-the-gemini-agent/": 0.24,
+      "https://cloud.google.com/blog/products/media-entertainment/why-fast-wrong-answers-break-autonomous-ai-and-the-right-approach-to-fix-it/": 0.3,
+      "https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214": 0.34
+    },
+    {
+      "https://www.amazon.science/blog/personalizing-seller-forum-discussions-for-over-a-million-sellers-across-five-stores": 0.59,
+      "https://aws.amazon.com/blogs/machine-learning/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale/": 0.46,
+      "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/": 0.71,
+      "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/": 0.5,
+      "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/": 0.52,
+      "https://cloud.google.com/blog/products/media-entertainment/why-fast-wrong-answers-break-autonomous-ai-and-the-right-approach-to-fix-it/": 0.48,
+      "https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt/": 0.41,
+      "https://cloud.google.com/blog/products/ai-machine-learning/how-pyltech-automated-its-project-delivery-governance-with-the-gemini-agent/": 0.38,
+      "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/": 0.84,
+      "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/": 0.66,
+      "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss": 0.78,
+      "https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214": 0.32,
+      "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/": 0.43,
+      "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/": 0.57
+    }
+  ],
+  "second_look": [],
+  "ranking": [
+    {
+      "rank": 1,
+      "headline": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
+      "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+      "kind": "news",
+      "importance": 0.72,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.598
+    },
+    {
+      "rank": 2,
+      "headline": "NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin",
+      "url": "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/",
+      "kind": "news",
+      "importance": 0.49,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.3838
+    },
+    {
+      "rank": 3,
+      "headline": "Personalizing Seller Forum discussions for over a million sellers across five stores",
+      "url": "https://www.amazon.science/blog/personalizing-seller-forum-discussions-for-over-a-million-sellers-across-five-stores",
+      "kind": "news",
+      "importance": 0.435,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.3288
+    },
+    {
+      "rank": 4,
+      "headline": "re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands",
+      "url": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/",
+      "kind": "news",
+      "importance": 0.43,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.3062
+    },
+    {
+      "rank": 5,
+      "headline": "Why “fast wrong answers” break autonomous AI — and the right approach to fix it",
+      "url": "https://cloud.google.com/blog/products/media-entertainment/why-fast-wrong-answers-break-autonomous-ai-and-the-right-approach-to-fix-it/",
+      "kind": "news",
+      "importance": 0.39,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.2838
+    },
+    {
+      "rank": 6,
+      "headline": "Dangerous AI incident could be weeks away, warns PM",
+      "url": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
+      "kind": "news",
+      "importance": 0.83,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.28
+    },
+    {
+      "rank": 7,
+      "headline": "What Should Companies Invest in When AI Models Keep Getting Better?",
+      "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+      "kind": "news",
+      "importance": 0.375,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.2488
+    },
+    {
+      "rank": 8,
+      "headline": "From pilot to production: What it takes to deploy AWS Quick at enterprise scale",
+      "url": "https://aws.amazon.com/blogs/machine-learning/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale/",
+      "kind": "news",
+      "importance": 0.355,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.2488
+    },
+    {
+      "rank": 9,
+      "headline": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
+      "url": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
+      "kind": "news",
+      "importance": 0.815,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.225
+    },
+    {
+      "rank": 10,
+      "headline": "Dan Huttenlocher to step down as dean of the MIT Schwarzman College of Computing",
+      "url": "https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214",
+      "kind": "news",
+      "importance": 0.33,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.2072
+    },
+    {
+      "rank": 11,
+      "headline": "Discover Reusable MIP Algorithms with Coding Agents and NVIDIA cuOpt",
+      "url": "https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt/",
+      "kind": "news",
+      "importance": 0.315,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.1858
+    },
+    {
+      "rank": 12,
+      "headline": "How Pyl.Tech automated its project delivery governance with the Gemini agent",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/how-pyltech-automated-its-project-delivery-governance-with-the-gemini-agent/",
+      "kind": "news",
+      "importance": 0.31,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.1808
+    },
+    {
+      "rank": 13,
+      "headline": "AI taught robots to think. Now they need to learn to move.",
+      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+      "kind": "news",
+      "importance": 0.565,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.015
+    },
+    {
+      "rank": 14,
+      "headline": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "kind": "news",
+      "importance": 0.33,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.22
+    }
+  ],
+  "tries": [
+    {
+      "headline": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
+      "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+      "kind": "news",
+      "official": true,
+      "outcome": "verified",
+      "reason": ""
+    }
+  ],
+  "outcome": {
+    "published": "microsoft-researchers-say-small-edits-can-remove-refusal-behavior-but-fool-s-gold-still-held",
+    "live": true
+  }
+}
