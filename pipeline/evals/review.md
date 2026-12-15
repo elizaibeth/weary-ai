@@ -510,3 +510,60 @@ Edit `gold.qrels` to change a grade. Grade 3 = best lead.
 - **2** YouTube is demonetizing AI music <https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music>
 - **2** FBI urges automated defenses against AI-powered cyberattacks <https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/>
 - 7 more graded 0-1
+
+## 2026-12-08 (Weary published: Meet Muse: Your Personal AI Agent, Now in the EU)
+- **3** Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up <https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/>
+- **2** OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations <https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/>
+- **2** Nvidia, Microsoft, and OpenAI team up to connect AI agents <https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect>
+- **2** Korea’s national AI datacenter cracked through an insecure Nvidia driver <https://www.theregister.com/security/2026/12/08/koreas-national-ai-datacenter-cracked-through-an-insecure-nvidia-driver/5315179>
+- **2** Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach <https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/>
+- 51 more graded 0-1
+
+## 2026-12-09 (Weary published: AI safety can’t wait—We need bold action now to protect the public)
+- **3** Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers <https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/>
+- **3** Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it <https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety>
+- **3** World on borrowed time with AI safety, Microsoft warns <https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss>
+- **3** AI safety can’t wait—We need bold action now to protect the public <https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/>
+- **2** Anthropic bans use of Claude to research vulnerabilities in widely used encryption <https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/>
+- **2** US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed <https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/>
+- **2** Nvidia keeps finding out about chip diversion from journalists <https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/>
+- **2** The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work <https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/>
+- **2** Anthropic blocks Claude from cybersecurity research that could crack encryption <https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research>
+- **2** DOJ links Megaspeed to alleged Nvidia chip smuggling <https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj>
+- **2** AI warning from doctors as families blame ChatGPT for sons' deaths <https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss>
+- **2** Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness <https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/>
+- **2** California lawmakers push aggressive new AI safety legislation <https://therecord.media/california-lawmakers-push-ai-safety-legislation>
+- 63 more graded 0-1
+
+## 2026-12-10 (Weary published: An AI sensor can tell from thin air when someone is taking an antidepressant)
+- **3** Nvidia just issued a slew of new warnings about problems with its business <https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/>
+- **3** Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal <https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/>
+- **2** Nvidia has reduced CEO Jensen Huang’s salary to $1 <https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/>
+- **2** Senator Hawley introduces a data center moratorium bill, the first from a Republican <https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/>
+- **2** As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger <https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/>
+- **2** OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others <https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations>
+- **2** OpenAI ‘Power Users’ Are Driving Up Water and Energy Use <https://www.wired.com/story/openai-power-users-water-and-energy-use/>
+- 46 more graded 0-1
+
+## 2026-12-11 (Weary published: Training the next Olmo with Google Cloud TPUs)
+- **3** Here is Jensen Huang’s plan to stop Nvidia chip diversion <https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/>
+- **3** Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling <https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing>
+- **3** Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee <https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/>
+- **3** The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model <https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/>
+- **2** The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle <https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/>
+- **2** AI firms want Australia to change copyright laws - artists are crying foul <https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss>
+- **2** AlphaFold Kinome: Mapping the internal wiring of the cell <https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/>
+- 42 more graded 0-1
+
+## 2026-12-12 (Weary published: Microsoft wants government testing that can delay rivals, while its own models keep advancing.)
+- **3** OpenAI says GPT-6.3 Astra now natively understands video and audio <https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra>
+- **2** 10 years: From a landmark paper to one million AI eye screenings <https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/>
+- 17 more graded 0-1
+
+## 2026-12-13 (Weary published: ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments)
+- **3** OpenAI reportedly sees major revenue slowdown <https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/>
+- **2** Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers <https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/>
+- 5 more graded 0-1
+
+## 2026-12-14 (Weary published: Off-Channel Communications Safe Harbor for Investment Advisers, Broker-Dealers, Security-Based Swap Dealers, Major Security-Based Swap Participants, Municipal Advisors, and Nationally Recognized Statistical Rating Organizations; Investment Adviser Recordkeeping Rule)
+- 4 more graded 0-1
