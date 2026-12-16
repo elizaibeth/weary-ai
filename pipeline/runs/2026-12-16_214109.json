@@ -1,0 +1,1010 @@
+{
+  "day": "2026-12-16",
+  "mode": "live",
+  "started_at": "2026-12-16T21:41:09+00:00",
+  "discovered": [
+    {
+      "title": "State AGs say they don’t need new laws to rein in frontier AI",
+      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-16T20:48:54+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"
+    },
+    {
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-16T20:40:00+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/"
+    },
+    {
+      "title": "Muse arrives on Meta AI glasses in the US",
+      "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-16T20:38:07+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/"
+    },
+    {
+      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-16T19:13:34+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/"
+    },
+    {
+      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+      "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-16T18:00:00+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/"
+    },
+    {
+      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-16T17:39:53+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
+    },
+    {
+      "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
+      "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-16T15:54:58+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/"
+    },
+    {
+      "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+      "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-16T15:34:04+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/"
+    },
+    {
+      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-16T14:00:00+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/"
+    },
+    {
+      "title": "You can talk to Muse on Meta’s AI smart glasses now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+      "feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "published": "2026-12-16T18:30:00+00:00",
+      "official": false,
+      "event": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse"
+    },
+    {
+      "title": "Google scraps plan to force schools to allow AI summaries to use search",
+      "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+      "feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "published": "2026-12-16T18:20:59+00:00",
+      "official": false,
+      "event": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc"
+    },
+    {
+      "title": "OpenAI thinks AI agents need to get simpler",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+      "feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "published": "2026-12-16T16:33:19+00:00",
+      "official": false,
+      "event": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview"
+    },
+    {
+      "title": "Photoshop and Lightroom will let you disable generative AI",
+      "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+      "feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "published": "2026-12-16T15:45:27+00:00",
+      "official": false,
+      "event": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai"
+    },
+    {
+      "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+      "feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "published": "2026-12-16T13:13:06+00:00",
+      "official": false,
+      "event": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity"
+    },
+    {
+      "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+      "feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "published": "2026-12-16T13:00:00+00:00",
+      "official": false,
+      "event": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on"
+    },
+    {
+      "title": "AI shopping is glitchy, messy, and maybe great for business",
+      "url": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+      "feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "published": "2026-12-16T12:00:00+00:00",
+      "official": false,
+      "event": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism"
+    },
+    {
+      "title": "Bots have taken over the internet. The data confirms it",
+      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+      "feed": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+      "published": "2026-12-16T14:00:00+00:00",
+      "official": false,
+      "event": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/"
+    },
+    {
+      "title": "Modernizing enterprise infrastructure for AI",
+      "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+      "feed": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+      "published": "2026-12-16T13:30:00+00:00",
+      "official": false,
+      "event": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/"
+    },
+    {
+      "title": "Making data security an advantage in the AI era",
+      "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+      "feed": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+      "published": "2026-12-16T13:00:00+00:00",
+      "official": false,
+      "event": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/"
+    },
+    {
+      "title": "My AI Agents Are Starting to Anticipate My Needs And I’m Scared",
+      "url": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
+      "feed": "https://www.wired.com/feed/tag/ai/latest/rss",
+      "published": "2026-12-16T20:45:00+00:00",
+      "official": false,
+      "event": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/"
+    },
+    {
+      "title": "Meta’s Big Data Center Push Is Off to a Rocky Start",
+      "url": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/",
+      "feed": "https://www.wired.com/feed/tag/ai/latest/rss",
+      "published": "2026-12-16T11:45:00+00:00",
+      "official": false,
+      "event": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/"
+    },
+    {
+      "title": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
+      "url": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
+      "feed": "https://www.wired.com/feed/tag/ai/latest/rss",
+      "published": "2026-12-16T11:00:00+00:00",
+      "official": false,
+      "event": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/"
+    },
+    {
+      "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+      "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+      "feed": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+      "published": "2026-12-16T21:15:58+00:00",
+      "official": false,
+      "event": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+      "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+      "feed": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+      "published": "2026-12-16T19:05:16+00:00",
+      "official": false,
+      "event": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Critical Fortinet authentication bypass flaw under attack",
+      "url": "https://www.theregister.com/security/2026/12/16/critical-fortinet-authentication-bypass-flaw-under-attack/5317115",
+      "feed": "https://www.theregister.com/security/headlines.atom",
+      "published": "2026-12-16T18:26:52+00:00",
+      "official": false,
+      "event": "https://www.theregister.com/security/2026/12/16/critical-fortinet-authentication-bypass-flaw-under-attack/5317115"
+    },
+    {
+      "title": "Cybercrooks go shopping for customer data at The Range, Homebase, and Wilko",
+      "url": "https://www.theregister.com/security/2026/12/16/cybercrooks-go-shopping-for-customer-data-at-the-range-homebase-and-wilko/5316969",
+      "feed": "https://www.theregister.com/security/headlines.atom",
+      "published": "2026-12-16T11:45:00+00:00",
+      "official": false,
+      "event": "https://www.theregister.com/security/2026/12/16/cybercrooks-go-shopping-for-customer-data-at-the-range-homebase-and-wilko/5316969"
+    },
+    {
+      "title": "Downing Street's 'first' Russian cyberattack claim needs some explaining",
+      "url": "https://www.theregister.com/security/2026/12/16/downing-streets-first-russian-cyberattack-claim-needs-some-explaining/5316656",
+      "feed": "https://www.theregister.com/security/headlines.atom",
+      "published": "2026-12-16T10:14:00+00:00",
+      "official": false,
+      "event": "https://www.theregister.com/security/2026/12/16/downing-streets-first-russian-cyberattack-claim-needs-some-explaining/5316656"
+    },
+    {
+      "title": "Hostelworld data breach exposes guest bookings, contact details",
+      "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-16T21:37:40+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/"
+    },
+    {
+      "title": "Resy dining reservation service taken offline after security incident",
+      "url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-16T20:46:03+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/"
+    },
+    {
+      "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-16T20:42:34+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/"
+    },
+    {
+      "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-16T19:04:36+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/"
+    },
+    {
+      "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+      "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-16T18:15:05+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/"
+    },
+    {
+      "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
+      "url": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-16T16:46:07+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/"
+    },
+    {
+      "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-16T15:28:51+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/"
+    },
+    {
+      "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
+      "url": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-16T15:00:10+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/"
+    },
+    {
+      "title": "Webinar: How browser-based attacks bypass traditional security defenses",
+      "url": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-16T13:01:09+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/"
+    },
+    {
+      "title": "Microsoft fixes Windows Hello issues caused by December updates",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-16T10:54:04+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/"
+    },
+    {
+      "title": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
+      "feed": "https://www.darkreading.com/rss.xml",
+      "published": "2026-12-16T20:38:20+00:00",
+      "official": false,
+      "event": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem"
+    },
+    {
+      "title": "'Operation Fake Badge' Targets Israelis for Remote System Takeover",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover",
+      "feed": "https://www.darkreading.com/rss.xml",
+      "published": "2026-12-16T15:48:55+00:00",
+      "official": false,
+      "event": "https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover"
+    },
+    {
+      "title": "Privacy Is Hard. NIST Updates Framework to Make It Easier",
+      "url": "https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help",
+      "feed": "https://www.darkreading.com/rss.xml",
+      "published": "2026-12-16T14:46:24+00:00",
+      "official": false,
+      "event": "https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help"
+    },
+    {
+      "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
+      "url": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-16T14:22:28+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/"
+    },
+    {
+      "title": "Oracle Patches 797 Vulnerabilities With December 2026 CSPU",
+      "url": "https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-16T13:05:45+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/"
+    },
+    {
+      "title": "$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion",
+      "url": "https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-16T13:00:23+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/"
+    },
+    {
+      "title": "Trend Micro Hacked via NemesIIS Vulnerability",
+      "url": "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-16T12:30:20+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/"
+    },
+    {
+      "title": "Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents",
+      "url": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-16T11:31:30+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/"
+    },
+    {
+      "title": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
+      "url": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-16T11:18:31+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/"
+    },
+    {
+      "title": "Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems",
+      "url": "https://www.securityweek.com/governors-of-missouri-and-virginia-announce-actions-over-cyberattacks-on-unemployment-systems/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-16T11:08:31+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/governors-of-missouri-and-virginia-announce-actions-over-cyberattacks-on-unemployment-systems/"
+    },
+    {
+      "title": "Warner plans AI focus as Senate Intel Committee chair",
+      "url": "https://therecord.media/warner-senate-intelligence-ai",
+      "feed": "https://therecord.media/feed",
+      "published": "2026-12-16T21:00:00+00:00",
+      "official": false,
+      "event": "https://therecord.media/warner-senate-intelligence-ai"
+    },
+    {
+      "title": "CISA, cyber researchers warn of ransomware gangs using ‘NemesIIS’ bug",
+      "url": "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS",
+      "feed": "https://therecord.media/feed",
+      "published": "2026-12-16T20:52:00+00:00",
+      "official": false,
+      "event": "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS"
+    },
+    {
+      "title": "Australia grapples with dozens of cyberattacks as PM blames AI",
+      "url": "https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai",
+      "feed": "https://therecord.media/feed",
+      "published": "2026-12-16T20:43:00+00:00",
+      "official": false,
+      "event": "https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai"
+    },
+    {
+      "title": "States sue AI giants to halt development of new models",
+      "url": "https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models",
+      "feed": "https://therecord.media/feed",
+      "published": "2026-12-16T18:54:00+00:00",
+      "official": false,
+      "event": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity"
+    },
+    {
+      "title": "City of Omaha and surrounding county government offices closed after cyberattack",
+      "url": "https://therecord.media/omaha-and-county-offices-closed-cyberattack",
+      "feed": "https://therecord.media/feed",
+      "published": "2026-12-16T17:24:00+00:00",
+      "official": false,
+      "event": "https://therecord.media/omaha-and-county-offices-closed-cyberattack"
+    },
+    {
+      "title": "Advancing the Model Hardware Standard with Arm",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "feed": "https://www.anthropic.com/news",
+      "published": "2026-12-16T23:59:59+00:00",
+      "official": true,
+      "event": "https://www.anthropic.com/news/model-hardware-standard-arm"
+    },
+    {
+      "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "feed": "https://www.anthropic.com/news",
+      "published": "2026-12-15T23:59:59+00:00",
+      "official": true,
+      "event": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+    },
+    {
+      "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+      "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+      "feed": "https://www.anthropic.com/news",
+      "published": "2026-12-15T23:59:59+00:00",
+      "official": true,
+      "event": "https://www.anthropic.com/news/policy-principles-embedded-evaluators"
+    },
+    {
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "feed": "https://blog.google/technology/ai/rss/",
+      "published": "2026-12-16T16:00:00+00:00",
+      "official": true,
+      "event": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+    },
+    {
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "feed": "https://deepmind.google/blog/rss.xml",
+      "published": "2026-12-16T20:03:38+00:00",
+      "official": true,
+      "event": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+    },
+    {
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "feed": "https://deepmind.google/blog/rss.xml",
+      "published": "2026-12-16T16:00:35+00:00",
+      "official": true,
+      "event": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+    },
+    {
+      "title": "Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone",
+      "url": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/",
+      "feed": "https://about.fb.com/news/feed/",
+      "published": "2026-12-16T05:16:27+00:00",
+      "official": true,
+      "event": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/"
+    },
+    {
+      "title": "PhotoPeel: Decomposing Photos into Multiple Layers",
+      "url": "https://machinelearning.apple.com/research/photopeel-layer-decomposition",
+      "feed": "https://machinelearning.apple.com/rss.xml",
+      "published": "2026-12-16T00:00:00+00:00",
+      "official": true,
+      "event": "https://machinelearning.apple.com/research/photopeel-layer-decomposition"
+    },
+    {
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "feed": "https://huggingface.co/blog/feed.xml",
+      "published": "2026-12-16T00:00:00+00:00",
+      "official": true,
+      "event": "https://huggingface.co/blog/tokenizers-v1-release"
+    },
+    {
+      "title": "BLIP-Live-Jev: A Small Model That Knows When to Call On a Bigger One",
+      "url": "https://www.salesforce.com/blog/blip-live-jev/",
+      "feed": "https://www.salesforce.com/blog/category/ai-research/feed/",
+      "published": "2026-12-16T15:38:19+00:00",
+      "official": true,
+      "event": "https://www.salesforce.com/blog/blip-live-jev/"
+    },
+    {
+      "title": "Build agentic customer research workflows with AWS Quick and Listen Labs",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/",
+      "feed": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "published": "2026-12-16T20:36:31+00:00",
+      "official": true,
+      "event": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/"
+    },
+    {
+      "title": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/",
+      "feed": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "published": "2026-12-16T19:53:32+00:00",
+      "official": true,
+      "event": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/"
+    },
+    {
+      "title": "Trust in Depth at work: Let agents do more, on your terms",
+      "url": "https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/",
+      "feed": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "published": "2026-12-16T16:43:51+00:00",
+      "official": true,
+      "event": "https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/"
+    },
+    {
+      "title": "Streaming Market Data at Scale with NVIDIA Holoscan Finance",
+      "url": "https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance/",
+      "feed": "https://developer.nvidia.com/blog/feed/",
+      "published": "2026-12-16T17:00:00+00:00",
+      "official": true,
+      "event": "https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance/"
+    },
+    {
+      "title": "Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills",
+      "url": "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/",
+      "feed": "https://developer.nvidia.com/blog/feed/",
+      "published": "2026-12-16T17:00:00+00:00",
+      "official": true,
+      "event": "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/"
+    },
+    {
+      "title": "Build Your Next AI Project Using Open Models on NVIDIA Jetson",
+      "url": "https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/",
+      "feed": "https://developer.nvidia.com/blog/feed/",
+      "published": "2026-12-16T16:00:00+00:00",
+      "official": true,
+      "event": "https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/"
+    },
+    {
+      "title": "Run Swarm and Orchestrator in Google Antigravity as a team",
+      "url": "https://cloud.google.com/blog/topics/developers-practitioners/run-swarm-and-orchestrator-in-antigravity-as-a-team/",
+      "feed": "https://cloudblog.withgoogle.com/products/ai-machine-learning/rss/",
+      "published": "2026-12-16T17:00:00+00:00",
+      "official": true,
+      "event": "https://cloud.google.com/blog/topics/developers-practitioners/run-swarm-and-orchestrator-in-antigravity-as-a-team/"
+    },
+    {
+      "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+      "feed": "https://www.cisa.gov/cybersecurity-advisories/alerts.xml",
+      "published": "2026-12-16T12:00:00+00:00",
+      "official": true,
+      "event": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "title": "Supporting the UK through the migration to post-quantum cryptography",
+      "url": "https://www.ncsc.gov.uk/blogs/supporting-the-uk-through-the-migration-to-post-quantum-cryptography",
+      "feed": "https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml",
+      "published": "2026-12-16T12:00:00+00:00",
+      "official": true,
+      "event": "https://www.ncsc.gov.uk/blogs/supporting-the-uk-through-the-migration-to-post-quantum-cryptography"
+    }
+  ],
+  "passes": [
+    {
+      "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/": 0.93,
+      "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/": 0.84,
+      "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/": 0.78,
+      "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/": 0.74,
+      "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity": 0.92,
+      "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss": 0.96,
+      "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss": 0.95,
+      "https://therecord.media/warner-senate-intelligence-ai": 0.63,
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/": 0.67,
+      "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia": 0.8,
+      "https://www.anthropic.com/news/policy-principles-embedded-evaluators": 0.58,
+      "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/": 0.62,
+      "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse": 0.6,
+      "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview": 0.35,
+      "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/": 0.7,
+      "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/": 0.22,
+      "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/": 0.68,
+      "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/": 0.66,
+      "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/": 0.52,
+      "https://machinelearning.apple.com/research/photopeel-layer-decomposition": 0.41,
+      "https://huggingface.co/blog/tokenizers-v1-release": 0.38,
+      "https://www.salesforce.com/blog/blip-live-jev/": 0.36
+    },
+    {
+      "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/": 0.61,
+      "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc": 0.74,
+      "https://huggingface.co/blog/tokenizers-v1-release": 0.42,
+      "https://www.salesforce.com/blog/blip-live-jev/": 0.33,
+      "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/": 0.53,
+      "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/": 0.22,
+      "https://cloud.google.com/blog/topics/developers-practitioners/run-swarm-and-orchestrator-in-antigravity-as-a-team/": 0.31,
+      "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/": 0.57,
+      "https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai": 0.38,
+      "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia": 0.67,
+      "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/": 0.27,
+      "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity": 0.84,
+      "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/": 0.15,
+      "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism": 0.18,
+      "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/": 0.56,
+      "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/": 0.24,
+      "https://www.anthropic.com/news/model-hardware-standard-arm": 0.29,
+      "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/": 0.12,
+      "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss": 0.84,
+      "https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/": 0.21,
+      "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview": 0.19,
+      "https://machinelearning.apple.com/research/photopeel-layer-decomposition": 0.14,
+      "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse": 0.52,
+      "https://therecord.media/warner-senate-intelligence-ai": 0.36,
+      "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/": 0.17,
+      "https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/": 0.2,
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/": 0.63,
+      "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on": 0.16,
+      "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/": 0.11,
+      "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/": 0.49
+    }
+  ],
+  "second_look": [],
+  "ranking": [
+    {
+      "rank": 1,
+      "headline": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "kind": "news",
+      "importance": 0.65,
+      "official": true,
+      "coverage": 2,
+      "rank_key": 0.5212
+    },
+    {
+      "rank": 2,
+      "headline": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+      "kind": "news",
+      "importance": 0.88,
+      "official": false,
+      "coverage": 2,
+      "rank_key": 0.33
+    },
+    {
+      "rank": 3,
+      "headline": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+      "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+      "kind": "news",
+      "importance": 0.895,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.3236
+    },
+    {
+      "rank": 4,
+      "headline": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "kind": "news",
+      "importance": 0.4,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.2942
+    },
+    {
+      "rank": 5,
+      "headline": "BLIP-Live-Jev: A Small Model That Knows When to Call On a Bigger One",
+      "url": "https://www.salesforce.com/blog/blip-live-jev/",
+      "kind": "news",
+      "importance": 0.345,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.2216
+    },
+    {
+      "rank": 6,
+      "headline": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/",
+      "kind": "news",
+      "importance": 0.305,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.1762
+    },
+    {
+      "rank": 7,
+      "headline": "PhotoPeel: Decomposing Photos into Multiple Layers",
+      "url": "https://machinelearning.apple.com/research/photopeel-layer-decomposition",
+      "kind": "news",
+      "importance": 0.275,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.1692
+    },
+    {
+      "rank": 8,
+      "headline": "Policy principles for embedding independent evaluators in frontier AI companies",
+      "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+      "kind": "news",
+      "importance": 0.29,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.1628
+    },
+    {
+      "rank": 9,
+      "headline": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "kind": "news",
+      "importance": 0.245,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.1178
+    },
+    {
+      "rank": 10,
+      "headline": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+      "kind": "news",
+      "importance": 0.67,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.1012
+    },
+    {
+      "rank": 11,
+      "headline": "Muse arrives on Meta AI glasses in the US",
+      "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+      "kind": "news",
+      "importance": 0.595,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.045
+    },
+    {
+      "rank": 12,
+      "headline": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "kind": "news",
+      "importance": 0.595,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.045
+    },
+    {
+      "rank": 13,
+      "headline": "Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills",
+      "url": "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/",
+      "kind": "news",
+      "importance": 0.135,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.0292
+    },
+    {
+      "rank": 14,
+      "headline": "Run Swarm and Orchestrator in Google Antigravity as a team",
+      "url": "https://cloud.google.com/blog/topics/developers-practitioners/run-swarm-and-orchestrator-in-antigravity-as-a-team/",
+      "kind": "news",
+      "importance": 0.155,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.0262
+    },
+    {
+      "rank": 15,
+      "headline": "Build agentic customer research workflows with AWS Quick and Listen Labs",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/",
+      "kind": "news",
+      "importance": 0.12,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.0142
+    },
+    {
+      "rank": 16,
+      "headline": "Advancing the Model Hardware Standard with Arm",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "kind": "news",
+      "importance": 0.145,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.0142
+    },
+    {
+      "rank": 17,
+      "headline": "You can talk to Muse on Meta’s AI smart glasses now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+      "kind": "news",
+      "importance": 0.56,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.0076
+    },
+    {
+      "rank": 18,
+      "headline": "Build Your Next AI Project Using Open Models on NVIDIA Jetson",
+      "url": "https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/",
+      "kind": "news",
+      "importance": 0.1,
+      "official": true,
+      "coverage": 1,
+      "rank_key": -0.0245
+    },
+    {
+      "rank": 19,
+      "headline": "Trust in Depth at work: Let agents do more, on your terms",
+      "url": "https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/",
+      "kind": "news",
+      "importance": 0.105,
+      "official": true,
+      "coverage": 1,
+      "rank_key": -0.0258
+    },
+    {
+      "rank": 20,
+      "headline": "Warner plans AI focus as Senate Intel Committee chair",
+      "url": "https://therecord.media/warner-senate-intelligence-ai",
+      "kind": "news",
+      "importance": 0.495,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.055
+    },
+    {
+      "rank": 21,
+      "headline": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+      "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+      "kind": "news",
+      "importance": 0.48,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.09
+    },
+    {
+      "rank": 22,
+      "headline": "Google will let schools switch off AI in Search after $1B FTC settlement",
+      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+      "kind": "news",
+      "importance": 0.465,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.105
+    },
+    {
+      "rank": 23,
+      "headline": "Bots have taken over the internet. The data confirms it",
+      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+      "kind": "news",
+      "importance": 0.435,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.115
+    },
+    {
+      "rank": 24,
+      "headline": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+      "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+      "kind": "news",
+      "importance": 0.42,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.13
+    },
+    {
+      "rank": 25,
+      "headline": "State AGs say they don’t need new laws to rein in frontier AI",
+      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+      "kind": "news",
+      "importance": 0.37,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.1988
+    },
+    {
+      "rank": 26,
+      "headline": "Google scraps plan to force schools to allow AI summaries to use search",
+      "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+      "kind": "news",
+      "importance": 0.37,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.1988
+    },
+    {
+      "rank": 27,
+      "headline": "Meta’s Big Data Center Push Is Off to a Rocky Start",
+      "url": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/",
+      "kind": "news",
+      "importance": 0.34,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.2288
+    },
+    {
+      "rank": 28,
+      "headline": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+      "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+      "kind": "news",
+      "importance": 0.26,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.29
+    },
+    {
+      "rank": 29,
+      "headline": "OpenAI thinks AI agents need to get simpler",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+      "kind": "news",
+      "importance": 0.27,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.3073
+    },
+    {
+      "rank": 30,
+      "headline": "Australia grapples with dozens of cyberattacks as PM blames AI",
+      "url": "https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai",
+      "kind": "news",
+      "importance": 0.19,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.36
+    },
+    {
+      "rank": 31,
+      "headline": "My AI Agents Are Starting to Anticipate My Needs And I’m Scared",
+      "url": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
+      "kind": "news",
+      "importance": 0.17,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.41
+    },
+    {
+      "rank": 32,
+      "headline": "Modernizing enterprise infrastructure for AI",
+      "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+      "kind": "news",
+      "importance": 0.11,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.44
+    },
+    {
+      "rank": 33,
+      "headline": "AI shopping is glitchy, messy, and maybe great for business",
+      "url": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+      "kind": "news",
+      "importance": 0.09,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.46
+    },
+    {
+      "rank": 34,
+      "headline": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+      "kind": "news",
+      "importance": 0.08,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.47
+    },
+    {
+      "rank": 35,
+      "headline": "Making data security an advantage in the AI era",
+      "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+      "kind": "news",
+      "importance": 0.075,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.475
+    },
+    {
+      "rank": 36,
+      "headline": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
+      "url": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
+      "kind": "news",
+      "importance": 0.055,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.495
+    }
+  ],
+  "tries": [
+    {
+      "headline": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "kind": "news",
+      "official": true,
+      "outcome": "verified",
+      "reason": ""
+    }
+  ],
+  "outcome": {
+    "published": "google-introduces-gemini-titanium-a-cybersecurity-model-for-approved-partners",
+    "live": true
+  }
+}
