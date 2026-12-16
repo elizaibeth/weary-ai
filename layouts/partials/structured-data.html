@@ -1,0 +1,46 @@
+{{- /* JSON-LD for search engines: Organization and WebSite on the home page, NewsArticle on each story. */ -}}
+{{- $org := dict
+  "@type" "Organization"
+  "@id" (printf "%s#organization" site.Home.Permalink)
+  "name" site.Title
+  "url" site.Home.Permalink
+  "description" site.Params.description
+  "logo" (dict "@type" "ImageObject" "url" ("favicon.ico" | absURL))
+-}}
+{{- with site.GetPage "/about" }}{{ $org = merge $org (dict "publishingPrinciples" .Permalink) }}{{ end -}}
+{{- $graph := slice -}}
+{{- if .IsHome -}}
+  {{- $graph = $graph | append $org -}}
+  {{- $graph = $graph | append (dict
+    "@type" "WebSite"
+    "@id" (printf "%s#website" site.Home.Permalink)
+    "name" site.Title
+    "url" site.Home.Permalink
+    "description" site.Params.description
+    "inLanguage" site.Language.LanguageCode
+    "publisher" (dict "@id" (printf "%s#organization" site.Home.Permalink))
+  ) -}}
+{{- else if and (eq .Kind "page") (eq .Section "posts") -}}
+  {{- $author := dict "@type" "Organization" "name" site.Title "url" ("about/" | absURL) -}}
+  {{- $article := dict
+    "@type" "NewsArticle"
+    "headline" .Title
+    "description" (.Description | default site.Params.description)
+    "datePublished" (.Date.Format "2006-01-02T15:04:05-07:00")
+    "dateModified" (.Lastmod.Format "2006-01-02T15:04:05-07:00")
+    "author" (slice $author)
+    "publisher" $org
+    "mainEntityOfPage" (dict "@type" "WebPage" "@id" .Permalink)
+    "url" .Permalink
+    "inLanguage" site.Language.LanguageCode
+    "isAccessibleForFree" true
+  -}}
+  {{- with partial "social-image.html" . }}{{ $article = merge $article (dict "image" (slice (dict "@type" "ImageObject" "url" .Permalink "width" .Width "height" .Height))) }}{{ end -}}
+  {{- with .Params.categories }}{{ $article = merge $article (dict "articleSection" (index . 0)) }}{{ end -}}
+  {{- with .Params.tags }}{{ $article = merge $article (dict "keywords" (delimit . ", ")) }}{{ end -}}
+  {{- with .Params.source_urls }}{{ $article = merge $article (dict "citation" .) }}{{ end -}}
+  {{- $graph = $graph | append $article -}}
+{{- end -}}
+{{- with $graph }}
+<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@graph" . | jsonify | safeJS }}</script>
+{{- end }}

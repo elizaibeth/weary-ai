@@ -37,7 +37,7 @@
   <div class="section-label"><span>PREVIOUS EDITIONS</span><a href="{{ "posts/" | relURL }}">View the archive →</a></div>
   {{ range first 4 (after 1 $posts.ByDate.Reverse) }}
     <a class="home-previous-row" href="{{ .RelPermalink }}">
-      <time>{{ .Date.Format "02 Jan" }}</time>
+      <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "02 Jan 2006" }}</time>
       <h3>{{ .Title }}</h3>
       {{ with index .Params.categories 0 }}<span>{{ . }}</span>{{ end }}
       <b aria-hidden="true">→</b>

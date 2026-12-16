@@ -1,0 +1,2 @@
+{{- /* A tag page with fewer than five stories is thin: keep it out of search indexes and the sitemap. */ -}}
+{{- return (and (eq .Kind "term") (eq .Section "tags") (lt (len .Pages) 5)) -}}

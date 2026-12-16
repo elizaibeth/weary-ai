@@ -1,0 +1,9 @@
+{{- /* The cover used for social cards and structured data: the page's own, or on the home page the latest edition's. */ -}}
+{{- $cover := .Resources.GetMatch "cover.webp" -}}
+{{- if and (not $cover) .IsHome -}}
+  {{- $posts := where (where site.RegularPages "Section" "posts") "Params.review" "ne" true -}}
+  {{- with first 1 $posts.ByDate.Reverse -}}{{- $cover = (index . 0).Resources.GetMatch "cover.webp" -}}{{- end -}}
+{{- end -}}
+{{- $image := false -}}
+{{- with $cover -}}{{- $image = .Resize "1200x jpg q85" -}}{{- end -}}
+{{- return $image -}}

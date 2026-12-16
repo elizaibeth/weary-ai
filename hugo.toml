@@ -8,6 +8,7 @@ enableRobotsTXT = true
   tag = 'tags'
   series = 'series'
 [params]
+  homeTitle = 'Weary.ai: one AI news story a day, checked against its sources'
   description = 'The most important AI story of the day, checked against its sources. Plus an opinion column on Saturdays and the research paper of the week on Sundays.'
 [markup.goldmark.renderer]
   unsafe = false

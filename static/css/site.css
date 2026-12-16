@@ -87,6 +87,8 @@ a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid 
 .story > h1, .story > .dek, .story > .eyebrow, .story > .draft, .story > .story-taxonomy, .story > .series-label,
 .story > .signoff, .story > .share, .story figcaption { width: 100%; margin-left: auto; margin-right: auto; }
 .story h1 { font: 400 clamp(36px, 5vw, 52px)/1.12 var(--serif); letter-spacing: -1.5px; }
+.byline { margin: -8px 0 24px; color: var(--muted); font: 11px var(--mono); letter-spacing: .6px; }
+.byline a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
 .story > .dek { max-width: none; margin-top: 30px; margin-bottom: 32px; padding-left: 24px; border-left: 2px solid var(--green); color: var(--ink); font-size: 20px; line-height: 1.55; }
 .story > .dek > p:last-child { margin-bottom: 0; }
 .story-content { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); grid-template-areas: "body image"; gap: 40px; align-items: start; }
@@ -115,7 +117,7 @@ a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid 
 .discussed h2 { margin-bottom: 12px; font-family: var(--mono); font-size: 11px; font-weight: 600; letter-spacing: 1.1px; text-transform: uppercase; color: var(--green); }
 .discussed ul { margin: 0; padding: 0; list-style: none; }
 .discussed li { padding: 8px 0; border-bottom: 1px solid var(--line); }
-.discussed li span { color: var(--muted); font: 11px var(--mono); margin-left: 8px; }
+.discussed li span, .discussed li time { color: var(--muted); font: 11px var(--mono); margin-left: 8px; }
 .dek-label { margin-bottom: 6px; color: var(--green); font-family: var(--mono); font-size: 11px; font-weight: 600; letter-spacing: 1.1px; text-transform: uppercase; }
 .draft { padding: 12px; background: #ffe7ad; font-size: 13px; }
 .signoff { padding-top: 25px; border-top: 1px solid var(--line); font: italic 24px var(--serif); }
