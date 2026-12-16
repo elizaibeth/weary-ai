@@ -1,0 +1,817 @@
+{
+  "day": "2026-12-16",
+  "mode": "live",
+  "started_at": "2026-12-16T06:30:55+00:00",
+  "discovered": [
+    {
+      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-16T03:42:00+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/"
+    },
+    {
+      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-15T23:48:41+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
+    },
+    {
+      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-15T23:35:00+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"
+    },
+    {
+      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-15T21:34:10+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/"
+    },
+    {
+      "title": "A new kind of cyberattack is targeting coding agents",
+      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-15T20:49:47+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/"
+    },
+    {
+      "title": "Will a cuter robot get physical AI into homes faster?",
+      "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-15T20:28:45+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/"
+    },
+    {
+      "title": "AI agents are running into a busywork problem",
+      "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-15T19:48:51+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/"
+    },
+    {
+      "title": "Gemini’s computer use is now free on Mac",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+      "feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "published": "2026-12-15T21:45:14+00:00",
+      "official": false,
+      "event": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free"
+    },
+    {
+      "title": "The New York Times reaches AI licensing deal with Google",
+      "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+      "feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "published": "2026-12-15T21:09:49+00:00",
+      "official": false,
+      "event": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal"
+    },
+    {
+      "title": "AI is getting smarter — and better at hiding what it’s up to",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+      "feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "published": "2026-12-15T19:00:00+00:00",
+      "official": false,
+      "event": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research"
+    },
+    {
+      "title": "Muse AI now has a Windows app",
+      "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+      "feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "published": "2026-12-15T18:46:25+00:00",
+      "official": false,
+      "event": "https://www.theverge.com/games/1056824/meta-muse-windows-app"
+    },
+    {
+      "title": "'Deepfake' among 100 new AI terms developed for BSL users",
+      "url": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
+      "feed": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+      "published": "2026-12-16T06:21:05+00:00",
+      "official": false,
+      "event": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Watch: Trying out South Korea's free official AI chatbot",
+      "url": "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss",
+      "feed": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+      "published": "2026-12-15T23:08:57+00:00",
+      "official": false,
+      "event": "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Some RIPE Atlas location reports have been off the map for years",
+      "url": "https://www.theregister.com/networks/2026/12/16/some-ripe-atlas-location-reports-have-been-off-the-map-for-years/5316927",
+      "feed": "https://www.theregister.com/security/headlines.atom",
+      "published": "2026-12-16T06:13:40+00:00",
+      "official": false,
+      "event": "https://www.theregister.com/networks/2026/12/16/some-ripe-atlas-location-reports-have-been-off-the-map-for-years/5316927"
+    },
+    {
+      "title": "Security vendor Trend Micro’s Japanese operation succumbs to NemesIIS attack",
+      "url": "https://www.theregister.com/security/2026/12/16/security-vendor-trend-micros-japanese-operation-succumbs-to-nemesiis-attack/5316920",
+      "feed": "https://www.theregister.com/security/headlines.atom",
+      "published": "2026-12-16T03:50:45+00:00",
+      "official": false,
+      "event": "https://www.theregister.com/security/2026/12/16/security-vendor-trend-micros-japanese-operation-succumbs-to-nemesiis-attack/5316920"
+    },
+    {
+      "title": "OpenAI floats a technique that makes exploits become more effective as they run",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/16/openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run/5316880",
+      "feed": "https://www.theregister.com/security/headlines.atom",
+      "published": "2026-12-16T00:27:41+00:00",
+      "official": false,
+      "event": "https://www.theregister.com/ai-and-ml/2026/12/16/openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run/5316880"
+    },
+    {
+      "title": "Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets",
+      "url": "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858",
+      "feed": "https://www.theregister.com/security/headlines.atom",
+      "published": "2026-12-15T22:21:04+00:00",
+      "official": false,
+      "event": "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858"
+    },
+    {
+      "title": "Researcher forfeits bug bounty, publishes iOS sandbox escape zero day",
+      "url": "https://www.theregister.com/security/2026/12/15/researcher-forfeits-bug-bounty-publishes-ios-sandbox-escape-zero-day/5316850",
+      "feed": "https://www.theregister.com/security/headlines.atom",
+      "published": "2026-12-15T21:58:23+00:00",
+      "official": false,
+      "event": "https://www.theregister.com/security/2026/12/15/researcher-forfeits-bug-bounty-publishes-ios-sandbox-escape-zero-day/5316850"
+    },
+    {
+      "title": "NemesIIS worm comes alive, hunts and infects unpatched Microsoft IIS servers",
+      "url": "https://www.theregister.com/security/2026/12/15/nemesiis-worm-comes-alive-hunts-and-infects-unpatched-microsoft-iis-servers/5316807",
+      "feed": "https://www.theregister.com/security/headlines.atom",
+      "published": "2026-12-15T19:44:59+00:00",
+      "official": false,
+      "event": "https://www.theregister.com/security/2026/12/15/nemesiis-worm-comes-alive-hunts-and-infects-unpatched-microsoft-iis-servers/5316807"
+    },
+    {
+      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "feed": "https://krebsonsecurity.com/feed/",
+      "published": "2026-12-16T03:00:29+00:00",
+      "official": false,
+      "event": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/"
+    },
+    {
+      "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-15T20:53:52+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/"
+    },
+    {
+      "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-15T20:00:03+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/"
+    },
+    {
+      "title": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem",
+      "url": "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem",
+      "feed": "https://www.darkreading.com/rss.xml",
+      "published": "2026-12-15T22:27:20+00:00",
+      "official": false,
+      "event": "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem"
+    },
+    {
+      "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
+      "url": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
+      "feed": "https://www.darkreading.com/rss.xml",
+      "published": "2026-12-15T22:06:45+00:00",
+      "official": false,
+      "event": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain"
+    },
+    {
+      "title": "'SoftSeal' Flaw Let Hackers Spoof 100+ Brands via Microsoft 365",
+      "url": "https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365",
+      "feed": "https://www.darkreading.com/rss.xml",
+      "published": "2026-12-15T21:06:58+00:00",
+      "official": false,
+      "event": "https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365"
+    },
+    {
+      "title": "Chinese national charged for providing internet services to Myanmar scam compounds",
+      "url": "https://therecord.media/myanmar-scam-centers-chinese-national-charged-internet-services",
+      "feed": "https://therecord.media/feed",
+      "published": "2026-12-15T19:31:00+00:00",
+      "official": false,
+      "event": "https://therecord.media/myanmar-scam-centers-chinese-national-charged-internet-services"
+    },
+    {
+      "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "feed": "https://www.anthropic.com/news",
+      "published": "2026-12-15T23:59:59+00:00",
+      "official": true,
+      "event": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+    },
+    {
+      "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+      "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+      "feed": "https://www.anthropic.com/news",
+      "published": "2026-12-15T23:59:59+00:00",
+      "official": true,
+      "event": "https://www.anthropic.com/news/policy-principles-embedded-evaluators"
+    },
+    {
+      "title": "A more helpful creative agent in Google Flow",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "feed": "https://blog.google/technology/ai/rss/",
+      "published": "2026-12-15T18:00:00+00:00",
+      "official": true,
+      "event": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
+    },
+    {
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "feed": "https://blog.google/technology/ai/rss/",
+      "published": "2026-12-15T17:30:00+00:00",
+      "official": true,
+      "event": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
+    },
+    {
+      "title": "How scientists really use AI, according to new data",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "feed": "https://blog.google/technology/ai/rss/",
+      "published": "2026-12-15T15:00:00+00:00",
+      "official": true,
+      "event": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/"
+    },
+    {
+      "title": "3 things we learned from 60 million AI interactions",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+      "feed": "https://blog.google/technology/ai/rss/",
+      "published": "2026-12-15T14:00:00+00:00",
+      "official": true,
+      "event": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/"
+    },
+    {
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "feed": "https://deepmind.google/blog/rss.xml",
+      "published": "2026-12-15T18:01:30+00:00",
+      "official": true,
+      "event": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"
+    },
+    {
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "feed": "https://deepmind.google/blog/rss.xml",
+      "published": "2026-12-15T17:53:30+00:00",
+      "official": true,
+      "event": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
+    },
+    {
+      "title": "Gemini Decision 2: A frontier decision model",
+      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "feed": "https://deepmind.google/blog/rss.xml",
+      "published": "2026-12-15T09:55:26+00:00",
+      "official": true,
+      "event": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/"
+    },
+    {
+      "title": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
+      "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/",
+      "feed": "https://research.google/blog/rss/",
+      "published": "2026-12-15T20:59:02+00:00",
+      "official": true,
+      "event": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/"
+    },
+    {
+      "title": "Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone",
+      "url": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/",
+      "feed": "https://about.fb.com/news/feed/",
+      "published": "2026-12-16T05:16:27+00:00",
+      "official": true,
+      "event": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/"
+    },
+    {
+      "title": "Measuring AI Abilities to Conceal and Detect Off Task Actions",
+      "url": "https://metr.org/blog/2026-12-15-monitorability/",
+      "feed": "https://metr.org/blog/rss.xml",
+      "published": "2026-12-15T08:00:00+00:00",
+      "official": true,
+      "event": "https://metr.org/blog/2026-12-15-monitorability/"
+    },
+    {
+      "title": "How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/",
+      "feed": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "published": "2026-12-15T20:43:18+00:00",
+      "official": true,
+      "event": "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/"
+    },
+    {
+      "title": "Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring/",
+      "feed": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "published": "2026-12-15T19:38:01+00:00",
+      "official": true,
+      "event": "https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring/"
+    },
+    {
+      "title": "Monitor, compare, and improve models with generative AI online model monitoring in SageMaker AI optimizer",
+      "url": "https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer/",
+      "feed": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "published": "2026-12-15T19:22:56+00:00",
+      "official": true,
+      "event": "https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer/"
+    },
+    {
+      "title": "When answering isn’t enough: Moving from Q&A to chat agents in AWS Quick",
+      "url": "https://aws.amazon.com/blogs/machine-learning/when-answering-isnt-enough-moving-from-qa-to-chat-agents-in-aws-quick/",
+      "feed": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "published": "2026-12-15T16:39:10+00:00",
+      "official": true,
+      "event": "https://aws.amazon.com/blogs/machine-learning/when-answering-isnt-enough-moving-from-qa-to-chat-agents-in-aws-quick/"
+    },
+    {
+      "title": "Harness engineering in practice: moving Deep Insight from development to production",
+      "url": "https://aws.amazon.com/blogs/machine-learning/harness-engineering-in-practice-moving-deep-insight-from-development-to-production/",
+      "feed": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "published": "2026-12-15T16:34:45+00:00",
+      "official": true,
+      "event": "https://aws.amazon.com/blogs/machine-learning/harness-engineering-in-practice-moving-deep-insight-from-development-to-production/"
+    },
+    {
+      "title": "Build human-in-the-loop multi-agent workflows with Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore/",
+      "feed": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "published": "2026-12-15T16:32:34+00:00",
+      "official": true,
+      "event": "https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore/"
+    },
+    {
+      "title": "What’s New for Game Developers: DirectX Shader Model 6.10 and RTX Mega Geometry",
+      "url": "https://developer.nvidia.com/blog/whats-new-for-game-developers-directx-shader-model-6-10-and-rtx-mega-geometry/",
+      "feed": "https://developer.nvidia.com/blog/feed/",
+      "published": "2026-12-15T18:00:00+00:00",
+      "official": true,
+      "event": "https://developer.nvidia.com/blog/whats-new-for-game-developers-directx-shader-model-6-10-and-rtx-mega-geometry/"
+    },
+    {
+      "title": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents",
+      "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+      "feed": "https://developer.nvidia.com/blog/feed/",
+      "published": "2026-12-15T16:00:00+00:00",
+      "official": true,
+      "event": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/"
+    },
+    {
+      "title": "Running LangGraph, Claude Agent SDK, and custom hooks with Agents CLI",
+      "url": "https://cloud.google.com/blog/topics/developers-practitioners/run-langgraph-claude-agent-sdk-agents-with-agents-cli/",
+      "feed": "https://cloudblog.withgoogle.com/products/ai-machine-learning/rss/",
+      "published": "2026-12-15T17:00:00+00:00",
+      "official": true,
+      "event": "https://cloud.google.com/blog/topics/developers-practitioners/run-langgraph-claude-agent-sdk-agents-with-agents-cli/"
+    },
+    {
+      "title": "How Snap cut reinforcement learning time 2.7x on GKE — with the same GPUs",
+      "url": "https://cloud.google.com/blog/products/media-entertainment/same-gpus-27x-faster-how-snap-accelerated-recommendation-rl-with-gke/",
+      "feed": "https://cloudblog.withgoogle.com/products/ai-machine-learning/rss/",
+      "published": "2026-12-15T17:00:00+00:00",
+      "official": true,
+      "event": "https://cloud.google.com/blog/products/media-entertainment/same-gpus-27x-faster-how-snap-accelerated-recommendation-rl-with-gke/"
+    },
+    {
+      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+      "feed": "https://www.cisa.gov/cybersecurity-advisories/alerts.xml",
+      "published": "2026-12-15T12:00:00+00:00",
+      "official": true,
+      "event": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+    }
+  ],
+  "passes": [
+    {
+      "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/": 0.78,
+      "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/": 0.63,
+      "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/": 0.8,
+      "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/": 0.74,
+      "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/": 0.45,
+      "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/": 0.48,
+      "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free": 0.69,
+      "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal": 0.86,
+      "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research": 0.79,
+      "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss": 0.34,
+      "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss": 0.42,
+      "https://www.theregister.com/ai-and-ml/2026/12/16/openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run/5316880": 0.72,
+      "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/": 0.58,
+      "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/": 0.75,
+      "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain": 0.7,
+      "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia": 0.84,
+      "https://www.anthropic.com/news/policy-principles-embedded-evaluators": 0.55,
+      "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/": 0.46,
+      "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/": 0.73,
+      "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/": 0.44,
+      "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/": 0.53,
+      "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/": 0.5,
+      "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/": 0.76,
+      "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/": 0.28,
+      "https://metr.org/blog/2026-12-15-monitorability/": 0.68,
+      "https://cloud.google.com/blog/products/media-entertainment/same-gpus-27x-faster-how-snap-accelerated-recommendation-rl-with-gke/": 0.51,
+      "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/": 0.74
+    },
+    {
+      "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/": 0.62,
+      "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/": 0.44,
+      "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal": 0.83,
+      "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/": 0.5,
+      "https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer/": 0.35,
+      "https://cloud.google.com/blog/topics/developers-practitioners/run-langgraph-claude-agent-sdk-agents-with-agents-cli/": 0.33,
+      "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/": 0.4,
+      "https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore/": 0.31,
+      "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/": 0.53,
+      "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia": 0.76,
+      "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research": 0.67,
+      "https://cloud.google.com/blog/products/media-entertainment/same-gpus-27x-faster-how-snap-accelerated-recommendation-rl-with-gke/": 0.39,
+      "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss": 0.18,
+      "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/": 0.46,
+      "https://metr.org/blog/2026-12-15-monitorability/": 0.58,
+      "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/": 0.69,
+      "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain": 0.71,
+      "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/": 0.6,
+      "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/": 0.28,
+      "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/": 0.42,
+      "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/": 0.49,
+      "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/": 0.52,
+      "https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring/": 0.3,
+      "https://aws.amazon.com/blogs/machine-learning/when-answering-isnt-enough-moving-from-qa-to-chat-agents-in-aws-quick/": 0.22,
+      "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free": 0.57,
+      "https://www.theregister.com/ai-and-ml/2026/12/16/openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run/5316880": 0.66,
+      "https://www.theverge.com/games/1056824/meta-muse-windows-app": 0.26,
+      "https://www.anthropic.com/news/policy-principles-embedded-evaluators": 0.36
+    }
+  ],
+  "second_look": [],
+  "ranking": [
+    {
+      "rank": 1,
+      "headline": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "kind": "news",
+      "importance": 0.8,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.6774
+    },
+    {
+      "rank": 2,
+      "headline": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "kind": "news",
+      "importance": 0.63,
+      "official": true,
+      "coverage": 2,
+      "rank_key": 0.524
+    },
+    {
+      "rank": 3,
+      "headline": "Gemini Decision 2: A frontier decision model",
+      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "kind": "news",
+      "importance": 0.64,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.5068
+    },
+    {
+      "rank": 4,
+      "headline": "Measuring AI Abilities to Conceal and Detect Off Task Actions",
+      "url": "https://metr.org/blog/2026-12-15-monitorability/",
+      "kind": "news",
+      "importance": 0.63,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.504
+    },
+    {
+      "rank": 5,
+      "headline": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents",
+      "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+      "kind": "news",
+      "importance": 0.6,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.471
+    },
+    {
+      "rank": 6,
+      "headline": "3 things we learned from 60 million AI interactions",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+      "kind": "news",
+      "importance": 0.515,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.409
+    },
+    {
+      "rank": 7,
+      "headline": "Lyria 4: Evolving music generation into co-production",
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "kind": "news",
+      "importance": 0.45,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.344
+    },
+    {
+      "rank": 8,
+      "headline": "How Snap cut reinforcement learning time 2.7x on GKE — with the same GPUs",
+      "url": "https://cloud.google.com/blog/products/media-entertainment/same-gpus-27x-faster-how-snap-accelerated-recommendation-rl-with-gke/",
+      "kind": "news",
+      "importance": 0.45,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.344
+    },
+    {
+      "rank": 9,
+      "headline": "Policy principles for embedding independent evaluators in frontier AI companies",
+      "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+      "kind": "news",
+      "importance": 0.455,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.3276
+    },
+    {
+      "rank": 10,
+      "headline": "How scientists really use AI, according to new data",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "kind": "news",
+      "importance": 0.44,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.3126
+    },
+    {
+      "rank": 11,
+      "headline": "The New York Times reaches AI licensing deal with Google",
+      "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+      "kind": "news",
+      "importance": 0.845,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.2719
+    },
+    {
+      "rank": 12,
+      "headline": "A more helpful creative agent in Google Flow",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "kind": "news",
+      "importance": 0.37,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.239
+    },
+    {
+      "rank": 13,
+      "headline": "Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone",
+      "url": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/",
+      "kind": "news",
+      "importance": 0.31,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.204
+    },
+    {
+      "rank": 14,
+      "headline": "AI is getting smarter — and better at hiding what it’s up to",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+      "kind": "news",
+      "importance": 0.73,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.18
+    },
+    {
+      "rank": 15,
+      "headline": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
+      "url": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
+      "kind": "news",
+      "importance": 0.705,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.155
+    },
+    {
+      "rank": 16,
+      "headline": "OpenAI floats a technique that makes exploits become more effective as they run",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/16/openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run/5316880",
+      "kind": "news",
+      "importance": 0.69,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.14
+    },
+    {
+      "rank": 17,
+      "headline": "A new kind of cyberattack is targeting coding agents",
+      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "kind": "news",
+      "importance": 0.715,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.135
+    },
+    {
+      "rank": 18,
+      "headline": "Nvidia is latest to challenge Jev with its first open weight decision model",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+      "kind": "news",
+      "importance": 0.645,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.0762
+    },
+    {
+      "rank": 19,
+      "headline": "Gemini’s computer use is now free on Mac",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+      "kind": "news",
+      "importance": 0.63,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.06
+    },
+    {
+      "rank": 20,
+      "headline": "Monitor, compare, and improve models with generative AI online model monitoring in SageMaker AI optimizer",
+      "url": "https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer/",
+      "kind": "news",
+      "importance": 0.175,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.0514
+    },
+    {
+      "rank": 21,
+      "headline": "Build human-in-the-loop multi-agent workflows with Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore/",
+      "kind": "news",
+      "importance": 0.155,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.049
+    },
+    {
+      "rank": 22,
+      "headline": "Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring/",
+      "kind": "news",
+      "importance": 0.15,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.044
+    },
+    {
+      "rank": 23,
+      "headline": "AI Attack Tools are Making Margin Calls on Tech Debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "kind": "news",
+      "importance": 0.59,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.04
+    },
+    {
+      "rank": 24,
+      "headline": "Running LangGraph, Claude Agent SDK, and custom hooks with Agents CLI",
+      "url": "https://cloud.google.com/blog/topics/developers-practitioners/run-langgraph-claude-agent-sdk-agents-with-agents-cli/",
+      "kind": "news",
+      "importance": 0.165,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.0376
+    },
+    {
+      "rank": 25,
+      "headline": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+      "kind": "news",
+      "importance": 0.6,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.0312
+    },
+    {
+      "rank": 26,
+      "headline": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
+      "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/",
+      "kind": "news",
+      "importance": 0.14,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.014
+    },
+    {
+      "rank": 27,
+      "headline": "When answering isn’t enough: Moving from Q&A to chat agents in AWS Quick",
+      "url": "https://aws.amazon.com/blogs/machine-learning/when-answering-isnt-enough-moving-from-qa-to-chat-agents-in-aws-quick/",
+      "kind": "news",
+      "importance": 0.11,
+      "official": true,
+      "coverage": 1,
+      "rank_key": -0.0174
+    },
+    {
+      "rank": 28,
+      "headline": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+      "kind": "news",
+      "importance": 0.375,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.175
+    },
+    {
+      "rank": 29,
+      "headline": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "kind": "news",
+      "importance": 0.315,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.235
+    },
+    {
+      "rank": 30,
+      "headline": "'Deepfake' among 100 new AI terms developed for BSL users",
+      "url": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
+      "kind": "news",
+      "importance": 0.26,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.29
+    },
+    {
+      "rank": 31,
+      "headline": "Will a cuter robot get physical AI into homes faster?",
+      "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+      "kind": "news",
+      "importance": 0.225,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.325
+    },
+    {
+      "rank": 32,
+      "headline": "Watch: Trying out South Korea's free official AI chatbot",
+      "url": "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss",
+      "kind": "news",
+      "importance": 0.21,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.34
+    },
+    {
+      "rank": 33,
+      "headline": "AI agents are running into a busywork problem",
+      "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+      "kind": "news",
+      "importance": 0.24,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.3433
+    },
+    {
+      "rank": 34,
+      "headline": "Muse AI now has a Windows app",
+      "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+      "kind": "news",
+      "importance": 0.13,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.42
+    }
+  ],
+  "tries": [
+    {
+      "headline": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "kind": "news",
+      "official": true,
+      "outcome": "verified",
+      "reason": ""
+    }
+  ],
+  "outcome": {
+    "published": "anthropic-says-it-disrupted-a-russia-based-effort-that-used-claude-to-recruit-foreign-nationals",
+    "live": true
+  }
+}
