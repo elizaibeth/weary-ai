@@ -1,0 +1,8 @@
+{{- /* Each archive page is its own canonical URL; pointing page 2+ at page 1 would hide older stories. */ -}}
+{{- $url := .Permalink -}}
+{{- if and (eq .Kind "section") (eq .Section "posts") -}}
+  {{- /* Same call as _default/list.html, so Hugo reuses one paginator. */ -}}
+  {{- $pager := .Paginate (where .Pages "Params.review" "ne" true).ByDate.Reverse -}}
+  {{- $url = $pager.URL | absURL -}}
+{{- end -}}
+{{- return $url -}}

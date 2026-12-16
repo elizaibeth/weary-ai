@@ -15,4 +15,22 @@ enableRobotsTXT = true
 [pagination]
   pagerSize = 10
 [outputs]
-  home = ['HTML', 'RSS']
+  home = ['HTML', 'RSS', 'NewsSitemap']
+[outputFormats.NewsSitemap]
+  mediaType = 'application/xml'
+  baseName = 'news-sitemap'
+  isPlainText = false
+  notAlternative = true
+[related]
+  includeNewer = true
+  threshold = 50
+  toLower = true
+  [[related.indices]]
+    name = 'tags'
+    weight = 100
+  [[related.indices]]
+    name = 'categories'
+    weight = 60
+  [[related.indices]]
+    name = 'date'
+    weight = 10
