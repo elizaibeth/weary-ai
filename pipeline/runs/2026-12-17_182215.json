@@ -1,0 +1,1023 @@
+{
+  "day": "2026-12-17",
+  "mode": "live",
+  "started_at": "2026-12-17T18:22:15+00:00",
+  "discovered": [
+    {
+      "title": "Lovable now lets you vibe-code native iOS and Android apps",
+      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-17T18:09:35+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/"
+    },
+    {
+      "title": "Meta’s Muse wants to be the voice of your app",
+      "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-17T18:00:31+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/"
+    },
+    {
+      "title": "Claude will now let you trigger tasks and write emails by voice",
+      "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-17T18:00:08+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/"
+    },
+    {
+      "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+      "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-17T17:42:57+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/"
+    },
+    {
+      "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+      "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-17T17:00:00+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/"
+    },
+    {
+      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+      "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-17T15:21:16+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/"
+    },
+    {
+      "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-17T14:30:22+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/"
+    },
+    {
+      "title": "You can use Claude to dictate text in other apps and websites now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+      "feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "published": "2026-12-17T18:12:25+00:00",
+      "official": false,
+      "event": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation"
+    },
+    {
+      "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+      "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+      "feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "published": "2026-12-17T15:00:00+00:00",
+      "official": false,
+      "event": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption"
+    },
+    {
+      "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+      "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+      "feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "published": "2026-12-17T13:30:00+00:00",
+      "official": false,
+      "event": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law"
+    },
+    {
+      "title": "These 10 charts show what changed in AI in 2026",
+      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "feed": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+      "published": "2026-12-17T09:40:09+00:00",
+      "official": false,
+      "event": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/"
+    },
+    {
+      "title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
+      "url": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
+      "feed": "https://www.wired.com/feed/tag/ai/latest/rss",
+      "published": "2026-12-17T18:16:09+00:00",
+      "official": false,
+      "event": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/"
+    },
+    {
+      "title": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
+      "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+      "feed": "https://www.wired.com/feed/tag/ai/latest/rss",
+      "published": "2026-12-17T17:00:00+00:00",
+      "official": false,
+      "event": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/"
+    },
+    {
+      "title": "Meet the Nigerian Creators Posting Fake Celebrity AI Gossip for Rage Clicks",
+      "url": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
+      "feed": "https://www.wired.com/feed/tag/ai/latest/rss",
+      "published": "2026-12-17T11:45:00+00:00",
+      "official": false,
+      "event": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/"
+    },
+    {
+      "title": "These Couples Therapists Think AI Can Help Solve Your Relationship Crisis",
+      "url": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/",
+      "feed": "https://www.wired.com/feed/tag/ai/latest/rss",
+      "published": "2026-12-17T10:00:00+00:00",
+      "official": false,
+      "event": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/"
+    },
+    {
+      "title": "Oracle squashes critical database bug that's been lurking since 2002",
+      "url": "https://www.theregister.com/security/2026/12/17/oracle-squashes-critical-database-bug-thats-been-lurking-since-2002/5317373",
+      "feed": "https://www.theregister.com/security/headlines.atom",
+      "published": "2026-12-17T17:35:00+00:00",
+      "official": false,
+      "event": "https://www.theregister.com/security/2026/12/17/oracle-squashes-critical-database-bug-thats-been-lurking-since-2002/5317373"
+    },
+    {
+      "title": "US Justice Department caught up in AI-powered NemesIIS hacking spree",
+      "url": "https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290",
+      "feed": "https://www.theregister.com/security/headlines.atom",
+      "published": "2026-12-17T15:34:00+00:00",
+      "official": false,
+      "event": "https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290"
+    },
+    {
+      "title": "Happy New Year! Exchange Online to start blocking SMTP Basic Auth in January",
+      "url": "https://www.theregister.com/saas/2026/12/17/happy-new-year-exchange-online-to-start-blocking-smtp-basic-auth-in-january/5317272",
+      "feed": "https://www.theregister.com/security/headlines.atom",
+      "published": "2026-12-17T14:20:00+00:00",
+      "official": false,
+      "event": "https://www.theregister.com/saas/2026/12/17/happy-new-year-exchange-online-to-start-blocking-smtp-basic-auth-in-january/5317272"
+    },
+    {
+      "title": "MySQL database dump left online for anyone to download",
+      "url": "https://www.theregister.com/security/2026/12/17/mysql-database-dump-left-online-for-anyone-to-download/5317143",
+      "feed": "https://www.theregister.com/security/headlines.atom",
+      "published": "2026-12-17T12:27:00+00:00",
+      "official": false,
+      "event": "https://www.theregister.com/security/2026/12/17/mysql-database-dump-left-online-for-anyone-to-download/5317143"
+    },
+    {
+      "title": "Hackers net Liverpool FC fans' personal data in Yotpo break-in",
+      "url": "https://www.theregister.com/security/2026/12/17/hackers-net-liverpool-fc-fans-personal-data-in-yotpo-break-in/5317253",
+      "feed": "https://www.theregister.com/security/headlines.atom",
+      "published": "2026-12-17T11:43:00+00:00",
+      "official": false,
+      "event": "https://www.theregister.com/security/2026/12/17/hackers-net-liverpool-fc-fans-personal-data-in-yotpo-break-in/5317253"
+    },
+    {
+      "title": "Kids' card details caught up in HyperJar payment processor breach",
+      "url": "https://www.theregister.com/security/2026/12/17/kids-card-details-caught-up-in-hyperjar-payment-processor-breach/5317049",
+      "feed": "https://www.theregister.com/security/headlines.atom",
+      "published": "2026-12-17T09:30:00+00:00",
+      "official": false,
+      "event": "https://www.theregister.com/security/2026/12/17/kids-card-details-caught-up-in-hyperjar-payment-processor-breach/5317049"
+    },
+    {
+      "title": "Germany sends Android device alerts to Keenadu malware victims",
+      "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-17T17:32:37+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/"
+    },
+    {
+      "title": "PHP fixes two critical RCE flaws in Apache mod_php",
+      "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-17T16:38:25+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/"
+    },
+    {
+      "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
+      "url": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-17T15:29:51+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/"
+    },
+    {
+      "title": "NemesIIS exploitation: From reconnaissance to ransomware",
+      "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-17T15:01:11+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/"
+    },
+    {
+      "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-17T14:27:54+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/"
+    },
+    {
+      "title": "TikTok fined $2 bilion in Europe over addictive design",
+      "url": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-17T13:24:48+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/"
+    },
+    {
+      "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-17T12:21:42+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/"
+    },
+    {
+      "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-17T11:19:46+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/"
+    },
+    {
+      "title": "New GhostBroker Android malware uses 133 exploits to root devices",
+      "url": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-17T10:00:00+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/"
+    },
+    {
+      "title": "Redis Development Systems Hacked, Customer Data Exposed",
+      "url": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-17T14:41:17+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/"
+    },
+    {
+      "title": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
+      "url": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-17T12:34:51+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/"
+    },
+    {
+      "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
+      "url": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-17T11:53:15+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/"
+    },
+    {
+      "title": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
+      "url": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-17T10:54:33+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/"
+    },
+    {
+      "title": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks",
+      "url": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-17T10:37:49+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/"
+    },
+    {
+      "title": "Canada’s Alberta province says citizen data stolen during cyberattack",
+      "url": "https://therecord.media/canada-alberta-cyberattack-data",
+      "feed": "https://therecord.media/feed",
+      "published": "2026-12-17T17:45:00+00:00",
+      "official": false,
+      "event": "https://therecord.media/canada-alberta-cyberattack-data"
+    },
+    {
+      "title": "House votes to extend powerful surveillance law, but faces obstacles in Senate",
+      "url": "https://therecord.media/house-votes-to-extend-powerful-surveillance-law-but-faces-obstacles-senate",
+      "feed": "https://therecord.media/feed",
+      "published": "2026-12-17T14:59:00+00:00",
+      "official": false,
+      "event": "https://therecord.media/house-votes-to-extend-powerful-surveillance-law-but-faces-obstacles-senate"
+    },
+    {
+      "title": "Google agrees to $1 billion fine for requiring AI search for children",
+      "url": "https://therecord.media/google-ai-overview-ftc",
+      "feed": "https://therecord.media/feed",
+      "published": "2026-12-17T14:30:00+00:00",
+      "official": false,
+      "event": "https://therecord.media/google-ai-overview-ftc"
+    },
+    {
+      "title": "Suspected Chinese hackers use Telegram to target organization in Belarus",
+      "url": "https://therecord.media/belarus-silver-fox-china-malware",
+      "feed": "https://therecord.media/feed",
+      "published": "2026-12-17T14:28:00+00:00",
+      "official": false,
+      "event": "https://therecord.media/belarus-silver-fox-china-malware"
+    },
+    {
+      "title": "Italian luxury fashion houses investigating suspected ransomware attacks",
+      "url": "https://therecord.media/italy-fashion-ransomware-cyberattacks",
+      "feed": "https://therecord.media/feed",
+      "published": "2026-12-17T14:15:00+00:00",
+      "official": false,
+      "event": "https://therecord.media/italy-fashion-ransomware-cyberattacks"
+    },
+    {
+      "title": "Advancing the Model Hardware Standard with Arm",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "feed": "https://www.anthropic.com/news",
+      "published": "2026-12-16T23:59:59+00:00",
+      "official": true,
+      "event": "https://www.anthropic.com/news/model-hardware-standard-arm"
+    },
+    {
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "feed": "https://blog.google/technology/ai/rss/",
+      "published": "2026-12-17T17:00:00+00:00",
+      "official": true,
+      "event": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
+    },
+    {
+      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+      "feed": "https://blog.google/technology/ai/rss/",
+      "published": "2026-12-17T17:00:00+00:00",
+      "official": true,
+      "event": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/"
+    },
+    {
+      "title": "What artists taught us about creative tools in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+      "feed": "https://blog.google/technology/ai/rss/",
+      "published": "2026-12-17T14:00:00+00:00",
+      "official": true,
+      "event": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/"
+    },
+    {
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "feed": "https://deepmind.google/blog/rss.xml",
+      "published": "2026-12-16T20:03:38+00:00",
+      "official": true,
+      "event": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+    },
+    {
+      "title": "Building planetary resilience against disease outbreaks",
+      "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
+      "feed": "https://research.google/blog/rss/",
+      "published": "2026-12-16T21:50:44+00:00",
+      "official": true,
+      "event": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/"
+    },
+    {
+      "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+      "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
+      "feed": "https://blogs.nvidia.com/feed/",
+      "published": "2026-12-17T17:00:35+00:00",
+      "official": true,
+      "event": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/"
+    },
+    {
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "feed": "https://huggingface.co/blog/feed.xml",
+      "published": "2026-12-17T00:00:00+00:00",
+      "official": true,
+      "event": "https://huggingface.co/blog/mapping-evaluation-ecosystem"
+    },
+    {
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "url": "https://huggingface.co/blog/smolswarm",
+      "feed": "https://huggingface.co/blog/feed.xml",
+      "published": "2026-12-17T00:00:00+00:00",
+      "official": true,
+      "event": "https://huggingface.co/blog/smolswarm"
+    },
+    {
+      "title": "How operations teams use AWS Quick to achieve operational excellence",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-operations-teams-use-aws-quick-to-achieve-operational-excellence/",
+      "feed": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "published": "2026-12-17T18:12:48+00:00",
+      "official": true,
+      "event": "https://aws.amazon.com/blogs/machine-learning/how-operations-teams-use-aws-quick-to-achieve-operational-excellence/"
+    },
+    {
+      "title": "Where to split large models across GPU nodes, Part 1: Training",
+      "url": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-1-training/",
+      "feed": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "published": "2026-12-17T16:07:20+00:00",
+      "official": true,
+      "event": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-1-training/"
+    },
+    {
+      "title": "Where to split large models across GPU nodes, Part 2: Inference",
+      "url": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-2-inference/",
+      "feed": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "published": "2026-12-17T16:07:06+00:00",
+      "official": true,
+      "event": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-1-training/"
+    },
+    {
+      "title": "From baseline to best model: Customizing and hosting models with SageMaker AI optimizer",
+      "url": "https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer/",
+      "feed": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "published": "2026-12-17T16:02:12+00:00",
+      "official": true,
+      "event": "https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer/"
+    },
+    {
+      "title": "Build agentic customer research workflows with AWS Quick and Listen Labs",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/",
+      "feed": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "published": "2026-12-16T20:36:31+00:00",
+      "official": true,
+      "event": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/"
+    },
+    {
+      "title": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/",
+      "feed": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "published": "2026-12-16T19:53:32+00:00",
+      "official": true,
+      "event": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/"
+    },
+    {
+      "title": "Trusting the bytes: Automated formal verification at the machine code level",
+      "url": "https://www.amazon.science/blog/trusting-the-bytes-automated-formal-verification-at-the-machine-code-level",
+      "feed": "https://www.amazon.science/index.rss",
+      "published": "2026-12-16T21:39:50+00:00",
+      "official": true,
+      "event": "https://www.amazon.science/blog/trusting-the-bytes-automated-formal-verification-at-the-machine-code-level"
+    },
+    {
+      "title": "Fine-Tune NVIDIA Nemotron 3.5 Decision with PyTorch",
+      "url": "https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch/",
+      "feed": "https://developer.nvidia.com/blog/feed/",
+      "published": "2026-12-17T18:00:00+00:00",
+      "official": true,
+      "event": "https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch/"
+    },
+    {
+      "title": "Flexible Floating Point Precision and Analysis in CCCL",
+      "url": "https://developer.nvidia.com/blog/flexible-floating-point-precision-and-analysis-in-cccl/",
+      "feed": "https://developer.nvidia.com/blog/feed/",
+      "published": "2026-12-17T17:39:15+00:00",
+      "official": true,
+      "event": "https://developer.nvidia.com/blog/flexible-floating-point-precision-and-analysis-in-cccl/"
+    },
+    {
+      "title": "Ground Agents in Business Context with NVIDIA Auto-Ontology",
+      "url": "https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology/",
+      "feed": "https://developer.nvidia.com/blog/feed/",
+      "published": "2026-12-17T17:00:00+00:00",
+      "official": true,
+      "event": "https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology/"
+    },
+    {
+      "title": "Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay",
+      "url": "https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay/",
+      "feed": "https://developer.nvidia.com/blog/feed/",
+      "published": "2026-12-17T16:00:00+00:00",
+      "official": true,
+      "event": "https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay/"
+    },
+    {
+      "title": "Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX",
+      "url": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/",
+      "feed": "https://developer.nvidia.com/blog/feed/",
+      "published": "2026-12-17T16:00:00+00:00",
+      "official": true,
+      "event": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/"
+    },
+    {
+      "title": "Bringing frontier AI to the earliest-stage startups: Google for Startups partners with Antler",
+      "url": "https://cloud.google.com/blog/topics/startups/google-for-startups-partners-with-antler/",
+      "feed": "https://cloudblog.withgoogle.com/products/ai-machine-learning/rss/",
+      "published": "2026-12-18T01:00:00+00:00",
+      "official": true,
+      "event": "https://cloud.google.com/blog/topics/startups/google-for-startups-partners-with-antler/"
+    },
+    {
+      "title": "New medicines could reach patients faster as Prime Minister puts AI to work on drug discovery",
+      "url": "https://www.gov.uk/government/news/new-medicines-could-reach-patients-faster-as-prime-minister-puts-ai-to-work-on-drug-discovery",
+      "feed": "https://www.gov.uk/search/news-and-communications.atom?keywords=artificial+intelligence",
+      "published": "2026-12-17T14:02:49+00:00",
+      "official": true,
+      "event": "https://www.gov.uk/government/news/new-medicines-could-reach-patients-faster-as-prime-minister-puts-ai-to-work-on-drug-discovery"
+    },
+    {
+      "title": "PHP 8.2.37, PHP 8.3.38, PHP 8.4.29, PHP 8.5.14, and PHP 8.6.1 Released!",
+      "url": "https://www.php.net/index.php#2026-12-17-1",
+      "feed": "https://www.php.net/feed.atom",
+      "published": "2026-12-17T14:00:00+00:00",
+      "official": true,
+      "event": "https://www.php.net/index.php#2026-12-17-1"
+    },
+    {
+      "title": "Upcoming Critical PHP Security Release",
+      "url": "https://www.php.net/index.php#2026-12-16-1",
+      "feed": "https://www.php.net/feed.atom",
+      "published": "2026-12-16T18:30:14+00:00",
+      "official": true,
+      "event": "https://www.php.net/index.php#2026-12-16-1"
+    }
+  ],
+  "passes": [
+    {
+      "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/": 0.62,
+      "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/": 0.5,
+      "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/": 0.58,
+      "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/": 0.39,
+      "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/": 0.46,
+      "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/": 0.71,
+      "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/": 0.34,
+      "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation": 0.54,
+      "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption": 0.41,
+      "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law": 0.79,
+      "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/": 0.57,
+      "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/": 0.38,
+      "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/": 0.52,
+      "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/": 0.18,
+      "https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290": 0.76,
+      "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/": 0.93,
+      "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/": 0.67,
+      "https://therecord.media/google-ai-overview-ftc": 0.92,
+      "https://www.anthropic.com/news/model-hardware-standard-arm": 0.45,
+      "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/": 0.41,
+      "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/": 0.12,
+      "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/": 0.64,
+      "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/": 0.2,
+      "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/": 0.32,
+      "https://huggingface.co/blog/mapping-evaluation-ecosystem": 0.24,
+      "https://huggingface.co/blog/smolswarm": 0.22,
+      "https://aws.amazon.com/blogs/machine-learning/how-operations-teams-use-aws-quick-to-achieve-operational-excellence/": 0.1,
+      "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-1-training/": 0.11,
+      "https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer/": 0.09,
+      "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/": 0.09,
+      "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/": 0.26,
+      "https://www.amazon.science/blog/trusting-the-bytes-automated-formal-verification-at-the-machine-code-level": 0.18,
+      "https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch/": 0.12,
+      "https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology/": 0.16,
+      "https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay/": 0.14,
+      "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/": 0.17,
+      "https://cloud.google.com/blog/topics/startups/google-for-startups-partners-with-antler/": 0.28,
+      "https://www.gov.uk/government/news/new-medicines-could-reach-patients-faster-as-prime-minister-puts-ai-to-work-on-drug-discovery": 0.72
+    },
+    {
+      "https://huggingface.co/blog/smolswarm": 0.55,
+      "https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer/": 0.42,
+      "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/": 0.18,
+      "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/": 0.28,
+      "https://www.gov.uk/government/news/new-medicines-could-reach-patients-faster-as-prime-minister-puts-ai-to-work-on-drug-discovery": 0.72,
+      "https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology/": 0.34,
+      "https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch/": 0.25,
+      "https://www.amazon.science/blog/trusting-the-bytes-automated-formal-verification-at-the-machine-code-level": 0.33,
+      "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/": 0.63,
+      "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/": 0.44,
+      "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation": 0.39,
+      "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/": 0.31,
+      "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/": 0.46,
+      "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/": 0.29,
+      "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/": 0.41,
+      "https://therecord.media/google-ai-overview-ftc": 0.95,
+      "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/": 0.22,
+      "https://cloud.google.com/blog/topics/startups/google-for-startups-partners-with-antler/": 0.27,
+      "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law": 0.74,
+      "https://developer.nvidia.com/blog/flexible-floating-point-precision-and-analysis-in-cccl/": 0.24,
+      "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/": 0.26,
+      "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption": 0.52,
+      "https://huggingface.co/blog/mapping-evaluation-ecosystem": 0.21,
+      "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/": 0.32,
+      "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/": 0.17,
+      "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/": 0.58,
+      "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/": 0.49,
+      "https://www.anthropic.com/news/model-hardware-standard-arm": 0.36,
+      "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/": 0.35,
+      "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/": 0.94,
+      "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-1-training/": 0.23,
+      "https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay/": 0.22,
+      "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/": 0.2,
+      "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/": 0.38,
+      "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/": 0.37
+    }
+  ],
+  "second_look": [],
+  "ranking": [
+    {
+      "rank": 1,
+      "headline": "New medicines could reach patients faster as Prime Minister puts AI to work on drug discovery",
+      "url": "https://www.gov.uk/government/news/new-medicines-could-reach-patients-faster-as-prime-minister-puts-ai-to-work-on-drug-discovery",
+      "kind": "news",
+      "importance": 0.72,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.6144
+    },
+    {
+      "rank": 2,
+      "headline": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "kind": "news",
+      "importance": 0.61,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.483
+    },
+    {
+      "rank": 3,
+      "headline": "Google agrees to $1 billion fine for requiring AI search for children",
+      "url": "https://therecord.media/google-ai-overview-ftc",
+      "kind": "news",
+      "importance": 0.935,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.3636
+    },
+    {
+      "rank": 4,
+      "headline": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
+      "url": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
+      "kind": "news",
+      "importance": 0.935,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.3421
+    },
+    {
+      "rank": 5,
+      "headline": "Introducing EmbeddingGemma for Biomedicine",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "kind": "news",
+      "importance": 0.41,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.3044
+    },
+    {
+      "rank": 6,
+      "headline": "SmolSwarm: learning to collaborate through self-distillation",
+      "url": "https://huggingface.co/blog/smolswarm",
+      "kind": "news",
+      "importance": 0.385,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.2794
+    },
+    {
+      "rank": 7,
+      "headline": "Advancing the Model Hardware Standard with Arm",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "kind": "news",
+      "importance": 0.405,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.2744
+    },
+    {
+      "rank": 8,
+      "headline": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+      "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+      "kind": "news",
+      "importance": 0.765,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.215
+    },
+    {
+      "rank": 9,
+      "headline": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/",
+      "kind": "news",
+      "importance": 0.305,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.1763
+    },
+    {
+      "rank": 10,
+      "headline": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+      "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
+      "kind": "news",
+      "importance": 0.305,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.1744
+    },
+    {
+      "rank": 11,
+      "headline": "Building planetary resilience against disease outbreaks",
+      "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
+      "kind": "news",
+      "importance": 0.255,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.1494
+    },
+    {
+      "rank": 12,
+      "headline": "Trusting the bytes: Automated formal verification at the machine code level",
+      "url": "https://www.amazon.science/blog/trusting-the-bytes-automated-formal-verification-at-the-machine-code-level",
+      "kind": "news",
+      "importance": 0.255,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.1494
+    },
+    {
+      "rank": 13,
+      "headline": "From baseline to best model: Customizing and hosting models with SageMaker AI optimizer",
+      "url": "https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer/",
+      "kind": "news",
+      "importance": 0.255,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.1294
+    },
+    {
+      "rank": 14,
+      "headline": "Bringing frontier AI to the earliest-stage startups: Google for Startups partners with Antler",
+      "url": "https://cloud.google.com/blog/topics/startups/google-for-startups-partners-with-antler/",
+      "kind": "news",
+      "importance": 0.275,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.1266
+    },
+    {
+      "rank": 15,
+      "headline": "Ground Agents in Business Context with NVIDIA Auto-Ontology",
+      "url": "https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology/",
+      "kind": "news",
+      "importance": 0.25,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.1194
+    },
+    {
+      "rank": 16,
+      "headline": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "kind": "news",
+      "importance": 0.225,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.1194
+    },
+    {
+      "rank": 17,
+      "headline": "Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX",
+      "url": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/",
+      "kind": "news",
+      "importance": 0.215,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.0894
+    },
+    {
+      "rank": 18,
+      "headline": "Fine-Tune NVIDIA Nemotron 3.5 Decision with PyTorch",
+      "url": "https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch/",
+      "kind": "news",
+      "importance": 0.185,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.0794
+    },
+    {
+      "rank": 19,
+      "headline": "Where to split large models across GPU nodes, Part 1: Training",
+      "url": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-1-training/",
+      "kind": "news",
+      "importance": 0.17,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.0644
+    },
+    {
+      "rank": 20,
+      "headline": "Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay",
+      "url": "https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay/",
+      "kind": "news",
+      "importance": 0.18,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.053
+    },
+    {
+      "rank": 21,
+      "headline": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+      "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+      "kind": "news",
+      "importance": 0.6,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.05
+    },
+    {
+      "rank": 22,
+      "headline": "What artists taught us about creative tools in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+      "kind": "news",
+      "importance": 0.15,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.0444
+    },
+    {
+      "rank": 23,
+      "headline": "Build agentic customer research workflows with AWS Quick and Listen Labs",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/",
+      "kind": "news",
+      "importance": 0.145,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.0394
+    },
+    {
+      "rank": 24,
+      "headline": "Flexible Floating Point Precision and Analysis in CCCL",
+      "url": "https://developer.nvidia.com/blog/flexible-floating-point-precision-and-analysis-in-cccl/",
+      "kind": "news",
+      "importance": 0.12,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.0144
+    },
+    {
+      "rank": 25,
+      "headline": "Lovable now lets you vibe-code native iOS and Android apps",
+      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+      "kind": "news",
+      "importance": 0.53,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.02
+    },
+    {
+      "rank": 26,
+      "headline": "Claude will now let you trigger tasks and write emails by voice",
+      "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+      "kind": "news",
+      "importance": 0.52,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.0467
+    },
+    {
+      "rank": 27,
+      "headline": "Nvidia’s board told to testify publicly about chip smuggling next year",
+      "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+      "kind": "news",
+      "importance": 0.51,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.0588
+    },
+    {
+      "rank": 28,
+      "headline": "How operations teams use AWS Quick to achieve operational excellence",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-operations-teams-use-aws-quick-to-achieve-operational-excellence/",
+      "kind": "news",
+      "importance": 0.05,
+      "official": true,
+      "coverage": 1,
+      "rank_key": -0.0732
+    },
+    {
+      "rank": 29,
+      "headline": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+      "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+      "kind": "news",
+      "importance": 0.465,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.085
+    },
+    {
+      "rank": 30,
+      "headline": "Meta’s Muse wants to be the voice of your app",
+      "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+      "kind": "news",
+      "importance": 0.435,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.115
+    },
+    {
+      "rank": 31,
+      "headline": "You can use Claude to dictate text in other apps and websites now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+      "kind": "news",
+      "importance": 0.465,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.1183
+    },
+    {
+      "rank": 32,
+      "headline": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+      "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+      "kind": "news",
+      "importance": 0.42,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.13
+    },
+    {
+      "rank": 33,
+      "headline": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
+      "url": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
+      "kind": "news",
+      "importance": 0.395,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.155
+    },
+    {
+      "rank": 34,
+      "headline": "US Justice Department caught up in AI-powered NemesIIS hacking spree",
+      "url": "https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290",
+      "kind": "news",
+      "importance": 0.38,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.17
+    },
+    {
+      "rank": 35,
+      "headline": "NemesIIS exploitation: From reconnaissance to ransomware",
+      "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+      "kind": "news",
+      "importance": 0.335,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.215
+    },
+    {
+      "rank": 36,
+      "headline": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
+      "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+      "kind": "news",
+      "importance": 0.35,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.2188
+    },
+    {
+      "rank": 37,
+      "headline": "Meet the Nigerian Creators Posting Fake Celebrity AI Gossip for Rage Clicks",
+      "url": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
+      "kind": "news",
+      "importance": 0.26,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.29
+    },
+    {
+      "rank": 38,
+      "headline": "These Couples Therapists Think AI Can Help Solve Your Relationship Crisis",
+      "url": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/",
+      "kind": "news",
+      "importance": 0.23,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.3358
+    },
+    {
+      "rank": 39,
+      "headline": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+      "kind": "news",
+      "importance": 0.17,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.38
+    },
+    {
+      "rank": 40,
+      "headline": "These 10 charts show what changed in AI in 2026",
+      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "kind": "news",
+      "importance": 0.085,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.465
+    }
+  ],
+  "tries": [
+    {
+      "headline": "New medicines could reach patients faster as Prime Minister puts AI to work on drug discovery",
+      "url": "https://www.gov.uk/government/news/new-medicines-could-reach-patients-faster-as-prime-minister-puts-ai-to-work-on-drug-discovery",
+      "kind": "news",
+      "official": true,
+      "outcome": "verified",
+      "reason": ""
+    }
+  ],
+  "outcome": {
+    "published": "uk-government-puts-ai-at-the-centre-of-drug-discovery-push",
+    "live": true
+  }
+}
