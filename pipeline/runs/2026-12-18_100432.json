@@ -1,0 +1,953 @@
+{
+  "day": "2026-12-18",
+  "mode": "backfill",
+  "started_at": "2026-12-19T10:04:32+00:00",
+  "discovered": [
+    {
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-18T23:43:27+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
+    },
+    {
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-18T22:19:44+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
+    },
+    {
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-18T20:48:26+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/"
+    },
+    {
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-18T16:00:00+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+    },
+    {
+      "title": "Thinking Machines launches its real-time AI model in limited preview",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-18T01:32:25+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
+    },
+    {
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-18T01:02:00+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/"
+    },
+    {
+      "title": "ChatGPT’s Skydive voice control is now on Windows",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "published": "2026-12-18T23:04:08+00:00",
+      "official": false,
+      "event": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
+    },
+    {
+      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "published": "2026-12-18T22:37:33+00:00",
+      "official": false,
+      "event": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
+    },
+    {
+      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+      "feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "published": "2026-12-18T13:00:03+00:00",
+      "official": false,
+      "event": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses"
+    },
+    {
+      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "published": "2026-12-18T02:01:55+00:00",
+      "official": false,
+      "event": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"
+    },
+    {
+      "title": "A Kill Switch for AI Chips Is a Security Nightmare",
+      "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
+      "feed": "https://www.wired.com/feed/tag/ai/latest/rss",
+      "published": "2026-12-18T16:00:00+00:00",
+      "official": false,
+      "event": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/"
+    },
+    {
+      "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
+      "url": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
+      "feed": "https://www.wired.com/feed/tag/ai/latest/rss",
+      "published": "2026-12-18T12:00:00+00:00",
+      "official": false,
+      "event": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/"
+    },
+    {
+      "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
+      "url": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/",
+      "feed": "https://www.wired.com/feed/tag/ai/latest/rss",
+      "published": "2026-12-18T11:00:00+00:00",
+      "official": false,
+      "event": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/"
+    },
+    {
+      "title": "You Can Be a Polyamorous AI Researcher With a Top-Secret Clearance, Experts Say",
+      "url": "https://www.wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say/",
+      "feed": "https://www.wired.com/feed/tag/ai/latest/rss",
+      "published": "2026-12-18T10:30:00+00:00",
+      "official": false,
+      "event": "https://www.wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say/"
+    },
+    {
+      "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+      "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+      "feed": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+      "published": "2026-12-18T07:06:04+00:00",
+      "official": false,
+      "event": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop",
+      "url": "https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773",
+      "feed": "https://www.theregister.com/security/headlines.atom",
+      "published": "2026-12-18T18:06:04+00:00",
+      "official": false,
+      "event": "https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773"
+    },
+    {
+      "title": "1Password to ditch corporate Linux devices after bogus job interview led to breach",
+      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+      "feed": "https://www.theregister.com/security/headlines.atom",
+      "published": "2026-12-18T14:27:00+00:00",
+      "official": false,
+      "event": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662"
+    },
+    {
+      "title": "Three UK councils suffer disruption amid suspected NemesIIS fallout",
+      "url": "https://www.theregister.com/security/2026/12/18/three-uk-councils-suffer-disruption-amid-suspected-nemesiis-fallout/5317639",
+      "feed": "https://www.theregister.com/security/headlines.atom",
+      "published": "2026-12-18T11:45:00+00:00",
+      "official": false,
+      "event": "https://www.theregister.com/security/2026/12/18/three-uk-councils-suffer-disruption-amid-suspected-nemesiis-fallout/5317639"
+    },
+    {
+      "title": "Blue Badge holders' personal details exposed in parking supplier breach",
+      "url": "https://www.theregister.com/security/2026/12/18/blue-badge-holders-personal-details-exposed-in-parking-supplier-breach/5317266",
+      "feed": "https://www.theregister.com/security/headlines.atom",
+      "published": "2026-12-18T09:30:00+00:00",
+      "official": false,
+      "event": "https://www.theregister.com/security/2026/12/18/blue-badge-holders-personal-details-exposed-in-parking-supplier-breach/5317266"
+    },
+    {
+      "title": "Three critical VMware vulns allow attackers to execute code on the host",
+      "url": "https://www.theregister.com/virtualization/2026/12/18/three-critical-vmware-vulns-allow-attackers-to-execute-code-on-the-host/5317592",
+      "feed": "https://www.theregister.com/security/headlines.atom",
+      "published": "2026-12-18T06:11:16+00:00",
+      "official": false,
+      "event": "https://www.theregister.com/virtualization/2026/12/18/three-critical-vmware-vulns-allow-attackers-to-execute-code-on-the-host/5317592"
+    },
+    {
+      "title": "How AI Enables Proactive Prevention: Introducing 'Frontier Virtual Patching'",
+      "url": "https://www.theregister.com/security/2026/12/18/sponsored-how-ai-enables-proactive-prevention-introducing-frontier-virtual-patching/5317061",
+      "feed": "https://www.theregister.com/security/headlines.atom",
+      "published": "2026-12-18T01:00:00+00:00",
+      "official": false,
+      "event": "https://www.theregister.com/security/2026/12/18/sponsored-how-ai-enables-proactive-prevention-introducing-frontier-virtual-patching/5317061"
+    },
+    {
+      "title": "Secure hybrid clouds and AI workloads with next-gen software firewalls",
+      "url": "https://www.theregister.com/security/2026/12/18/sponsored-secure-hybrid-clouds-and-ai-workloads-with-next-gen-software-firewalls/5317072",
+      "feed": "https://www.theregister.com/security/headlines.atom",
+      "published": "2026-12-18T00:01:00+00:00",
+      "official": false,
+      "event": "https://www.theregister.com/security/2026/12/18/sponsored-secure-hybrid-clouds-and-ai-workloads-with-next-gen-software-firewalls/5317072"
+    },
+    {
+      "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+      "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-18T22:41:27+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/"
+    },
+    {
+      "title": "FreshBooks takes accounting platform offline after security threat",
+      "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-18T21:11:31+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/"
+    },
+    {
+      "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+      "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-18T20:12:09+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/"
+    },
+    {
+      "title": "Side-channel attack could leak 1Password vault data to any site",
+      "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-18T19:54:51+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/"
+    },
+    {
+      "title": "Chatbots Are Your Frontline and Your Biggest Risk",
+      "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-18T15:00:10+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/"
+    },
+    {
+      "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-18T11:24:48+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/"
+    },
+    {
+      "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+      "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-18T10:20:40+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/"
+    },
+    {
+      "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-18T09:16:32+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/"
+    },
+    {
+      "title": "1Password links November security breach to fake job interview",
+      "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-18T08:13:51+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/"
+    },
+    {
+      "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
+      "feed": "https://www.darkreading.com/rss.xml",
+      "published": "2026-12-18T21:36:22+00:00",
+      "official": false,
+      "event": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption"
+    },
+    {
+      "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
+      "url": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
+      "feed": "https://www.darkreading.com/rss.xml",
+      "published": "2026-12-18T18:38:26+00:00",
+      "official": false,
+      "event": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack"
+    },
+    {
+      "title": "Time to Ownership Is Your Largest Hidden Delay in Reducing Risk",
+      "url": "https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk",
+      "feed": "https://www.darkreading.com/rss.xml",
+      "published": "2026-12-18T15:00:00+00:00",
+      "official": false,
+      "event": "https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk"
+    },
+    {
+      "title": "Amid Increasing Attacks, Small Businesses Need More Government Support",
+      "url": "https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support",
+      "feed": "https://www.darkreading.com/rss.xml",
+      "published": "2026-12-18T14:00:00+00:00",
+      "official": false,
+      "event": "https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support"
+    },
+    {
+      "title": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
+      "url": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-18T14:36:17+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/"
+    },
+    {
+      "title": "Fake Job Interview Led to 1Password Data Breach",
+      "url": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-18T14:31:09+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/"
+    },
+    {
+      "title": "Microsoft Security Scan Triggered Major Azure Outage",
+      "url": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-18T12:53:57+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/"
+    },
+    {
+      "title": "Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks",
+      "url": "https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-18T12:20:42+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/"
+    },
+    {
+      "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
+      "url": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-18T11:41:57+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/"
+    },
+    {
+      "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
+      "url": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-18T11:04:15+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/"
+    },
+    {
+      "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
+      "url": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-18T09:12:30+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/"
+    },
+    {
+      "title": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
+      "url": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-18T09:06:31+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/"
+    },
+    {
+      "title": "Italy passes social media bill for young teens, joining wave of countries banning access",
+      "url": "https://therecord.media/italy-social-media-ban-children",
+      "feed": "https://therecord.media/feed",
+      "published": "2026-12-18T18:32:00+00:00",
+      "official": false,
+      "event": "https://therecord.media/italy-social-media-ban-children"
+    },
+    {
+      "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
+      "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+      "feed": "https://therecord.media/feed",
+      "published": "2026-12-18T15:22:00+00:00",
+      "official": false,
+      "event": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims"
+    },
+    {
+      "title": "Polish energy giants report cyberattacks, warn of service disruptions, possible data theft",
+      "url": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
+      "feed": "https://therecord.media/feed",
+      "published": "2026-12-18T15:21:00+00:00",
+      "official": false,
+      "event": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions"
+    },
+    {
+      "title": "FBI warns of fake ‘CITA Lab’ company operating as North Korean front for blockchain attacks",
+      "url": "https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front",
+      "feed": "https://therecord.media/feed",
+      "published": "2026-12-18T14:20:00+00:00",
+      "official": false,
+      "event": "https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front"
+    },
+    {
+      "title": "More than 20 brands hit in 10 days as Britain’s Christmas cyber breach wave spreads",
+      "url": "https://therecord.media/british-brands-report-wave-of-christmas-breaches",
+      "feed": "https://therecord.media/feed",
+      "published": "2026-12-18T11:26:00+00:00",
+      "official": false,
+      "event": "https://therecord.media/british-brands-report-wave-of-christmas-breaches"
+    },
+    {
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "feed": "https://www.anthropic.com/news",
+      "published": "2026-12-18T23:59:59+00:00",
+      "official": true,
+      "event": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+    },
+    {
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "feed": "https://blog.google/technology/ai/rss/",
+      "published": "2026-12-18T16:00:00+00:00",
+      "official": true,
+      "event": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
+    },
+    {
+      "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
+      "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+      "feed": "https://research.google/blog/rss/",
+      "published": "2026-12-18T22:05:00+00:00",
+      "official": true,
+      "event": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/"
+    },
+    {
+      "title": "Mathematical proof discovery with Gemini",
+      "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+      "feed": "https://research.google/blog/rss/",
+      "published": "2026-12-18T19:40:00+00:00",
+      "official": true,
+      "event": "https://research.google/blog/mathematical-proof-discovery-with-gemini/"
+    },
+    {
+      "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+      "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+      "feed": "https://research.google/blog/rss/",
+      "published": "2026-12-18T16:53:57+00:00",
+      "official": true,
+      "event": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/"
+    },
+    {
+      "title": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
+      "url": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/",
+      "feed": "https://about.fb.com/news/feed/",
+      "published": "2026-12-18T20:00:47+00:00",
+      "official": true,
+      "event": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/"
+    },
+    {
+      "title": "Scaling Laws for Speech-Only Language Models",
+      "url": "https://machinelearning.apple.com/research/scaling-laws-speech-models",
+      "feed": "https://machinelearning.apple.com/rss.xml",
+      "published": "2026-12-18T00:00:00+00:00",
+      "official": true,
+      "event": "https://machinelearning.apple.com/research/scaling-laws-speech-models"
+    },
+    {
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "feed": "https://huggingface.co/blog/feed.xml",
+      "published": "2026-12-18T00:00:00+00:00",
+      "official": true,
+      "event": "https://huggingface.co/blog/qwen4-harness-adapters"
+    },
+    {
+      "title": "5 AI Compliance Tips For Startups",
+      "url": "https://www.salesforce.com/blog/small-business/ai-compliance-tips/",
+      "feed": "https://www.salesforce.com/blog/category/ai-research/feed/",
+      "published": "2026-12-18T14:00:00+00:00",
+      "official": true,
+      "event": "https://www.salesforce.com/blog/small-business/ai-compliance-tips/"
+    },
+    {
+      "title": "Introducing GLM 5.4 on Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
+      "feed": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "published": "2026-12-18T19:10:24+00:00",
+      "official": true,
+      "event": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/"
+    },
+    {
+      "title": "Set numeric targets in Amazon SageMaker AI inference recommendations",
+      "url": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/",
+      "feed": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "published": "2026-12-18T18:44:55+00:00",
+      "official": true,
+      "event": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/"
+    },
+    {
+      "title": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/",
+      "feed": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "published": "2026-12-18T18:17:12+00:00",
+      "official": true,
+      "event": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/"
+    },
+    {
+      "title": "Finding communities in a token graph speeds up long-context LLM inference",
+      "url": "https://www.amazon.science/blog/finding-communities-in-a-token-graph-speeds-up-long-context-llm-inference",
+      "feed": "https://www.amazon.science/index.rss",
+      "published": "2026-12-18T18:31:31+00:00",
+      "official": true,
+      "event": "https://www.amazon.science/blog/finding-communities-in-a-token-graph-speeds-up-long-context-llm-inference"
+    },
+    {
+      "title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
+      "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
+      "feed": "https://developer.nvidia.com/blog/feed/",
+      "published": "2026-12-18T17:00:00+00:00",
+      "official": true,
+      "event": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/"
+    },
+    {
+      "title": "88+ top gen AI how-to guides for enterprise",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/",
+      "feed": "https://cloudblog.withgoogle.com/products/ai-machine-learning/rss/",
+      "published": "2026-12-18T17:00:00+00:00",
+      "official": true,
+      "event": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/"
+    },
+    {
+      "title": "Looker brings governed business metrics to the Data agent in ChatGPT Work",
+      "url": "https://cloud.google.com/blog/products/business-intelligence/looker-governed-metrics-for-the-data-agent-in-chatgpt-work/",
+      "feed": "https://cloudblog.withgoogle.com/products/ai-machine-learning/rss/",
+      "published": "2026-12-18T17:00:00+00:00",
+      "official": true,
+      "event": "https://cloud.google.com/blog/products/business-intelligence/looker-governed-metrics-for-the-data-agent-in-chatgpt-work/"
+    },
+    {
+      "title": "Co-designing fully open frontier AI on Cloud TPUs with Ai2 (Allen Institute for AI)",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/co-designing-the-next-olmo-model-on-google-cloud-tpus/",
+      "feed": "https://cloudblog.withgoogle.com/products/ai-machine-learning/rss/",
+      "published": "2026-12-18T16:30:00+00:00",
+      "official": true,
+      "event": "https://cloud.google.com/blog/products/ai-machine-learning/co-designing-the-next-olmo-model-on-google-cloud-tpus/"
+    },
+    {
+      "title": "Bringing frontier AI to the earliest-stage startups: Google for Startups partners with Antler",
+      "url": "https://cloud.google.com/blog/topics/startups/google-for-startups-partners-with-antler/",
+      "feed": "https://cloudblog.withgoogle.com/products/ai-machine-learning/rss/",
+      "published": "2026-12-18T01:00:00+00:00",
+      "official": true,
+      "event": "https://cloud.google.com/blog/topics/startups/google-for-startups-partners-with-antler/"
+    },
+    {
+      "title": "Concerto Biosciences is tapping into the power of microbial communities",
+      "url": "https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218",
+      "feed": "https://news.mit.edu/rss/topic/artificial-intelligence2",
+      "published": "2026-12-18T16:00:00+00:00",
+      "official": true,
+      "event": "https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218"
+    },
+    {
+      "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+      "feed": "https://www.cisa.gov/cybersecurity-advisories/alerts.xml",
+      "published": "2026-12-18T12:00:00+00:00",
+      "official": true,
+      "event": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "title": "Concurrency in the Linux IP stack using RSS and IP fragmentation",
+      "url": "https://projectzero.google/2026/12/linux-ip-concurrency.html",
+      "feed": "https://googleprojectzero.blogspot.com/feeds/posts/default",
+      "published": "2026-12-18T08:00:00+00:00",
+      "official": true,
+      "event": "https://projectzero.google/2026/12/linux-ip-concurrency.html"
+    }
+  ],
+  "passes": [
+    {
+      "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/": 0.72,
+      "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/": 0.61,
+      "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/": 0.83,
+      "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/": 0.52,
+      "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control": 0.46,
+      "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses": 0.58,
+      "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law": 0.69,
+      "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/": 0.54,
+      "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/": 0.41,
+      "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss": 0.77,
+      "https://www.theregister.com/security/2026/12/18/sponsored-how-ai-enables-proactive-prevention-introducing-frontier-virtual-patching/5317061": 0.05,
+      "https://www.theregister.com/security/2026/12/18/sponsored-secure-hybrid-clouds-and-ai-workloads-with-next-gen-software-firewalls/5317072": 0.03,
+      "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/": 0.36,
+      "https://www.anthropic.com/news/expanding-safeguards-ai-research": 0.66,
+      "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/": 0.28,
+      "https://research.google/blog/mathematical-proof-discovery-with-gemini/": 0.63,
+      "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/": 0.35,
+      "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/": 0.44,
+      "https://machinelearning.apple.com/research/scaling-laws-speech-models": 0.32,
+      "https://huggingface.co/blog/qwen4-harness-adapters": 0.24,
+      "https://www.salesforce.com/blog/small-business/ai-compliance-tips/": 0.08,
+      "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/": 0.4,
+      "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/": 0.2,
+      "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/": 0.27,
+      "https://www.amazon.science/blog/finding-communities-in-a-token-graph-speeds-up-long-context-llm-inference": 0.34,
+      "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/": 0.31,
+      "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/": 0.09,
+      "https://cloud.google.com/blog/products/business-intelligence/looker-governed-metrics-for-the-data-agent-in-chatgpt-work/": 0.29,
+      "https://cloud.google.com/blog/products/ai-machine-learning/co-designing-the-next-olmo-model-on-google-cloud-tpus/": 0.46,
+      "https://cloud.google.com/blog/topics/startups/google-for-startups-partners-with-antler/": 0.19
+    },
+    {
+      "https://huggingface.co/blog/qwen4-harness-adapters": 0.46,
+      "https://www.anthropic.com/news/expanding-safeguards-ai-research": 0.6,
+      "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/": 0.54,
+      "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/": 0.41,
+      "https://machinelearning.apple.com/research/scaling-laws-speech-models": 0.44,
+      "https://research.google/blog/mathematical-proof-discovery-with-gemini/": 0.69,
+      "https://cloud.google.com/blog/products/business-intelligence/looker-governed-metrics-for-the-data-agent-in-chatgpt-work/": 0.48,
+      "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/": 0.57,
+      "https://cloud.google.com/blog/products/ai-machine-learning/co-designing-the-next-olmo-model-on-google-cloud-tpus/": 0.5,
+      "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/": 0.23,
+      "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/": 0.52,
+      "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses": 0.68,
+      "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/": 0.35,
+      "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/": 0.42,
+      "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/": 0.72,
+      "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law": 0.66,
+      "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/": 0.49,
+      "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/": 0.58,
+      "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss": 0.74,
+      "https://www.salesforce.com/blog/small-business/ai-compliance-tips/": 0.18
+    }
+  ],
+  "second_look": [
+    {
+      "headline": "Microsoft Security Scan Triggered Major Azure Outage",
+      "url": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/",
+      "outcome": "no AI effect"
+    },
+    {
+      "headline": "1Password links November security breach to fake job interview",
+      "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+      "outcome": "no AI effect"
+    }
+  ],
+  "ranking": [
+    {
+      "rank": 1,
+      "headline": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "kind": "news",
+      "importance": 0.63,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.5246
+    },
+    {
+      "rank": 2,
+      "headline": "Mathematical proof discovery with Gemini",
+      "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+      "kind": "news",
+      "importance": 0.66,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.5212
+    },
+    {
+      "rank": 3,
+      "headline": "Introducing GLM 5.4 on Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
+      "kind": "news",
+      "importance": 0.47,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.3646
+    },
+    {
+      "rank": 4,
+      "headline": "Co-designing fully open frontier AI on Cloud TPUs with Ai2 (Allen Institute for AI)",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/co-designing-the-next-olmo-model-on-google-cloud-tpus/",
+      "kind": "news",
+      "importance": 0.48,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.3103
+    },
+    {
+      "rank": 5,
+      "headline": "Looker brings governed business metrics to the Data agent in ChatGPT Work",
+      "url": "https://cloud.google.com/blog/products/business-intelligence/looker-governed-metrics-for-the-data-agent-in-chatgpt-work/",
+      "kind": "news",
+      "importance": 0.385,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.2796
+    },
+    {
+      "rank": 6,
+      "headline": "Scaling Laws for Speech-Only Language Models",
+      "url": "https://machinelearning.apple.com/research/scaling-laws-speech-models",
+      "kind": "news",
+      "importance": 0.38,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.2746
+    },
+    {
+      "rank": 7,
+      "headline": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+      "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+      "kind": "news",
+      "importance": 0.385,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.2565
+    },
+    {
+      "rank": 8,
+      "headline": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "kind": "news",
+      "importance": 0.35,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.2446
+    },
+    {
+      "rank": 9,
+      "headline": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/",
+      "kind": "news",
+      "importance": 0.34,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.2346
+    },
+    {
+      "rank": 10,
+      "headline": "OpenAI adds live video chat to ChatGPT",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "kind": "news",
+      "importance": 0.775,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.225
+    },
+    {
+      "rank": 11,
+      "headline": "Anthropic unveils hundreds of potential biological AI discoveries",
+      "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+      "kind": "news",
+      "importance": 0.755,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.185
+    },
+    {
+      "rank": 12,
+      "headline": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "kind": "news",
+      "importance": 0.255,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.1296
+    },
+    {
+      "rank": 13,
+      "headline": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "kind": "news",
+      "importance": 0.675,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.125
+    },
+    {
+      "rank": 14,
+      "headline": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
+      "url": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/",
+      "kind": "news",
+      "importance": 0.22,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.1146
+    },
+    {
+      "rank": 15,
+      "headline": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "kind": "news",
+      "importance": 0.645,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.0783
+    },
+    {
+      "rank": 16,
+      "headline": "Finding communities in a token graph speeds up long-context LLM inference",
+      "url": "https://www.amazon.science/blog/finding-communities-in-a-token-graph-speeds-up-long-context-llm-inference",
+      "kind": "news",
+      "importance": 0.17,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.0646
+    },
+    {
+      "rank": 17,
+      "headline": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
+      "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
+      "kind": "news",
+      "importance": 0.155,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.0496
+    },
+    {
+      "rank": 18,
+      "headline": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
+      "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+      "kind": "news",
+      "importance": 0.175,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.0481
+    },
+    {
+      "rank": 19,
+      "headline": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+      "kind": "news",
+      "importance": 0.63,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.0425
+    },
+    {
+      "rank": 20,
+      "headline": "5 AI Compliance Tips For Startups",
+      "url": "https://www.salesforce.com/blog/small-business/ai-compliance-tips/",
+      "kind": "news",
+      "importance": 0.13,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.0246
+    },
+    {
+      "rank": 21,
+      "headline": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "kind": "news",
+      "importance": 0.565,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.0026
+    },
+    {
+      "rank": 22,
+      "headline": "Set numeric targets in Amazon SageMaker AI inference recommendations",
+      "url": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/",
+      "kind": "news",
+      "importance": 0.1,
+      "official": true,
+      "coverage": 1,
+      "rank_key": -0.0054
+    },
+    {
+      "rank": 23,
+      "headline": "Thinking Machines launches its real-time AI model in limited preview",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "kind": "news",
+      "importance": 0.55,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.02
+    },
+    {
+      "rank": 24,
+      "headline": "A Kill Switch for AI Chips Is a Security Nightmare",
+      "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
+      "kind": "news",
+      "importance": 0.515,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.035
+    },
+    {
+      "rank": 25,
+      "headline": "Bringing frontier AI to the earliest-stage startups: Google for Startups partners with Antler",
+      "url": "https://cloud.google.com/blog/topics/startups/google-for-startups-partners-with-antler/",
+      "kind": "news",
+      "importance": 0.095,
+      "official": true,
+      "coverage": 1,
+      "rank_key": -0.0533
+    },
+    {
+      "rank": 26,
+      "headline": "88+ top gen AI how-to guides for enterprise",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/",
+      "kind": "news",
+      "importance": 0.045,
+      "official": true,
+      "coverage": 1,
+      "rank_key": -0.0604
+    },
+    {
+      "rank": 27,
+      "headline": "ChatGPT’s Skydive voice control is now on Windows",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "kind": "news",
+      "importance": 0.23,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.32
+    },
+    {
+      "rank": 28,
+      "headline": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
+      "url": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
+      "kind": "news",
+      "importance": 0.205,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.345
+    },
+    {
+      "rank": 29,
+      "headline": "Chatbots Are Your Frontline and Your Biggest Risk",
+      "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+      "kind": "news",
+      "importance": 0.18,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.37
+    },
+    {
+      "rank": 30,
+      "headline": "How AI Enables Proactive Prevention: Introducing 'Frontier Virtual Patching'",
+      "url": "https://www.theregister.com/security/2026/12/18/sponsored-how-ai-enables-proactive-prevention-introducing-frontier-virtual-patching/5317061",
+      "kind": "news",
+      "importance": 0.025,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.525
+    },
+    {
+      "rank": 31,
+      "headline": "Secure hybrid clouds and AI workloads with next-gen software firewalls",
+      "url": "https://www.theregister.com/security/2026/12/18/sponsored-secure-hybrid-clouds-and-ai-workloads-with-next-gen-software-firewalls/5317072",
+      "kind": "news",
+      "importance": 0.015,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.555
+    }
+  ],
+  "tries": [
+    {
+      "headline": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "kind": "news",
+      "official": true,
+      "outcome": "verified",
+      "reason": ""
+    }
+  ],
+  "outcome": {
+    "published": "anthropic-says-it-will-tighten-claude-limits-on-ai-research",
+    "live": true
+  }
+}
