@@ -1,0 +1,324 @@
+{
+  "day": "2026-12-19",
+  "mode": "live",
+  "started_at": "2026-12-19T17:35:10+00:00",
+  "discovered": [
+    {
+      "title": "The year AI got better, and the backlash got worse",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "published": "2026-12-19T15:00:00+00:00",
+      "official": false,
+      "event": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review"
+    },
+    {
+      "title": "Of course AI can’t make GTA VI",
+      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "published": "2026-12-19T14:00:00+00:00",
+      "official": false,
+      "event": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games"
+    },
+    {
+      "title": "Our favorite Installer things of 2026",
+      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+      "feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "published": "2026-12-19T13:00:00+00:00",
+      "official": false,
+      "event": "https://www.theverge.com/tech/1059462/best-things-installer-2026"
+    },
+    {
+      "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
+      "url": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
+      "feed": "https://www.wired.com/feed/tag/ai/latest/rss",
+      "published": "2026-12-19T13:00:00+00:00",
+      "official": false,
+      "event": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/"
+    },
+    {
+      "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
+      "url": "https://www.wired.com/story/dune-ai-weapons-warfare/",
+      "feed": "https://www.wired.com/feed/tag/ai/latest/rss",
+      "published": "2026-12-19T11:00:00+00:00",
+      "official": false,
+      "event": "https://www.wired.com/story/dune-ai-weapons-warfare/"
+    },
+    {
+      "title": "Never-before-seen cyberweapon used in US water system attacks",
+      "url": "https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848",
+      "feed": "https://www.theregister.com/security/headlines.atom",
+      "published": "2026-12-19T10:39:00+00:00",
+      "official": false,
+      "event": "https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848"
+    },
+    {
+      "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-19T15:26:32+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/"
+    },
+    {
+      "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+      "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-19T15:17:34+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/"
+    },
+    {
+      "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+      "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-19T12:58:06+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/"
+    },
+    {
+      "title": "Russian Jailed in US for Role in ICS Hacking Spree",
+      "url": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-19T12:24:27+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/"
+    },
+    {
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "feed": "https://www.anthropic.com/news",
+      "published": "2026-12-18T23:59:59+00:00",
+      "official": true,
+      "event": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+    },
+    {
+      "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
+      "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+      "feed": "https://research.google/blog/rss/",
+      "published": "2026-12-18T22:05:00+00:00",
+      "official": true,
+      "event": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/"
+    },
+    {
+      "title": "Mathematical proof discovery with Gemini",
+      "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+      "feed": "https://research.google/blog/rss/",
+      "published": "2026-12-18T19:40:00+00:00",
+      "official": true,
+      "event": "https://research.google/blog/mathematical-proof-discovery-with-gemini/"
+    },
+    {
+      "title": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
+      "url": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/",
+      "feed": "https://about.fb.com/news/feed/",
+      "published": "2026-12-18T20:00:47+00:00",
+      "official": true,
+      "event": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/"
+    },
+    {
+      "title": "Introducing GLM 5.4 on Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
+      "feed": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "published": "2026-12-18T19:10:24+00:00",
+      "official": true,
+      "event": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/"
+    },
+    {
+      "title": "Set numeric targets in Amazon SageMaker AI inference recommendations",
+      "url": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/",
+      "feed": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "published": "2026-12-18T18:44:55+00:00",
+      "official": true,
+      "event": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/"
+    },
+    {
+      "title": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/",
+      "feed": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "published": "2026-12-18T18:17:12+00:00",
+      "official": true,
+      "event": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/"
+    },
+    {
+      "title": "Finding communities in a token graph speeds up long-context LLM inference",
+      "url": "https://www.amazon.science/blog/finding-communities-in-a-token-graph-speeds-up-long-context-llm-inference",
+      "feed": "https://www.amazon.science/index.rss",
+      "published": "2026-12-18T18:31:31+00:00",
+      "official": true,
+      "event": "https://www.amazon.science/blog/finding-communities-in-a-token-graph-speeds-up-long-context-llm-inference"
+    },
+    {
+      "title": "Revisions to Occupational Radiation Protection Requirements To Support Reform of Nuclear Reactor Testing",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25906/revisions-to-occupational-radiation-protection-requirements-to-support-reform-of-nuclear-reactor",
+      "feed": "https://www.federalregister.gov/api/v1/documents.rss?conditions%5Bterm%5D=%22artificial+intelligence%22&conditions%5Btype%5D%5B%5D=RULE&conditions%5Btype%5D%5B%5D=PRORULE&conditions%5Btype%5D%5B%5D=PRESDOCU&order=newest",
+      "published": "2026-12-21T05:00:00+00:00",
+      "official": true,
+      "event": "https://www.federalregister.gov/documents/2026/12/21/2026-25906/revisions-to-occupational-radiation-protection-requirements-to-support-reform-of-nuclear-reactor"
+    }
+  ],
+  "passes": [
+    {
+      "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review": 0.78,
+      "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games": 0.52,
+      "https://www.wired.com/story/dune-ai-weapons-warfare/": 0.61,
+      "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/": 0.84,
+      "https://www.anthropic.com/news/expanding-safeguards-ai-research": 0.67,
+      "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/": 0.48,
+      "https://research.google/blog/mathematical-proof-discovery-with-gemini/": 0.72,
+      "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/": 0.63,
+      "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/": 0.58,
+      "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/": 0.41,
+      "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/": 0.44,
+      "https://www.amazon.science/blog/finding-communities-in-a-token-graph-speeds-up-long-context-llm-inference": 0.56
+    },
+    {
+      "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review": 0.72,
+      "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/": 0.49,
+      "https://www.wired.com/story/dune-ai-weapons-warfare/": 0.43,
+      "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games": 0.28,
+      "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/": 0.44,
+      "https://www.anthropic.com/news/expanding-safeguards-ai-research": 0.61,
+      "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/": 0.38,
+      "https://www.amazon.science/blog/finding-communities-in-a-token-graph-speeds-up-long-context-llm-inference": 0.52,
+      "https://research.google/blog/mathematical-proof-discovery-with-gemini/": 0.56,
+      "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/": 0.54
+    }
+  ],
+  "second_look": [],
+  "ranking": [
+    {
+      "rank": 1,
+      "headline": "Anthropic is restricting research to avoid bad optics, not because the model is suddenly safe",
+      "url": "https://weary.ai/posts/anthropic-says-it-disrupted-a-russia-based-effort-that-used-claude-to-recruit-foreign-nationals/",
+      "kind": "opinion",
+      "importance": 1.0,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.0
+    },
+    {
+      "rank": 2,
+      "headline": "Mathematical proof discovery with Gemini",
+      "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+      "kind": "news",
+      "importance": 0.64,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.5014
+    },
+    {
+      "rank": 3,
+      "headline": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
+      "url": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/",
+      "kind": "news",
+      "importance": 0.585,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.4797
+    },
+    {
+      "rank": 4,
+      "headline": "Finding communities in a token graph speeds up long-context LLM inference",
+      "url": "https://www.amazon.science/blog/finding-communities-in-a-token-graph-speeds-up-long-context-llm-inference",
+      "kind": "news",
+      "importance": 0.54,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.4347
+    },
+    {
+      "rank": 5,
+      "headline": "Introducing GLM 5.4 on Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
+      "kind": "news",
+      "importance": 0.48,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.3747
+    },
+    {
+      "rank": 6,
+      "headline": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/",
+      "kind": "news",
+      "importance": 0.465,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.3597
+    },
+    {
+      "rank": 7,
+      "headline": "Set numeric targets in Amazon SageMaker AI inference recommendations",
+      "url": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/",
+      "kind": "news",
+      "importance": 0.425,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.3197
+    },
+    {
+      "rank": 8,
+      "headline": "The year AI got better, and the backlash got worse",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "kind": "news",
+      "importance": 0.75,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.2
+    },
+    {
+      "rank": 9,
+      "headline": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
+      "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+      "kind": "news",
+      "importance": 0.24,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.1133
+    },
+    {
+      "rank": 10,
+      "headline": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
+      "url": "https://www.wired.com/story/dune-ai-weapons-warfare/",
+      "kind": "news",
+      "importance": 0.52,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.03
+    },
+    {
+      "rank": 11,
+      "headline": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+      "kind": "news",
+      "importance": 0.42,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.1514
+    },
+    {
+      "rank": 12,
+      "headline": "Of course AI can’t make GTA VI",
+      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "kind": "news",
+      "importance": 0.4,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.1676
+    }
+  ],
+  "tries": [
+    {
+      "headline": "Anthropic is restricting research to avoid bad optics, not because the model is suddenly safe",
+      "url": "https://weary.ai/posts/anthropic-says-it-disrupted-a-russia-based-effort-that-used-claude-to-recruit-foreign-nationals/",
+      "kind": "opinion",
+      "official": false,
+      "outcome": "verified",
+      "reason": ""
+    }
+  ],
+  "outcome": {
+    "published": "anthropic-is-rationing-claude-not-making-it-safe",
+    "live": true
+  }
+}
