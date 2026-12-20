@@ -1,0 +1,210 @@
+{
+  "day": "2026-12-20",
+  "mode": "live",
+  "started_at": "2026-12-20T17:42:17+00:00",
+  "discovered": [
+    {
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-20T17:26:34+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/"
+    },
+    {
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-20T16:10:00+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/"
+    },
+    {
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "published": "2026-12-20T11:59:15+00:00",
+      "official": false,
+      "event": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
+    },
+    {
+      "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+      "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+      "feed": "https://www.wired.com/feed/tag/ai/latest/rss",
+      "published": "2026-12-20T10:30:00+00:00",
+      "official": false,
+      "event": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/"
+    },
+    {
+      "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+      "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-20T15:26:44+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/"
+    },
+    {
+      "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
+      "url": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-20T11:00:00+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/"
+    },
+    {
+      "title": "Senate approves FISA renewal, sending it to Trump",
+      "url": "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump",
+      "feed": "https://therecord.media/feed",
+      "published": "2026-12-20T16:43:00+00:00",
+      "official": false,
+      "event": "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump"
+    },
+    {
+      "title": "Cyber czar nominee in jeopardy as lawmakers adjourn for the year",
+      "url": "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns",
+      "feed": "https://therecord.media/feed",
+      "published": "2026-12-20T16:22:00+00:00",
+      "official": false,
+      "event": "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns"
+    },
+    {
+      "title": "Revisions to Occupational Radiation Protection Requirements To Support Reform of Nuclear Reactor Testing",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25906/revisions-to-occupational-radiation-protection-requirements-to-support-reform-of-nuclear-reactor",
+      "feed": "https://www.federalregister.gov/api/v1/documents.rss?conditions%5Bterm%5D=%22artificial+intelligence%22&conditions%5Btype%5D%5B%5D=RULE&conditions%5Btype%5D%5B%5D=PRORULE&conditions%5Btype%5D%5B%5D=PRESDOCU&order=newest",
+      "published": "2026-12-21T05:00:00+00:00",
+      "official": true,
+      "event": "https://www.federalregister.gov/documents/2026/12/21/2026-25906/revisions-to-occupational-radiation-protection-requirements-to-support-reform-of-nuclear-reactor"
+    }
+  ],
+  "passes": [
+    {
+      "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem": 0.93,
+      "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/": 0.42,
+      "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/": 0.18,
+      "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/": 0.24
+    },
+    {
+      "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/": 0.62,
+      "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/": 0.34,
+      "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/": 0.28,
+      "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem": 0.86
+    }
+  ],
+  "second_look": [],
+  "ranking": [
+    {
+      "rank": 1,
+      "headline": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+      "url": "https://arxiv.org/abs/2612.23279",
+      "kind": "paper",
+      "importance": 0.855,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.7497
+    },
+    {
+      "rank": 2,
+      "headline": "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction",
+      "url": "https://arxiv.org/abs/2612.11568",
+      "kind": "paper",
+      "importance": 0.735,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.6297
+    },
+    {
+      "rank": 3,
+      "headline": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+      "url": "https://arxiv.org/abs/2612.17072",
+      "kind": "paper",
+      "importance": 0.675,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.5697
+    },
+    {
+      "rank": 4,
+      "headline": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+      "url": "https://arxiv.org/abs/2612.28817",
+      "kind": "paper",
+      "importance": 0.625,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.5197
+    },
+    {
+      "rank": 5,
+      "headline": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+      "url": "https://arxiv.org/abs/2612.29160",
+      "kind": "paper",
+      "importance": 0.355,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.2497
+    },
+    {
+      "rank": 6,
+      "headline": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
+      "url": "https://arxiv.org/abs/2612.18627",
+      "kind": "paper",
+      "importance": 0.345,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.2397
+    },
+    {
+      "rank": 7,
+      "headline": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "kind": "news",
+      "importance": 0.895,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.345
+    },
+    {
+      "rank": 8,
+      "headline": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+      "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+      "kind": "news",
+      "importance": 0.52,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.03
+    },
+    {
+      "rank": 9,
+      "headline": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "kind": "news",
+      "importance": 0.26,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.29
+    },
+    {
+      "rank": 10,
+      "headline": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "kind": "news",
+      "importance": 0.26,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.29
+    }
+  ],
+  "tries": [
+    {
+      "headline": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+      "url": "https://arxiv.org/abs/2612.23279",
+      "kind": "paper",
+      "official": true,
+      "outcome": "verified",
+      "reason": ""
+    }
+  ],
+  "outcome": {
+    "published": "researchers-test-a-larger-speech-deepfake-detector-across-40-plus-languages",
+    "live": true
+  }
+}
