@@ -567,3 +567,55 @@ Edit `gold.qrels` to change a grade. Grade 3 = best lead.
 
 ## 2026-12-14 (Weary published: Off-Channel Communications Safe Harbor for Investment Advisers, Broker-Dealers, Security-Based Swap Dealers, Major Security-Based Swap Participants, Municipal Advisors, and Nationally Recognized Statistical Rating Organizations; Investment Adviser Recordkeeping Rule)
 - 4 more graded 0-1
+
+## 2026-12-15 (Weary published: Small model edits can remove AI refusal behavior, but a training-based defense persists)
+- **3** Dangerous AI incident could be weeks away, warns PM <https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss>
+- **2** Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out <https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/>
+- **2** Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down <https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/>
+- 19 more graded 0-1
+
+## 2026-12-16 (Weary published: Advancing frontier cyber defense with Gemini Titanium)
+- **3** State AGs say they don’t need new laws to rein in frontier AI <https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/>
+- **3** States sue AI giants to halt ‘ultrahazardous’ AI development <https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity>
+- **3** US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI <https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss>
+- **3** States sue AI giants to halt development of new models <https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models>
+- **2** Google will let schools switch off AI in Search after $1B FTC settlement <https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/>
+- **2** Google scraps plan to force schools to allow AI summaries to use search <https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc>
+- **2** Bots have taken over the internet. The data confirms it <https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/>
+- **2** Meta’s Big Data Center Push Is Off to a Rocky Start <https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/>
+- **2** Google to pay record $1bn over 'pushing' AI tools on children and schools <https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss>
+- **2** Australia grapples with dozens of cyberattacks as PM blames AI <https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai>
+- **2** Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine <https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia>
+- **2** Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1 <https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/>
+- 59 more graded 0-1
+
+## 2026-12-17 (Weary published: New medicines could reach patients faster as Prime Minister puts AI to work on drug discovery)
+- **3** FTC seeks $1 billion Google settlement over children’s Gemini privacy <https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/>
+- **3** Google agrees to $1 billion fine for requiring AI search for children <https://therecord.media/google-ai-overview-ftc>
+- **2** Nvidia’s board told to testify publicly about chip smuggling next year <https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/>
+- **2** Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’ <https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/>
+- **2** US Justice Department caught up in AI-powered NemesIIS hacking spree <https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290>
+- **2** US Justice Department Reportedly Hacked via NemesIIS Vulnerability <https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/>
+- **2** Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1 <https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/>
+- **2** New medicines could reach patients faster as Prime Minister puts AI to work on drug discovery <https://www.gov.uk/government/news/new-medicines-could-reach-patients-faster-as-prime-minister-puts-ai-to-work-on-drug-discovery>
+- 57 more graded 0-1
+
+## 2026-12-18 (Weary published: Expanding our safeguards on AI research)
+- **3** OpenAI adds live video chat to ChatGPT <https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/>
+- **2** FTC and DOJ say that reverse acquihires need to go through antitrust review <https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust>
+- **2** Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’ <https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses>
+- **2** Meta’s massive AI data center is putting Congress’ new permitting law to the test <https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law>
+- **2** Anthropic unveils hundreds of potential biological AI discoveries <https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss>
+- **2** Expanding our safeguards on AI research <https://www.anthropic.com/news/expanding-safeguards-ai-research>
+- **2** Mathematical proof discovery with Gemini <https://research.google/blog/mathematical-proof-discovery-with-gemini/>
+- 62 more graded 0-1
+
+## 2026-12-19 (Weary published: Anthropic is restricting research to avoid bad optics, not because the model is suddenly safe)
+- **3** Mathematical proof discovery with Gemini <https://research.google/blog/mathematical-proof-discovery-with-gemini/>
+- **2** Expanding our safeguards on AI research <https://www.anthropic.com/news/expanding-safeguards-ai-research>
+- 17 more graded 0-1
+
+## 2026-12-20 (Weary published: AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks)
+- **3** OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics <https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem>
+- **2** I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up <https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/>
+- 7 more graded 0-1
