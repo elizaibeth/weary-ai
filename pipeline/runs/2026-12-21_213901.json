@@ -1,0 +1,906 @@
+{
+  "day": "2026-12-21",
+  "mode": "live",
+  "started_at": "2026-12-21T21:39:01+00:00",
+  "discovered": [
+    {
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-21T21:35:40+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
+    },
+    {
+      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-21T20:14:47+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/"
+    },
+    {
+      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-21T19:30:00+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
+    },
+    {
+      "title": "Another AI employee leaves Google over frontier pacing concerns",
+      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-21T18:13:37+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/"
+    },
+    {
+      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-21T18:05:35+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/"
+    },
+    {
+      "title": "Proton takes on Google Translate with a privacy-focused translation service",
+      "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-21T17:42:29+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/"
+    },
+    {
+      "title": "Earendil releases Pi Roam, an open source agentic operating system",
+      "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-21T17:00:00+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/"
+    },
+    {
+      "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+      "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-21T16:42:11+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/"
+    },
+    {
+      "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+      "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-21T14:52:36+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/"
+    },
+    {
+      "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
+      "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-21T14:34:10+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
+    },
+    {
+      "title": "Anthropic debuts new models with controversial restrictions on AI research",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "published": "2026-12-21T19:00:00+00:00",
+      "official": false,
+      "event": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
+    },
+    {
+      "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+      "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+      "feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "published": "2026-12-21T15:00:00+00:00",
+      "official": false,
+      "event": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic"
+    },
+    {
+      "title": "Instinct is the first AI agent given access to Amazon listings",
+      "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+      "feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "published": "2026-12-21T14:00:00+00:00",
+      "official": false,
+      "event": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration"
+    },
+    {
+      "title": "When we look at AI all we see is ourselves",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+      "feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "published": "2026-12-21T12:00:00+00:00",
+      "official": false,
+      "event": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know"
+    },
+    {
+      "title": "Why biologists sense an AI reckoning ahead",
+      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "feed": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+      "published": "2026-12-21T19:26:41+00:00",
+      "official": false,
+      "event": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
+    },
+    {
+      "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
+      "url": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
+      "feed": "https://www.wired.com/feed/tag/ai/latest/rss",
+      "published": "2026-12-21T12:00:00+00:00",
+      "official": false,
+      "event": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/"
+    },
+    {
+      "title": "2026 Was the Year of ‘Too Big to Fire’",
+      "url": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/",
+      "feed": "https://www.wired.com/feed/tag/ai/latest/rss",
+      "published": "2026-12-21T11:00:00+00:00",
+      "official": false,
+      "event": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/"
+    },
+    {
+      "title": "Why People Hate Data Centers This Time Around",
+      "url": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
+      "feed": "https://www.wired.com/feed/tag/ai/latest/rss",
+      "published": "2026-12-21T11:00:00+00:00",
+      "official": false,
+      "event": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/"
+    },
+    {
+      "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
+      "url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
+      "feed": "https://www.wired.com/feed/tag/ai/latest/rss",
+      "published": "2026-12-21T10:45:00+00:00",
+      "official": false,
+      "event": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/"
+    },
+    {
+      "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+      "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+      "feed": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+      "published": "2026-12-21T20:46:23+00:00",
+      "official": false,
+      "event": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "China vows measures against US laws to restrict AI chip exports",
+      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+      "feed": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+      "published": "2026-12-21T15:54:41+00:00",
+      "official": false,
+      "event": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+      "feed": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+      "published": "2026-12-21T14:53:39+00:00",
+      "official": false,
+      "event": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "OpenAI pauses EIM1 model after AI agents go off-task, plan wedding",
+      "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-21T21:02:55+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/"
+    },
+    {
+      "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-21T19:02:59+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/"
+    },
+    {
+      "title": "LastPass warns of new phishing attacks targeting master passwords",
+      "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-21T16:01:21+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/"
+    },
+    {
+      "title": "Coinbase discloses vendor data breach exposing KYC verification info",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-21T15:26:55+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/"
+    },
+    {
+      "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
+      "url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-21T15:01:11+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/"
+    },
+    {
+      "title": "Nestlé data breach exposed information of 1 million accounts",
+      "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-21T12:56:24+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/"
+    },
+    {
+      "title": "European railway operator Eurostar discloses data breach",
+      "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-21T11:38:02+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/"
+    },
+    {
+      "title": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
+      "url": "https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains",
+      "feed": "https://www.darkreading.com/rss.xml",
+      "published": "2026-12-21T19:31:58+00:00",
+      "official": false,
+      "event": "https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains"
+    },
+    {
+      "title": "How SelectQuote Turned Compliance Into Better Access Control",
+      "url": "https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control",
+      "feed": "https://www.darkreading.com/rss.xml",
+      "published": "2026-12-21T15:27:39+00:00",
+      "official": false,
+      "event": "https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control"
+    },
+    {
+      "title": "America's Cybersecurity Wake-Up Call",
+      "url": "https://www.darkreading.com/cyber-risk/america-cybersecurity-wake-up-call",
+      "feed": "https://www.darkreading.com/rss.xml",
+      "published": "2026-12-21T14:00:24+00:00",
+      "official": false,
+      "event": "https://www.darkreading.com/cyber-risk/america-cybersecurity-wake-up-call"
+    },
+    {
+      "title": "Hollie Hennessy: OT has no air gap. Here's what leaders must fix",
+      "url": "https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix",
+      "feed": "https://www.darkreading.com/rss.xml",
+      "published": "2026-12-21T11:30:35+00:00",
+      "official": false,
+      "event": "https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix"
+    },
+    {
+      "title": "Theresa Lanowitz on AI-driven offensive security and cyber resilience",
+      "url": "https://www.darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience",
+      "feed": "https://www.darkreading.com/rss.xml",
+      "published": "2026-12-21T11:14:11+00:00",
+      "official": false,
+      "event": "https://www.darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience"
+    },
+    {
+      "title": "Rik Turner on AI's double-edged impact on cybersecurity and 2027 risks",
+      "url": "https://www.darkreading.com/cybersecurity-operations/rik-turner-on-ai-s-double-edged-impact-on-cybersecurity-and-2027-risks",
+      "feed": "https://www.darkreading.com/rss.xml",
+      "published": "2026-12-21T11:05:15+00:00",
+      "official": false,
+      "event": "https://www.darkreading.com/cybersecurity-operations/rik-turner-on-ai-s-double-edged-impact-on-cybersecurity-and-2027-risks"
+    },
+    {
+      "title": "AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration",
+      "url": "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-21T16:59:49+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/"
+    },
+    {
+      "title": "2026: The Year Cybersecurity Changed Speed",
+      "url": "https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-21T14:00:00+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed/"
+    },
+    {
+      "title": "Quest Diagnostics Data Breach Impacts 2.45 Million People",
+      "url": "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-21T13:45:35+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/"
+    },
+    {
+      "title": "Max-Severity Vulnerabilities Patched in Apache Traffic Server",
+      "url": "https://www.securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-21T13:10:55+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server/"
+    },
+    {
+      "title": "OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities",
+      "url": "https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-21T11:17:50+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/"
+    },
+    {
+      "title": "British Tax Agency Data Breach Impacts 8.5 Million",
+      "url": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-21T10:40:10+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/"
+    },
+    {
+      "title": "Guitar Center Data Breach Hits Nearly 4.4 Million People",
+      "url": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-21T09:50:31+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/"
+    },
+    {
+      "title": "US unseals indictment of two alleged members of ShinyHunters cybercrime group",
+      "url": "https://therecord.media/shinyhunters-breachforums-suspects-us-indictment-unsealed",
+      "feed": "https://therecord.media/feed",
+      "published": "2026-12-21T21:20:00+00:00",
+      "official": false,
+      "event": "https://therecord.media/shinyhunters-breachforums-suspects-us-indictment-unsealed"
+    },
+    {
+      "title": "Quest Diagnostics says data stolen in cyberattack affects more than 2.4 million people",
+      "url": "https://therecord.media/quest-cyberattack-data-sec",
+      "feed": "https://therecord.media/feed",
+      "published": "2026-12-21T16:15:00+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/"
+    },
+    {
+      "title": "Hackers target Libyan state-owned telecom provider, disrupting government services",
+      "url": "https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted",
+      "feed": "https://therecord.media/feed",
+      "published": "2026-12-21T15:00:00+00:00",
+      "official": false,
+      "event": "https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted"
+    },
+    {
+      "title": "Rail operator Eurostar discloses data breach involving third-party software provider",
+      "url": "https://therecord.media/eurostar-cyberattack-europe-trains",
+      "feed": "https://therecord.media/feed",
+      "published": "2026-12-21T13:15:00+00:00",
+      "official": false,
+      "event": "https://therecord.media/eurostar-cyberattack-europe-trains"
+    },
+    {
+      "title": "Updating Claude’s constitution",
+      "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+      "feed": "https://www.anthropic.com/news",
+      "published": "2026-12-21T23:59:59+00:00",
+      "official": true,
+      "event": "https://www.anthropic.com/news/updating-claudes-constitution"
+    },
+    {
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "feed": "https://blog.google/technology/ai/rss/",
+      "published": "2026-12-21T16:00:00+00:00",
+      "official": true,
+      "event": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/"
+    },
+    {
+      "title": "BLIP-Live-MoD: Teaching Ambient AI Not Just When to Speak, But What to Observe",
+      "url": "https://www.salesforce.com/blog/blip-live-mod/",
+      "feed": "https://www.salesforce.com/blog/category/ai-research/feed/",
+      "published": "2026-12-21T17:06:11+00:00",
+      "official": true,
+      "event": "https://www.salesforce.com/blog/blip-live-mod/"
+    },
+    {
+      "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
+      "url": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
+      "feed": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "published": "2026-12-21T21:20:55+00:00",
+      "official": true,
+      "event": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/"
+    },
+    {
+      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/",
+      "feed": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "published": "2026-12-21T19:58:28+00:00",
+      "official": true,
+      "event": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/"
+    },
+    {
+      "title": "Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/",
+      "feed": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "published": "2026-12-21T19:48:44+00:00",
+      "official": true,
+      "event": "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/"
+    },
+    {
+      "title": "Introducing EFAv5: Nearly a decade of engineering on AWS Nitro",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
+      "feed": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "published": "2026-12-21T19:01:49+00:00",
+      "official": true,
+      "event": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/"
+    },
+    {
+      "title": "Encoding AI-discovered document linkage rules with Amazon Bedrock and Amazon Redshift",
+      "url": "https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift/",
+      "feed": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "published": "2026-12-21T19:00:09+00:00",
+      "official": true,
+      "event": "https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift/"
+    },
+    {
+      "title": "Cyber security LLM training and long-context inference at TrendAI",
+      "url": "https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/",
+      "feed": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "published": "2026-12-21T18:57:41+00:00",
+      "official": true,
+      "event": "https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/"
+    },
+    {
+      "title": "Open source local AI for text, speech, and LLMs with memory on macOS",
+      "url": "https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos/",
+      "feed": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "published": "2026-12-21T18:55:13+00:00",
+      "official": true,
+      "event": "https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos/"
+    },
+    {
+      "title": "Extremely sparse supervision in LLM post-training",
+      "url": "https://www.amazon.science/blog/extremely-sparse-supervision-in-llm-post-training",
+      "feed": "https://www.amazon.science/index.rss",
+      "published": "2026-12-21T19:08:37+00:00",
+      "official": true,
+      "event": "https://www.amazon.science/blog/extremely-sparse-supervision-in-llm-post-training"
+    },
+    {
+      "title": "What’s new in AI infrastructure and orchestration in December",
+      "url": "https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month/",
+      "feed": "https://cloudblog.withgoogle.com/products/ai-machine-learning/rss/",
+      "published": "2026-12-21T17:00:00+00:00",
+      "official": true,
+      "event": "https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month/"
+    },
+    {
+      "title": "Revisions to Occupational Radiation Protection Requirements To Support Reform of Nuclear Reactor Testing",
+      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25906/revisions-to-occupational-radiation-protection-requirements-to-support-reform-of-nuclear-reactor",
+      "feed": "https://www.federalregister.gov/api/v1/documents.rss?conditions%5Bterm%5D=%22artificial+intelligence%22&conditions%5Btype%5D%5B%5D=RULE&conditions%5Btype%5D%5B%5D=PRORULE&conditions%5Btype%5D%5B%5D=PRESDOCU&order=newest",
+      "published": "2026-12-21T05:00:00+00:00",
+      "official": true,
+      "event": "https://www.federalregister.gov/documents/2026/12/21/2026-25906/revisions-to-occupational-radiation-protection-requirements-to-support-reform-of-nuclear-reactor"
+    }
+  ],
+  "passes": [
+    {
+      "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/": 0.78,
+      "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/": 0.86,
+      "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/": 0.67,
+      "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/": 0.52,
+      "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/": 0.74,
+      "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/": 0.45,
+      "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/": 0.57,
+      "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions": 0.84,
+      "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration": 0.44,
+      "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/": 0.41,
+      "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss": 0.72,
+      "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss": 0.81,
+      "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss": 0.7,
+      "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/": 0.88,
+      "https://www.darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience": 0.39,
+      "https://www.darkreading.com/cybersecurity-operations/rik-turner-on-ai-s-double-edged-impact-on-cybersecurity-and-2027-risks": 0.37,
+      "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/": 0.5,
+      "https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/": 0.73,
+      "https://www.anthropic.com/news/updating-claudes-constitution": 0.83,
+      "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/": 0.23,
+      "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/": 0.28,
+      "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/": 0.79,
+      "https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift/": 0.2,
+      "https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/": 0.29,
+      "https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos/": 0.22,
+      "https://www.amazon.science/blog/extremely-sparse-supervision-in-llm-post-training": 0.26,
+      "https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month/": 0.24
+    },
+    {
+      "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/": 0.67,
+      "https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/": 0.74,
+      "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/": 0.45,
+      "https://www.amazon.science/blog/extremely-sparse-supervision-in-llm-post-training": 0.38,
+      "https://www.anthropic.com/news/updating-claudes-constitution": 0.6,
+      "https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month/": 0.43,
+      "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/": 0.82,
+      "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/": 0.34,
+      "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions": 0.77,
+      "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/": 0.66,
+      "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/": 0.18,
+      "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/": 0.42,
+      "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know": 0.05,
+      "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/": 0.46,
+      "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss": 0.55,
+      "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/": 0.79,
+      "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss": 0.84,
+      "https://www.salesforce.com/blog/blip-live-mod/": 0.33,
+      "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss": 0.73,
+      "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/": 0.78,
+      "https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos/": 0.36,
+      "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/": 0.44,
+      "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/": 0.58,
+      "https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/": 0.35,
+      "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/": 0.63,
+      "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/": 0.8,
+      "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/": 0.09,
+      "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/": 0.31,
+      "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/": 0.47,
+      "https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift/": 0.29,
+      "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration": 0.69
+    }
+  ],
+  "second_look": [
+    {
+      "headline": "Quest Diagnostics Data Breach Impacts 2.45 Million People",
+      "url": "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/",
+      "outcome": "no AI effect"
+    }
+  ],
+  "ranking": [
+    {
+      "rank": 1,
+      "headline": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/",
+      "kind": "news",
+      "importance": 0.79,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.6514
+    },
+    {
+      "rank": 2,
+      "headline": "Updating Claude’s constitution",
+      "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+      "kind": "news",
+      "importance": 0.715,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.5669
+    },
+    {
+      "rank": 3,
+      "headline": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
+      "kind": "news",
+      "importance": 0.83,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.28
+    },
+    {
+      "rank": 4,
+      "headline": "China vows measures against US laws to restrict AI chip exports",
+      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+      "kind": "news",
+      "importance": 0.825,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.275
+    },
+    {
+      "rank": 5,
+      "headline": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "kind": "news",
+      "importance": 0.84,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.2627
+    },
+    {
+      "rank": 6,
+      "headline": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
+      "url": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
+      "kind": "news",
+      "importance": 0.365,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.2597
+    },
+    {
+      "rank": 7,
+      "headline": "What’s new in AI infrastructure and orchestration in December",
+      "url": "https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month/",
+      "kind": "news",
+      "importance": 0.335,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.2297
+    },
+    {
+      "rank": 8,
+      "headline": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+      "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+      "kind": "news",
+      "importance": 0.77,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.22
+    },
+    {
+      "rank": 9,
+      "headline": "Extremely sparse supervision in LLM post-training",
+      "url": "https://www.amazon.science/blog/extremely-sparse-supervision-in-llm-post-training",
+      "kind": "news",
+      "importance": 0.32,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.2147
+    },
+    {
+      "rank": 10,
+      "headline": "Cyber security LLM training and long-context inference at TrendAI",
+      "url": "https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/",
+      "kind": "news",
+      "importance": 0.32,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.2147
+    },
+    {
+      "rank": 11,
+      "headline": "Anthropic debuts new models with controversial restrictions on AI research",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "kind": "news",
+      "importance": 0.805,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.1883
+    },
+    {
+      "rank": 12,
+      "headline": "Open source local AI for text, speech, and LLMs with memory on macOS",
+      "url": "https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos/",
+      "kind": "news",
+      "importance": 0.29,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.166
+    },
+    {
+      "rank": 13,
+      "headline": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+      "kind": "news",
+      "importance": 0.715,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.145
+    },
+    {
+      "rank": 14,
+      "headline": "Encoding AI-discovered document linkage rules with Amazon Bedrock and Amazon Redshift",
+      "url": "https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift/",
+      "kind": "news",
+      "importance": 0.245,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.1397
+    },
+    {
+      "rank": 15,
+      "headline": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "kind": "news",
+      "importance": 0.68,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.1069
+    },
+    {
+      "rank": 16,
+      "headline": "Introducing EFAv5: Nearly a decade of engineering on AWS Nitro",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
+      "kind": "news",
+      "importance": 0.21,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.1047
+    },
+    {
+      "rank": 17,
+      "headline": "OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities",
+      "url": "https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/",
+      "kind": "news",
+      "importance": 0.735,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.1032
+    },
+    {
+      "rank": 18,
+      "headline": "70 of our most helpful tips and prompts of 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "kind": "news",
+      "importance": 0.205,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.0997
+    },
+    {
+      "rank": 19,
+      "headline": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+      "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+      "kind": "news",
+      "importance": 0.635,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.0714
+    },
+    {
+      "rank": 20,
+      "headline": "Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/",
+      "kind": "news",
+      "importance": 0.17,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.0647
+    },
+    {
+      "rank": 21,
+      "headline": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+      "kind": "news",
+      "importance": 0.65,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.0571
+    },
+    {
+      "rank": 22,
+      "headline": "BLIP-Live-MoD: Teaching Ambient AI Not Just When to Speak, But What to Observe",
+      "url": "https://www.salesforce.com/blog/blip-live-mod/",
+      "kind": "news",
+      "importance": 0.165,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.0472
+    },
+    {
+      "rank": 23,
+      "headline": "Instinct is the first AI agent given access to Amazon listings",
+      "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+      "kind": "news",
+      "importance": 0.565,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.015
+    },
+    {
+      "rank": 24,
+      "headline": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+      "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+      "kind": "news",
+      "importance": 0.56,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.0015
+    },
+    {
+      "rank": 25,
+      "headline": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
+      "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "kind": "news",
+      "importance": 0.52,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.0443
+    },
+    {
+      "rank": 26,
+      "headline": "Earendil releases Pi Roam, an open source agentic operating system",
+      "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+      "kind": "news",
+      "importance": 0.48,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.07
+    },
+    {
+      "rank": 27,
+      "headline": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
+      "url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
+      "kind": "news",
+      "importance": 0.33,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.22
+    },
+    {
+      "rank": 28,
+      "headline": "Why biologists sense an AI reckoning ahead",
+      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "kind": "news",
+      "importance": 0.25,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.3
+    },
+    {
+      "rank": 29,
+      "headline": "AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration",
+      "url": "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/",
+      "kind": "news",
+      "importance": 0.25,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.315
+    },
+    {
+      "rank": 30,
+      "headline": "Proton takes on Google Translate with a privacy-focused translation service",
+      "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+      "kind": "news",
+      "importance": 0.23,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.34
+    },
+    {
+      "rank": 31,
+      "headline": "Theresa Lanowitz on AI-driven offensive security and cyber resilience",
+      "url": "https://www.darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience",
+      "kind": "news",
+      "importance": 0.195,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.355
+    },
+    {
+      "rank": 32,
+      "headline": "Rik Turner on AI's double-edged impact on cybersecurity and 2027 risks",
+      "url": "https://www.darkreading.com/cybersecurity-operations/rik-turner-on-ai-s-double-edged-impact-on-cybersecurity-and-2027-risks",
+      "kind": "news",
+      "importance": 0.185,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.385
+    },
+    {
+      "rank": 33,
+      "headline": "Another AI employee leaves Google over frontier pacing concerns",
+      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+      "kind": "news",
+      "importance": 0.155,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.4164
+    },
+    {
+      "rank": 34,
+      "headline": "When we look at AI all we see is ourselves",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+      "kind": "news",
+      "importance": 0.025,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.525
+    }
+  ],
+  "tries": [
+    {
+      "headline": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/",
+      "kind": "news",
+      "official": true,
+      "outcome": "verified",
+      "reason": ""
+    }
+  ],
+  "outcome": {
+    "published": "aws-adds-claude-opus-5-6-and-sonnet-5-6-to-bedrock-and-claude-platform",
+    "live": true
+  }
+}
