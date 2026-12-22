@@ -1,0 +1,796 @@
+{
+  "day": "2026-12-22",
+  "mode": "live",
+  "started_at": "2026-12-22T19:53:41+00:00",
+  "discovered": [
+    {
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-22T16:41:50+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
+    },
+    {
+      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-22T15:45:15+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/"
+    },
+    {
+      "title": "Are we in the middle of the next crypto war?",
+      "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-22T15:00:00+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/"
+    },
+    {
+      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-22T13:33:18+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/"
+    },
+    {
+      "title": "Mathematicians challenge OpenAI to show their receipts",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "published": "2026-12-22T19:43:10+00:00",
+      "official": false,
+      "event": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize"
+    },
+    {
+      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "published": "2026-12-22T13:27:18+00:00",
+      "official": false,
+      "event": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites"
+    },
+    {
+      "title": "Meta Muses can now talk to each other",
+      "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+      "feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "published": "2026-12-22T10:41:22+00:00",
+      "official": false,
+      "event": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces"
+    },
+    {
+      "title": "AI in science: 5 existential questions, answered",
+      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+      "feed": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+      "published": "2026-12-22T10:00:00+00:00",
+      "official": false,
+      "event": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/"
+    },
+    {
+      "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
+      "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+      "feed": "https://www.wired.com/feed/tag/ai/latest/rss",
+      "published": "2026-12-22T18:00:43+00:00",
+      "official": false,
+      "event": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/"
+    },
+    {
+      "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
+      "url": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
+      "feed": "https://www.wired.com/feed/tag/ai/latest/rss",
+      "published": "2026-12-22T11:00:00+00:00",
+      "official": false,
+      "event": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/"
+    },
+    {
+      "title": "Apple wraps up another iPhone zero-day just in time for Christmas",
+      "url": "https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126",
+      "feed": "https://www.theregister.com/security/headlines.atom",
+      "published": "2026-12-22T12:18:08+00:00",
+      "official": false,
+      "event": "https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126"
+    },
+    {
+      "title": "Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack",
+      "url": "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108",
+      "feed": "https://www.theregister.com/security/headlines.atom",
+      "published": "2026-12-22T11:26:00+00:00",
+      "official": false,
+      "event": "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108"
+    },
+    {
+      "title": "German police investigate teen behind AI-built Prime Market drug platform",
+      "url": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-22T18:50:58+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/"
+    },
+    {
+      "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-22T16:32:08+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/"
+    },
+    {
+      "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+      "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-22T15:36:47+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/"
+    },
+    {
+      "title": "Archetyp dark web marketplace admin gets nine years in prison",
+      "url": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-22T12:17:34+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/"
+    },
+    {
+      "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-22T11:11:31+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/"
+    },
+    {
+      "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-22T10:05:05+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/"
+    },
+    {
+      "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
+      "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-22T09:01:11+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/"
+    },
+    {
+      "title": "Hackers Accessed Data of 26.5 Million Yazio Users",
+      "url": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-22T16:33:51+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/"
+    },
+    {
+      "title": "Game Over: Continue?",
+      "url": "https://www.securityweek.com/game-over-continue/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-22T14:30:00+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/game-over-continue/"
+    },
+    {
+      "title": "OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
+      "url": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-22T13:47:29+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/"
+    },
+    {
+      "title": "Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks",
+      "url": "https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-22T13:33:46+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/"
+    },
+    {
+      "title": "1 Million Email Addresses Exposed in Nestle Data Breach",
+      "url": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-22T12:26:58+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/"
+    },
+    {
+      "title": "Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners",
+      "url": "https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-22T12:18:55+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/"
+    },
+    {
+      "title": "US Charges Two Suspected ShinyHunters Hackers Held in France",
+      "url": "https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-22T11:52:33+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/"
+    },
+    {
+      "title": "Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense",
+      "url": "https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-22T10:50:26+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/"
+    },
+    {
+      "title": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack",
+      "url": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-22T09:44:41+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/"
+    },
+    {
+      "title": "FTC sues Roblox, alleging it failed to protect children from predators",
+      "url": "https://therecord.media/ftc-sues-roblox-arguing-it-failed-to-protect-children",
+      "feed": "https://therecord.media/feed",
+      "published": "2026-12-22T18:14:00+00:00",
+      "official": false,
+      "event": "https://therecord.media/ftc-sues-roblox-arguing-it-failed-to-protect-children"
+    },
+    {
+      "title": "UK Labour Party confirms member data ‘accessed’ in cyber incident",
+      "url": "https://therecord.media/uk-labor-party-data-breach",
+      "feed": "https://therecord.media/feed",
+      "published": "2026-12-22T17:39:00+00:00",
+      "official": false,
+      "event": "https://therecord.media/uk-labor-party-data-breach"
+    },
+    {
+      "title": "UK PM tells ministers to move faster on cyber defense as AI risk accelerates",
+      "url": "https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development",
+      "feed": "https://therecord.media/feed",
+      "published": "2026-12-22T16:20:00+00:00",
+      "official": false,
+      "event": "https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development"
+    },
+    {
+      "title": "USPS says it contained cyberattack after finding suspicious activity on servers",
+      "url": "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity",
+      "feed": "https://therecord.media/feed",
+      "published": "2026-12-22T15:30:00+00:00",
+      "official": false,
+      "event": "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity"
+    },
+    {
+      "title": "Suspected cyberattack disrupts major Russian pharmacy chains",
+      "url": "https://therecord.media/russia-pharmacies-cyberattack-outage",
+      "feed": "https://therecord.media/feed",
+      "published": "2026-12-22T14:15:00+00:00",
+      "official": false,
+      "event": "https://therecord.media/russia-pharmacies-cyberattack-outage"
+    },
+    {
+      "title": "Updating Claude’s constitution",
+      "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+      "feed": "https://www.anthropic.com/news",
+      "published": "2026-12-21T23:59:59+00:00",
+      "official": true,
+      "event": "https://www.anthropic.com/news/updating-claudes-constitution"
+    },
+    {
+      "title": "Piloting a speed limit on AI self-improvement",
+      "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+      "feed": "https://www.anthropic.com/news",
+      "published": "2026-12-21T23:59:59+00:00",
+      "official": true,
+      "event": "https://www.anthropic.com/news/piloting-a-speed-limit"
+    },
+    {
+      "title": "Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "feed": "https://deepmind.google/blog/rss.xml",
+      "published": "2026-12-22T14:02:46+00:00",
+      "official": true,
+      "event": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+    },
+    {
+      "title": "Embedding-free topic discovery in Google Shopping",
+      "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
+      "feed": "https://research.google/blog/rss/",
+      "published": "2026-12-22T15:57:40+00:00",
+      "official": true,
+      "event": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/"
+    },
+    {
+      "title": "More Agents, Better Results? What Makes AI Agent Teams Effective",
+      "url": "https://www.salesforce.com/blog/agent-swarm/",
+      "feed": "https://www.salesforce.com/blog/category/ai-research/feed/",
+      "published": "2026-12-22T16:17:37+00:00",
+      "official": true,
+      "event": "https://www.salesforce.com/blog/agent-swarm/"
+    },
+    {
+      "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+      "feed": "https://metr.org/blog/rss.xml",
+      "published": "2026-12-22T08:00:00+00:00",
+      "official": true,
+      "event": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+    },
+    {
+      "title": "Summary of METR's review of evidence regarding Amazon Ergo",
+      "url": "https://metr.org/blog/2026-12-22-amazon-ergo/",
+      "feed": "https://metr.org/blog/rss.xml",
+      "published": "2026-12-22T08:00:00+00:00",
+      "official": true,
+      "event": "https://metr.org/blog/2026-12-22-amazon-ergo/"
+    },
+    {
+      "title": "How SAP post-trained Amazon Nova for ABAP and proprietary enterprise code with Amazon Nova Forge",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge/",
+      "feed": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "published": "2026-12-22T19:42:53+00:00",
+      "official": true,
+      "event": "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge/"
+    },
+    {
+      "title": "Build agentic workflows for in-house legal teams with AWS Quick and Harvey",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey/",
+      "feed": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "published": "2026-12-22T19:38:45+00:00",
+      "official": true,
+      "event": "https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey/"
+    },
+    {
+      "title": "Introducing migrating-evaluators-to-agentcore skill: Automated migration of custom evaluators to Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/",
+      "feed": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "published": "2026-12-22T16:48:34+00:00",
+      "official": true,
+      "event": "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/"
+    },
+    {
+      "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
+      "url": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
+      "feed": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "published": "2026-12-21T21:20:55+00:00",
+      "official": true,
+      "event": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/"
+    },
+    {
+      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/",
+      "feed": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "published": "2026-12-21T19:58:28+00:00",
+      "official": true,
+      "event": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/"
+    },
+    {
+      "title": "Hardening Neural Networks for Space",
+      "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+      "feed": "https://bair.berkeley.edu/blog/feed.xml",
+      "published": "2026-12-21T21:30:00+00:00",
+      "official": true,
+      "event": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/"
+    },
+    {
+      "title": "Learning Continually from Inference Compute",
+      "url": "https://bair.berkeley.edu/blog/2026/12/21/population-serving/",
+      "feed": "https://bair.berkeley.edu/blog/feed.xml",
+      "published": "2026-12-21T20:54:00+00:00",
+      "official": true,
+      "event": "https://bair.berkeley.edu/blog/2026/12/21/population-serving/"
+    },
+    {
+      "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
+      "url": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
+      "feed": "https://news.mit.edu/rss/topic/artificial-intelligence2",
+      "published": "2026-12-22T10:00:00+00:00",
+      "official": true,
+      "event": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222"
+    },
+    {
+      "title": "PM chairs first Cabinet Committee on Artificial Intelligence at Downing Street: Monday 21 December",
+      "url": "https://www.gov.uk/government/news/pm-chairs-first-cabinet-committee-on-artificial-intelligence-at-downing-street-monday-21-december",
+      "feed": "https://www.gov.uk/search/news-and-communications.atom?keywords=artificial+intelligence",
+      "published": "2026-12-22T13:31:56+00:00",
+      "official": true,
+      "event": "https://www.gov.uk/government/news/pm-chairs-first-cabinet-committee-on-artificial-intelligence-at-downing-street-monday-21-december"
+    }
+  ],
+  "passes": [
+    {
+      "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/": 0.55,
+      "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/": 0.72,
+      "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize": 0.78,
+      "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites": 0.9,
+      "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces": 0.6,
+      "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/": 0.12,
+      "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/": 0.43,
+      "https://www.wired.com/story/expired-tired-wired-hollywood-ai/": 0.05,
+      "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108": 0.84,
+      "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/": 0.49,
+      "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/": 0.73,
+      "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/": 0.76,
+      "https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/": 0.42,
+      "https://www.anthropic.com/news/updating-claudes-constitution": 0.7,
+      "https://www.anthropic.com/news/piloting-a-speed-limit": 0.74,
+      "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/": 0.68,
+      "https://www.salesforce.com/blog/agent-swarm/": 0.36,
+      "https://metr.org/blog/2026-12-22-anthropic-control-assessment/": 0.65,
+      "https://metr.org/blog/2026-12-22-amazon-ergo/": 0.48,
+      "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge/": 0.44,
+      "https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey/": 0.28,
+      "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/": 0.25,
+      "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/": 0.22,
+      "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/": 0.66,
+      "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/": 0.34,
+      "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222": 0.39,
+      "https://www.gov.uk/government/news/pm-chairs-first-cabinet-committee-on-artificial-intelligence-at-downing-street-monday-21-december": 0.8
+    },
+    {
+      "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/": 0.56,
+      "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/": 0.74,
+      "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/": 0.33,
+      "https://www.gov.uk/government/news/pm-chairs-first-cabinet-committee-on-artificial-intelligence-at-downing-street-monday-21-december": 0.62,
+      "https://metr.org/blog/2026-12-22-amazon-ergo/": 0.41,
+      "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/": 0.2,
+      "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/": 0.42,
+      "https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development": 0.58,
+      "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/": 0.29,
+      "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/": 0.25,
+      "https://bair.berkeley.edu/blog/2026/12/21/population-serving/": 0.24,
+      "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/": 0.61,
+      "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/": 0.28,
+      "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces": 0.44,
+      "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites": 0.7,
+      "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize": 0.48,
+      "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222": 0.31,
+      "https://metr.org/blog/2026-12-22-anthropic-control-assessment/": 0.47,
+      "https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey/": 0.23,
+      "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge/": 0.3,
+      "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/": 0.66,
+      "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/": 0.73,
+      "https://www.salesforce.com/blog/agent-swarm/": 0.19,
+      "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/": 0.57,
+      "https://www.anthropic.com/news/piloting-a-speed-limit": 0.54,
+      "https://www.anthropic.com/news/updating-claudes-constitution": 0.45,
+      "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/": 0.52
+    }
+  ],
+  "second_look": [],
+  "ranking": [
+    {
+      "rank": 1,
+      "headline": "PM chairs first Cabinet Committee on Artificial Intelligence at Downing Street: Monday 21 December",
+      "url": "https://www.gov.uk/government/news/pm-chairs-first-cabinet-committee-on-artificial-intelligence-at-downing-street-monday-21-december",
+      "kind": "news",
+      "importance": 0.71,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.6049
+    },
+    {
+      "rank": 2,
+      "headline": "Piloting a speed limit on AI self-improvement",
+      "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+      "kind": "news",
+      "importance": 0.64,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.5349
+    },
+    {
+      "rank": 3,
+      "headline": "Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "kind": "news",
+      "importance": 0.625,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.5199
+    },
+    {
+      "rank": 4,
+      "headline": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+      "kind": "news",
+      "importance": 0.56,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.4276
+    },
+    {
+      "rank": 5,
+      "headline": "Updating Claude’s constitution",
+      "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+      "kind": "news",
+      "importance": 0.575,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.427
+    },
+    {
+      "rank": 6,
+      "headline": "Summary of METR's review of evidence regarding Amazon Ergo",
+      "url": "https://metr.org/blog/2026-12-22-amazon-ergo/",
+      "kind": "news",
+      "importance": 0.445,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.3399
+    },
+    {
+      "rank": 7,
+      "headline": "How SAP post-trained Amazon Nova for ABAP and proprietary enterprise code with Amazon Nova Forge",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge/",
+      "kind": "news",
+      "importance": 0.37,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.2649
+    },
+    {
+      "rank": 8,
+      "headline": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
+      "url": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
+      "kind": "news",
+      "importance": 0.35,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.2449
+    },
+    {
+      "rank": 9,
+      "headline": "Google admits AI search is making ‘far fewer people’ visit websites",
+      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "kind": "news",
+      "importance": 0.8,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.2313
+    },
+    {
+      "rank": 10,
+      "headline": "Hardening Neural Networks for Space",
+      "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+      "kind": "news",
+      "importance": 0.295,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.1899
+    },
+    {
+      "rank": 11,
+      "headline": "More Agents, Better Results? What Makes AI Agent Teams Effective",
+      "url": "https://www.salesforce.com/blog/agent-swarm/",
+      "kind": "news",
+      "importance": 0.275,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.1699
+    },
+    {
+      "rank": 12,
+      "headline": "Introducing migrating-evaluators-to-agentcore skill: Automated migration of custom evaluators to Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/",
+      "kind": "news",
+      "importance": 0.29,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.1661
+    },
+    {
+      "rank": 13,
+      "headline": "OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
+      "url": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/",
+      "kind": "news",
+      "importance": 0.71,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.16
+    },
+    {
+      "rank": 14,
+      "headline": "Build agentic workflows for in-house legal teams with AWS Quick and Harvey",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey/",
+      "kind": "news",
+      "importance": 0.255,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.1299
+    },
+    {
+      "rank": 15,
+      "headline": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
+      "url": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
+      "kind": "news",
+      "importance": 0.25,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.1282
+    },
+    {
+      "rank": 16,
+      "headline": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+      "kind": "news",
+      "importance": 0.665,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.115
+    },
+    {
+      "rank": 17,
+      "headline": "Mathematicians challenge OpenAI to show their receipts",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "kind": "news",
+      "importance": 0.63,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.08
+    },
+    {
+      "rank": 18,
+      "headline": "Learning Continually from Inference Compute",
+      "url": "https://bair.berkeley.edu/blog/2026/12/21/population-serving/",
+      "kind": "news",
+      "importance": 0.12,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.0149
+    },
+    {
+      "rank": 19,
+      "headline": "Embedding-free topic discovery in Google Shopping",
+      "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
+      "kind": "news",
+      "importance": 0.145,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.0126
+    },
+    {
+      "rank": 20,
+      "headline": "Meta Muses can now talk to each other",
+      "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+      "kind": "news",
+      "importance": 0.52,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.045
+    },
+    {
+      "rank": 21,
+      "headline": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "kind": "news",
+      "importance": 0.485,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.065
+    },
+    {
+      "rank": 22,
+      "headline": "Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack",
+      "url": "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108",
+      "kind": "news",
+      "importance": 0.42,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.13
+    },
+    {
+      "rank": 23,
+      "headline": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+      "kind": "news",
+      "importance": 0.37,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.18
+    },
+    {
+      "rank": 24,
+      "headline": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+      "kind": "news",
+      "importance": 0.365,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.185
+    },
+    {
+      "rank": 25,
+      "headline": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack",
+      "url": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/",
+      "kind": "news",
+      "importance": 0.365,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.185
+    },
+    {
+      "rank": 26,
+      "headline": "UK PM tells ministers to move faster on cyber defense as AI risk accelerates",
+      "url": "https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development",
+      "kind": "news",
+      "importance": 0.29,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.26
+    },
+    {
+      "rank": 27,
+      "headline": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+      "kind": "news",
+      "importance": 0.28,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.27
+    },
+    {
+      "rank": 28,
+      "headline": "German police investigate teen behind AI-built Prime Market drug platform",
+      "url": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
+      "kind": "news",
+      "importance": 0.245,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.325
+    },
+    {
+      "rank": 29,
+      "headline": "Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense",
+      "url": "https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/",
+      "kind": "news",
+      "importance": 0.21,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.353
+    },
+    {
+      "rank": 30,
+      "headline": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
+      "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+      "kind": "news",
+      "importance": 0.215,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.3581
+    },
+    {
+      "rank": 31,
+      "headline": "AI in science: 5 existential questions, answered",
+      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+      "kind": "news",
+      "importance": 0.16,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.39
+    },
+    {
+      "rank": 32,
+      "headline": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
+      "url": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
+      "kind": "news",
+      "importance": 0.025,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.525
+    }
+  ],
+  "tries": [
+    {
+      "headline": "PM chairs first Cabinet Committee on Artificial Intelligence at Downing Street: Monday 21 December",
+      "url": "https://www.gov.uk/government/news/pm-chairs-first-cabinet-committee-on-artificial-intelligence-at-downing-street-monday-21-december",
+      "kind": "news",
+      "official": true,
+      "outcome": "verified",
+      "reason": ""
+    }
+  ],
+  "outcome": {
+    "published": "prime-minister-chairs-first-cabinet-committee-on-artificial-intelligence",
+    "live": true
+  }
+}
