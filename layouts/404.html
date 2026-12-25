@@ -1,0 +1,31 @@
+{{ define "main" }}
+{{ $posts := where (where .Site.RegularPages "Section" "posts") "Params.review" "ne" true }}
+<section class="error-page">
+  <div class="error-intro">
+    <p class="error-code" aria-hidden="true">404</p>
+    <div>
+      <p class="eyebrow">PAGE NOT FOUND</p>
+      <h1>This page isn’t here.</h1>
+      <p class="dek">The link may be out of date, or the address may have a typo. There’s still one story a day, checked against its sources.</p>
+      <div class="error-actions">
+        {{ with first 1 $posts.ByDate.Reverse }}{{ range . }}<a class="read" href="{{ .RelPermalink }}">Read today’s story <span>→</span></a>{{ end }}{{ end }}
+        <a href="{{ "posts/" | relURL }}">Browse the archive</a>
+        <a href="{{ "search/" | relURL }}">Search stories</a>
+      </div>
+    </div>
+  </div>
+</section>
+{{ if gt (len $posts) 1 }}
+<section class="home-previous">
+  <div class="section-label"><span>RECENT EDITIONS</span><a href="{{ "posts/" | relURL }}">View the archive →</a></div>
+  {{ range first 4 (after 1 $posts.ByDate.Reverse) }}
+    <a class="home-previous-row" href="{{ .RelPermalink }}">
+      <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "02 Jan 2006" }}</time>
+      <h3>{{ .Title }}</h3>
+      {{ with index .Params.categories 0 }}<span>{{ . }}</span>{{ end }}
+      <b aria-hidden="true">→</b>
+    </a>
+  {{ end }}
+</section>
+{{ end }}
+{{ end }}
