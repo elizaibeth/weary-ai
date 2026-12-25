@@ -1,0 +1,65 @@
+{
+  "day": "2026-12-25",
+  "mode": "live",
+  "started_at": "2026-12-25T19:17:25+00:00",
+  "discovered": [
+    {
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "published": "2026-12-25T12:00:00+00:00",
+      "official": false,
+      "event": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth"
+    },
+    {
+      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+      "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-25T15:21:32+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
+    },
+    {
+      "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
+      "url": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-25T12:33:46+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/"
+    }
+  ],
+  "passes": [
+    {
+      "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth": 0.71
+    },
+    {
+      "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth": 0.72
+    }
+  ],
+  "second_look": [],
+  "ranking": [
+    {
+      "rank": 1,
+      "headline": "Jensen Huang and the dark side of the founder myth",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "kind": "news",
+      "importance": 0.715,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.09
+    }
+  ],
+  "tries": [
+    {
+      "headline": "Jensen Huang and the dark side of the founder myth",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "kind": "news",
+      "official": false,
+      "outcome": "failed",
+      "reason": "no_primary_source: skipping candidate before drafting"
+    }
+  ],
+  "outcome": {
+    "error": "No candidate for 2026-12-25 could be drafted at all (1 tried)"
+  }
+}
