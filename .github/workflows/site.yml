@@ -33,7 +33,11 @@ jobs:
         run: uv run --no-active --locked pytest --cov=agent --cov-report=term-missing -q
       - name: Audit editor dependencies
         working-directory: pipeline
-        run: uv run --no-active --locked pip-audit
+        # CVE-2026-137940 (GHSA-rr9w-vmjp-9cg9): Pillow <= 13.0.0, no fix released yet.
+        # Only ImageMath integer divide/modulo is affected; the editor never uses
+        # ImageMath (illustrator.py only opens, converts and measures images).
+        # Remove this ignore once a patched Pillow is out and the lock is bumped.
+        run: uv run --no-active --locked pip-audit --ignore-vuln CVE-2026-137940
       - name: Check discovery sources are reachable from Actions
         # Informational: a site can work locally yet refuse GitHub's runners
         # (openai.com returns 403 here). Read this step's log, it never fails.
