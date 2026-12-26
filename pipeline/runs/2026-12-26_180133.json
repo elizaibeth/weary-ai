@@ -1,0 +1,104 @@
+{
+  "day": "2026-12-26",
+  "mode": "live",
+  "started_at": "2026-12-26T18:01:33+00:00",
+  "discovered": [
+    {
+      "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+      "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+      "feed": "https://www.wired.com/feed/tag/ai/latest/rss",
+      "published": "2026-12-26T10:30:00+00:00",
+      "official": false,
+      "event": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/"
+    },
+    {
+      "title": "You’ll Need to Update Your Phone More Often Now",
+      "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+      "feed": "https://www.wired.com/feed/tag/ai/latest/rss",
+      "published": "2026-12-26T10:00:00+00:00",
+      "official": false,
+      "event": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/"
+    },
+    {
+      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-26T16:49:38+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/"
+    },
+    {
+      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-26T15:32:34+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/"
+    },
+    {
+      "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+      "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-26T14:31:40+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/"
+    }
+  ],
+  "passes": [
+    {
+      "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/": 0.84,
+      "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/": 0.78
+    },
+    {
+      "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/": 0.74,
+      "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/": 0.62
+    }
+  ],
+  "second_look": [],
+  "ranking": [
+    {
+      "rank": 1,
+      "headline": "Google is selling structure inference as a breakthrough while the hard lab validation is still missing",
+      "url": "https://weary.ai/posts/google-research-says-ai-system-can-infer-molecular-structures-from-nmr-data/",
+      "kind": "opinion",
+      "importance": 1.0,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.0
+    },
+    {
+      "rank": 2,
+      "headline": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+      "kind": "news",
+      "importance": 0.76,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.11
+    },
+    {
+      "rank": 3,
+      "headline": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+      "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+      "kind": "news",
+      "importance": 0.73,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.0624
+    }
+  ],
+  "tries": [
+    {
+      "headline": "Google is selling structure inference as a breakthrough while the hard lab validation is still missing",
+      "url": "https://weary.ai/posts/google-research-says-ai-system-can-infer-molecular-structures-from-nmr-data/",
+      "kind": "opinion",
+      "official": false,
+      "outcome": "verified",
+      "reason": ""
+    }
+  ],
+  "outcome": {
+    "published": "google-s-nmr-system-still-needs-confirmation",
+    "live": true
+  }
+}
