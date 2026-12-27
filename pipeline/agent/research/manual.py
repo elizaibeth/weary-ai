@@ -1,9 +1,11 @@
 """Select one URL in Python, without discovery or a ranking-model call."""
 
 import hashlib
+import http.client
 import logging
 from datetime import date
 from pathlib import Path
+from urllib.error import HTTPError, URLError
 from urllib.parse import parse_qs, urlsplit
 
 from agent.evidence.packet import EvidenceLimits, Fetcher, is_reporting_url
@@ -35,7 +37,12 @@ def candidate_from_url(url: str, day: str, *, fetch: Fetcher | None = None, cach
         raise ValueError("Unsupported story URL: use a configured reporting publisher or eligible primary source")
     cache_dir = cache_dir or Path(__file__).resolve().parents[3] / ".weary" / "evidence" / "documents"
     fetch = fetch or DocumentFetcher(cache_dir, allowed)
-    raw = fetch(requested)
+    try:
+        raw = fetch(requested)
+    except (OSError, http.client.HTTPException) as error:
+        # A publisher refusing the bot (403), a paywall or a network fault is an
+        # expected outcome for a hand-picked URL: report it, don't crash.
+        raise ValueError(f"Could not fetch the story URL: {_fetch_failure(error)}") from error
     document = FetchedDocument(requested, raw.encode()) if isinstance(raw, str) else raw
     if not allowed(document.url):
         raise ValueError("Story URL redirected to an unsupported origin")
@@ -58,3 +65,11 @@ def candidate_from_url(url: str, day: str, *, fetch: Fetcher | None = None, cach
     urls = tuple(dict.fromkeys((hinted, final, requested)))
     key = hashlib.sha256((final + day).encode()).hexdigest()[:16]
     return Candidate(f"manual-{key}", headline, urls, 1.0)
+
+
+def _fetch_failure(error: BaseException) -> str:
+    if isinstance(error, HTTPError):
+        return f"HTTP {error.code} {error.reason}"
+    if isinstance(error, URLError):
+        return str(error.reason)
+    return str(error) or type(error).__name__

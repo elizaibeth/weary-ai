@@ -1,3 +1,6 @@
+from email.message import Message
+from urllib.error import HTTPError, URLError
+
 import pytest
 
 from agent.evidence.retrieval import FetchedDocument
@@ -49,6 +52,22 @@ def test_unsupported_manual_urls_fail_before_fetch(url, tmp_path):
 def test_unusable_manual_articles_are_rejected(html, message, tmp_path):
     with pytest.raises(ValueError, match=message):
         candidate_from_url(URL, "2026-09-27", fetch=lambda u: html, cache_dir=tmp_path)
+
+
+@pytest.mark.parametrize(
+    "error,message",
+    [
+        (HTTPError(URL, 403, "Forbidden", Message(), None), r"HTTP 403 Forbidden"),
+        (URLError("Name or service not known"), r"Name or service not known"),
+        (TimeoutError("timed out"), r"timed out"),
+    ],
+)
+def test_manual_fetch_failures_become_a_clear_manual_story_error(error, message, tmp_path):
+    def failing(url):
+        raise error
+
+    with pytest.raises(ValueError, match=rf"^Could not fetch the story URL: .*{message}"):
+        candidate_from_url(URL, "2026-09-27", fetch=failing, cache_dir=tmp_path)
 
 
 def test_manual_redirect_must_still_be_an_eligible_origin(tmp_path):
