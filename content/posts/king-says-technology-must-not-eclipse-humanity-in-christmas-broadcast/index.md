@@ -2,7 +2,7 @@
 title: "King says technology must not eclipse humanity in Christmas broadcast"
 description: "King Charles used his Christmas Day broadcast to warn that fast-moving technology should not overwhelm human connection, saying new tools must be properly used and directed."
 date: 2026-12-25
-draft: true
+draft: false
 categories: ["Society"]
 tags: ["AI", "King Charles", "AI literacy"]
 image_alt: "A human figure and a machine shape balanced beside a crown-like outline on a plain background."
