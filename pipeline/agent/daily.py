@@ -244,14 +244,30 @@ def _verify_and_repair(draft, evidence_packet, deps: Deps, opinion: bool, title_
     return draft, results, draft != original_draft
 
 
-def _write_and_verify(candidate, deps: Deps, existing_tags: tuple[str, ...] = (), as_of_day: str | None = None):
+REPORTING_ONLY_ISSUE = (
+    "drafted from reporting only: no primary source was found, so check every claim against "
+    "the original sources yourself before publishing"
+)
+
+
+def _write_and_verify(
+    candidate,
+    deps: Deps,
+    existing_tags: tuple[str, ...] = (),
+    as_of_day: str | None = None,
+    reporting_fallback: bool = False,
+):
     """Evidence -> write -> verify -> repair for one candidate. Returns
     (draft, verified, issues) - `issues` is a list of human-readable
     reasons, empty when `verified` is True. Deliberately does not generate
     an image: that's a real per-call cost, and every candidate rejected in
     favour of a later one would otherwise have paid for one and thrown it
     away. `run()` generates exactly one image, for whichever draft it
-    ultimately keeps."""
+    ultimately keeps.
+
+    `reporting_fallback` (manual stories only) lets reporting stand in for a
+    missing primary source. Such a draft is never verified, so it is never
+    published live: an editor checks it (docs/adr/0006-manual-stories-may-draft-from-reporting.md)."""
     log.info("gathering packet...")
     # A paper is its own evidence: the abstract and full-text pages only, not
     # the cited papers its HTML links to.
@@ -266,11 +282,15 @@ def _write_and_verify(candidate, deps: Deps, existing_tags: tuple[str, ...] = ()
             as_of_day=as_of_day,
             limits=limits,
             blocked_hosts=deps.blocked_hosts,
+            reporting_fallback=reporting_fallback,
         )
     )
     if not any(s.role == "primary" and packet.source_passages(s) for s in evidence_packet.sources):
         raise ValueError(f"{evidence_packet.outcome}: skipping candidate before drafting")
     log.info("evidence: %s source(s)", len(evidence_packet.sources))
+    reporting_only = evidence_packet.outcome == "reporting_only"
+    if reporting_only:
+        log.warning("no primary source: drafting from reporting only; the draft can never be published live")
 
     log.info("drafting article...")
     draft = writer.draft(candidate, evidence_packet, existing_tags=existing_tags, **_given(client=deps.writer_client))
@@ -287,7 +307,7 @@ def _write_and_verify(candidate, deps: Deps, existing_tags: tuple[str, ...] = ()
         log.info("-> drifted off-topic, skipping claim verification")
         deterministic = house_style.deterministic_issues(draft)
         issues = ["article drifted from the surveyed headline onto an unrelated topic"] + list(deterministic)
-        return draft, False, issues
+        return draft, False, [REPORTING_ONLY_ISSUE, *issues] if reporting_only else issues
 
     log.info("verifying claims...")
     draft, results, repaired = _verify_and_repair(
@@ -314,10 +334,13 @@ def _write_and_verify(candidate, deps: Deps, existing_tags: tuple[str, ...] = ()
     lead = writer.lead_issue(draft, ai_ids) if ai_ids is not None else None
     if lead:
         deterministic = [*deterministic, lead]
-    verified = bool(draft.paragraphs) and verifier.passed(results) and not deterministic and relevant
+    verified = (
+        bool(draft.paragraphs) and verifier.passed(results) and not deterministic and relevant and not reporting_only
+    )
     log.info("verified=%s%s", verified, f" (deterministic issues: {deterministic})" if deterministic else "")
 
-    issues = list(deterministic)
+    issues = [REPORTING_ONLY_ISSUE] if reporting_only else []
+    issues.extend(deterministic)
     if not relevant:
         issues.append("repaired article no longer reports the surveyed event")
     if not draft.paragraphs:
@@ -467,7 +490,7 @@ def _run(
         log.info("[%s/%s] %r", i, len(candidates), candidate.headline)
         try:
             candidate_draft, candidate_verified, candidate_issues = _write_and_verify(
-                candidate, deps, existing_tags, as_of_day=day
+                candidate, deps, existing_tags, as_of_day=day, reporting_fallback=bool(story_url)
             )
         except Exception as e:
             # This candidate couldn't even produce a draft (a provider

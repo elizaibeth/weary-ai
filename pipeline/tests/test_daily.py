@@ -691,6 +691,53 @@ def test_manual_url_cannot_publish_when_claims_fail(tmp_path):
     assert "draft: true" in (bundle / "index.md").read_text()
 
 
+_REPORTING_PAGE = (
+    "<article><h1>Stub AI story</h1><p>Stub AI story. A stub fact fetched from the source, as the "
+    "newspaper reported, with enough surrounding context to examine the claim accurately.</p></article>"
+)
+
+
+def test_manual_url_without_a_primary_source_is_drafted_from_reporting_and_never_live(tmp_path, monkeypatch):
+    sent = []
+    monkeypatch.setattr(
+        "agent.daily.notifier.notify_published",
+        lambda draft, name, live, costs, issues=(): sent.append((live, list(issues))),
+    )
+    origin = "https://www.bbc.co.uk/news/articles/manual"
+    deps = _base_deps(evidence_fetch=lambda u: _REPORTING_PAGE, evidence_search=lambda q: [])
+    # Every claim is supported by the reporting, and auto-publish is on.
+    bundle = run(tmp_path, "2026-09-27", story_url=origin, live=True, deps=deps)
+    text = (bundle / "index.md").read_text()
+    assert "draft: true" in text
+    assert f'source_urls: ["{origin}"]' in text
+    [(live, issues)] = sent
+    assert live is False
+    assert issues[0].startswith("drafted from reporting only")
+    [entry] = json.loads(next((tmp_path / "pipeline" / "runs").glob("*.json")).read_text())["tries"]
+    assert entry["outcome"] == "unverified"
+    assert "drafted from reporting only" in entry["reason"]
+
+
+def test_automatic_runs_still_skip_a_story_with_only_reporting(tmp_path):
+    def research(day):
+        return json.dumps(
+            {
+                "candidates": [
+                    {
+                        "headline": "Stub AI story",
+                        "url": "https://www.bbc.co.uk/news/articles/auto",
+                        "evidence_summary": "e",
+                        "importance_score": 1.0,
+                    }
+                ]
+            }
+        )
+
+    deps = _base_deps(research_client=research, evidence_fetch=lambda u: _REPORTING_PAGE, evidence_search=lambda q: [])
+    with pytest.raises(ValueError, match="could be drafted at all"):
+        run(tmp_path, "2026-09-27", live=True, deps=deps)
+
+
 def test_a_crash_during_discovery_still_sends_a_slack_alert(tmp_path, monkeypatch):
     # Observed Oct 22-Nov 3: a rejected API key crashed ranking with no alert.
     import urllib.error
