@@ -1,0 +1,190 @@
+{
+  "day": "2026-12-27",
+  "mode": "live",
+  "started_at": "2026-12-27T18:27:17+00:00",
+  "discovered": [
+    {
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-27T17:00:00+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+    },
+    {
+      "title": "Vibe Printing Is the Future of Manufacturing",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+      "feed": "https://www.wired.com/feed/tag/ai/latest/rss",
+      "published": "2026-12-27T11:00:00+00:00",
+      "official": false,
+      "event": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/"
+    },
+    {
+      "title": "It’s Official. I’m a Widget Guy Now",
+      "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+      "feed": "https://www.wired.com/feed/tag/ai/latest/rss",
+      "published": "2026-12-27T10:30:00+00:00",
+      "official": false,
+      "event": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/"
+    },
+    {
+      "title": "Former Microsoft tester recalls the bugs that kept Windows printing on hold",
+      "url": "https://www.theregister.com/software/2026/12/27/former-microsoft-tester-recalls-the-bugs-that-kept-windows-printing-on-hold/5309834",
+      "feed": "https://www.theregister.com/security/headlines.atom",
+      "published": "2026-12-27T14:28:00+00:00",
+      "official": false,
+      "event": "https://www.theregister.com/software/2026/12/27/former-microsoft-tester-recalls-the-bugs-that-kept-windows-printing-on-hold/5309834"
+    },
+    {
+      "title": "Vodafone data breach exposes banking details of some UK customers",
+      "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-27T16:40:59+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/"
+    },
+    {
+      "title": "Rogers warns of data breach impacting internet and TV customers",
+      "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-27T15:37:46+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/"
+    },
+    {
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "feed": "https://deepmind.google/blog/rss.xml",
+      "published": "2026-12-27T14:50:31+00:00",
+      "official": true,
+      "event": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+    }
+  ],
+  "passes": [
+    {
+      "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/": 0.78,
+      "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/": 0.42,
+      "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/": 0.31
+    },
+    {
+      "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/": 0.77
+    }
+  ],
+  "second_look": [],
+  "ranking": [
+    {
+      "rank": 1,
+      "headline": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
+      "url": "https://arxiv.org/abs/2612.33656",
+      "kind": "paper",
+      "importance": 0.815,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.7103
+    },
+    {
+      "rank": 2,
+      "headline": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+      "url": "https://arxiv.org/abs/2612.37536",
+      "kind": "paper",
+      "importance": 0.69,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.5853
+    },
+    {
+      "rank": 3,
+      "headline": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+      "url": "https://arxiv.org/abs/2612.35593",
+      "kind": "paper",
+      "importance": 0.62,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.5153
+    },
+    {
+      "rank": 4,
+      "headline": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+      "url": "https://arxiv.org/abs/2612.39766",
+      "kind": "paper",
+      "importance": 0.36,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.2553
+    },
+    {
+      "rank": 5,
+      "headline": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
+      "url": "https://arxiv.org/abs/2612.36899",
+      "kind": "paper",
+      "importance": 0.36,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.2553
+    },
+    {
+      "rank": 6,
+      "headline": "Self-Managing Agent Teams Achieve Collective Intelligence",
+      "url": "https://arxiv.org/abs/2612.34628",
+      "kind": "paper",
+      "importance": 0.32,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.2153
+    },
+    {
+      "rank": 7,
+      "headline": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
+      "url": "https://arxiv.org/abs/2612.32186",
+      "kind": "paper",
+      "importance": 0.29,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.1853
+    },
+    {
+      "rank": 8,
+      "headline": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "kind": "news",
+      "importance": 0.775,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.6703
+    },
+    {
+      "rank": 9,
+      "headline": "Vibe Printing Is the Future of Manufacturing",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+      "kind": "news",
+      "importance": 0.21,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.465
+    },
+    {
+      "rank": 10,
+      "headline": "It’s Official. I’m a Widget Guy Now",
+      "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+      "kind": "news",
+      "importance": 0.155,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.52
+    }
+  ],
+  "tries": [
+    {
+      "headline": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
+      "url": "https://arxiv.org/abs/2612.33656",
+      "kind": "paper",
+      "official": true,
+      "outcome": "verified",
+      "reason": ""
+    }
+  ],
+  "outcome": {
+    "published": "researchers-say-code-retrieval-benchmarks-miss-many-valid-answers",
+    "live": true
+  }
+}
