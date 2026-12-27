@@ -244,9 +244,9 @@ def _verify_and_repair(draft, evidence_packet, deps: Deps, opinion: bool, title_
     return draft, results, draft != original_draft
 
 
-REPORTING_ONLY_ISSUE = (
-    "drafted from reporting only: no primary source was found, so check every claim against "
-    "the original sources yourself before publishing"
+REPORTING_ONLY_NOTE = (
+    "evidence is reporting only: no primary source was found, so claims were checked against "
+    "the news report, not the original"
 )
 
 
@@ -266,8 +266,9 @@ def _write_and_verify(
     ultimately keeps.
 
     `reporting_fallback` (manual stories only) lets reporting stand in for a
-    missing primary source. Such a draft is never verified, so it is never
-    published live: an editor checks it (docs/adr/0006-manual-stories-may-draft-from-reporting.md)."""
+    missing primary source. Verification then checks claims against the
+    reporting, and the issues always carry REPORTING_ONLY_NOTE
+    (docs/adr/0007-verified-manual-stories-from-reporting-publish.md)."""
     log.info("gathering packet...")
     # A paper is its own evidence: the abstract and full-text pages only, not
     # the cited papers its HTML links to.
@@ -290,7 +291,7 @@ def _write_and_verify(
     log.info("evidence: %s source(s)", len(evidence_packet.sources))
     reporting_only = evidence_packet.outcome == "reporting_only"
     if reporting_only:
-        log.warning("no primary source: drafting from reporting only; the draft can never be published live")
+        log.warning("no primary source: drafting from reporting only; claims are checked against the reporting")
 
     log.info("drafting article...")
     draft = writer.draft(candidate, evidence_packet, existing_tags=existing_tags, **_given(client=deps.writer_client))
@@ -307,7 +308,7 @@ def _write_and_verify(
         log.info("-> drifted off-topic, skipping claim verification")
         deterministic = house_style.deterministic_issues(draft)
         issues = ["article drifted from the surveyed headline onto an unrelated topic"] + list(deterministic)
-        return draft, False, [REPORTING_ONLY_ISSUE, *issues] if reporting_only else issues
+        return draft, False, [REPORTING_ONLY_NOTE, *issues] if reporting_only else issues
 
     log.info("verifying claims...")
     draft, results, repaired = _verify_and_repair(
@@ -334,12 +335,10 @@ def _write_and_verify(
     lead = writer.lead_issue(draft, ai_ids) if ai_ids is not None else None
     if lead:
         deterministic = [*deterministic, lead]
-    verified = (
-        bool(draft.paragraphs) and verifier.passed(results) and not deterministic and relevant and not reporting_only
-    )
+    verified = bool(draft.paragraphs) and verifier.passed(results) and not deterministic and relevant
     log.info("verified=%s%s", verified, f" (deterministic issues: {deterministic})" if deterministic else "")
 
-    issues = [REPORTING_ONLY_ISSUE] if reporting_only else []
+    issues = [REPORTING_ONLY_NOTE] if reporting_only else []
     issues.extend(deterministic)
     if not relevant:
         issues.append("repaired article no longer reports the surveyed event")

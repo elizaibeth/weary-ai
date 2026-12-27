@@ -198,3 +198,16 @@ def test_a_success_message_does_not_mark_the_run_as_reported(monkeypatch, tmp_pa
     monkeypatch.setenv("WEARY_NOTIFIED_MARKER", str(marker))
     assert notifier._send("Published live") is True
     assert not marker.exists()
+
+
+def test_notify_published_shows_notes_not_reasons_when_live(monkeypatch):
+    monkeypatch.setenv("SLACK_WEBHOOK_URL", "https://hooks.slack.example/x")
+    sent = {}
+    monkeypatch.setattr(
+        notifier, "WebhookClient", lambda url: type("C", (), {"send": lambda self, *, text: sent.update(text=text)})()
+    )
+    notifier.notify_published(_draft(), "some-slug", True, costs.RunCosts(), issues=["evidence is reporting only"])
+    assert "Published live" in sent["text"]
+    assert "Why it's not live" not in sent["text"]
+    assert "*Notes:*" in sent["text"]
+    assert "evidence is reporting only" in sent["text"]

@@ -88,11 +88,12 @@ def _format_details(details: Sequence[str]) -> str:
     return "\n".join(lines) + "\n\n"
 
 
-def _format_issues(issues: Sequence[str]) -> str:
+def _format_issues(issues: Sequence[str], live: bool = False) -> str:
     if not issues:
         return ""
     shown = list(issues[:_MAX_ISSUES_SHOWN])
-    lines = ["*Why it's not live:*"] + [f"- {issue}" for issue in shown]
+    # A live story can still carry notes, such as being checked against reporting only.
+    lines = ["*Notes:*" if live else "*Why it's not live:*"] + [f"- {issue}" for issue in shown]
     remaining = len(issues) - len(shown)
     if remaining > 0:
         lines.append(f"- ...and {remaining} more")
@@ -111,7 +112,7 @@ def notify_published(
     text = (
         f"*{status}:* <{url}|{draft.title}>\n"
         f"{draft.description}\n\n"
-        f"{_format_issues(issues or [])}"
+        f"{_format_issues(issues or [], live)}"
         f"{_format_cost(run_costs)}"
     )
     _send(text)

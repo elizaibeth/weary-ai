@@ -11,7 +11,7 @@ on:
         type: string
         default: ''
       story_url:
-        description: Optional story URL. Bypasses discovery and ranking; evidence and verification still run. Without a readable primary source it is drafted from the article, as a draft only.
+        description: Optional story URL. Bypasses discovery and ranking; evidence and verification still run. Without a readable primary source it is checked against the article itself, and published if every claim passes.
         type: string
         default: ''
 permissions:
