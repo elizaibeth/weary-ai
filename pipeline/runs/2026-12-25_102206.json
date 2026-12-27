@@ -1,0 +1,34 @@
+{
+  "day": "2026-12-25",
+  "mode": "manual",
+  "started_at": "2026-12-27T10:22:06+00:00",
+  "discovered": [],
+  "passes": [],
+  "second_look": [],
+  "ranking": [
+    {
+      "rank": 1,
+      "headline": "Technology must never eclipse light of humanity, King says in Christmas broadcast",
+      "url": "https://www.bbc.co.uk/news/articles/c9m2201g30l7o",
+      "kind": "news",
+      "importance": 1.0,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.0
+    }
+  ],
+  "tries": [
+    {
+      "headline": "Technology must never eclipse light of humanity, King says in Christmas broadcast",
+      "url": "https://www.bbc.co.uk/news/articles/c9m2201g30l7o",
+      "kind": "news",
+      "official": false,
+      "outcome": "unverified",
+      "reason": "drafted from reporting only: no primary source was found, so check every claim against the original sources yourself before publishing"
+    }
+  ],
+  "outcome": {
+    "published": "king-says-technology-must-not-eclipse-humanity-in-christmas-broadcast",
+    "live": false
+  }
+}
