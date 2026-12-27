@@ -4,7 +4,7 @@ from pathlib import Path
 
 import pytest
 
-from agent.daily import Deps, run
+from agent.daily import REPORTING_ONLY_NOTE, Deps, run
 
 
 def _research_client(headlines=("Stub AI story",)):
@@ -697,25 +697,59 @@ _REPORTING_PAGE = (
 )
 
 
-def test_manual_url_without_a_primary_source_is_drafted_from_reporting_and_never_live(tmp_path, monkeypatch):
+def _capture_published(monkeypatch):
     sent = []
     monkeypatch.setattr(
         "agent.daily.notifier.notify_published",
         lambda draft, name, live, costs, issues=(): sent.append((live, list(issues))),
     )
+    return sent
+
+
+def _only_try(tmp_path):
+    [entry] = json.loads(next((tmp_path / "pipeline" / "runs").glob("*.json")).read_text())["tries"]
+    return entry
+
+
+def test_verified_manual_story_from_reporting_publishes_live_with_a_note(tmp_path, monkeypatch):
+    sent = _capture_published(monkeypatch)
     origin = "https://www.bbc.co.uk/news/articles/manual"
     deps = _base_deps(evidence_fetch=lambda u: _REPORTING_PAGE, evidence_search=lambda q: [])
     # Every claim is supported by the reporting, and auto-publish is on.
     bundle = run(tmp_path, "2026-09-27", story_url=origin, live=True, deps=deps)
     text = (bundle / "index.md").read_text()
-    assert "draft: true" in text
+    assert "draft: false" in text
     assert f'source_urls: ["{origin}"]' in text
     [(live, issues)] = sent
+    assert live is True
+    assert issues == [REPORTING_ONLY_NOTE]
+    entry = _only_try(tmp_path)
+    assert entry["outcome"] == "verified"
+    assert "reporting only" in entry["reason"]
+
+
+def test_verified_manual_story_from_reporting_follows_the_auto_publish_setting(tmp_path, monkeypatch):
+    _capture_published(monkeypatch)
+    deps = _base_deps(evidence_fetch=lambda u: _REPORTING_PAGE, evidence_search=lambda q: [])
+    bundle = run(tmp_path, "2026-09-27", story_url="https://www.bbc.co.uk/news/articles/m", live=False, deps=deps)
+    assert "draft: true" in (bundle / "index.md").read_text()
+
+
+def test_manual_story_from_reporting_with_unsupported_claims_stays_a_draft(tmp_path, monkeypatch):
+    sent = _capture_published(monkeypatch)
+    deps = _base_deps(
+        evidence_fetch=lambda u: _REPORTING_PAGE,
+        evidence_search=lambda q: [],
+        verifier_system_one=_all_unsupported_system_one,
+        repairer_client=lambda prompt: _repair_response(prompt, "Still unverifiable content."),
+    )
+    bundle = run(tmp_path, "2026-09-27", story_url="https://www.bbc.co.uk/news/articles/m", live=True, deps=deps)
+    assert "draft: true" in (bundle / "index.md").read_text()
+    [(live, issues)] = sent
     assert live is False
-    assert issues[0].startswith("drafted from reporting only")
-    [entry] = json.loads(next((tmp_path / "pipeline" / "runs").glob("*.json")).read_text())["tries"]
-    assert entry["outcome"] == "unverified"
-    assert "drafted from reporting only" in entry["reason"]
+    assert issues[0] == REPORTING_ONLY_NOTE
+    assert any(i.startswith("unverified claim") for i in issues)
+    assert _only_try(tmp_path)["outcome"] == "unverified"
 
 
 def test_automatic_runs_still_skip_a_story_with_only_reporting(tmp_path):

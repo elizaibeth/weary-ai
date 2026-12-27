@@ -1,6 +1,7 @@
 # 0006: Manual stories may be drafted from reporting, never published live
 
-**Status:** accepted
+**Status:** accepted; the "never published live" rule is superseded by
+[ADR 0007](0007-verified-manual-stories-from-reporting-publish.md)
 
 ## Context
 
