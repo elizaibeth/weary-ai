@@ -18,7 +18,7 @@ from urllib.parse import parse_qs, urlsplit
 
 from agent.evidence import status_pages
 from agent.evidence.passage_selection import select_order
-from agent.evidence.retrieval import DocumentFetcher, FetchedDocument, extract
+from agent.evidence.retrieval import DocumentFetcher, ExtractedDocument, FetchedDocument, extract
 from agent.evidence.search import BraveSearch, Search, SearchStopped
 from agent.evidence.source_rules import (
     SourceRule,
@@ -177,7 +177,15 @@ def gather(
     as_of_day: str | None = None,
     blocked_hosts: set[str] | None = None,
     status: StatusConfig | None = None,
+    reporting_fallback: bool = False,
 ) -> EvidencePacket:
+    """Collect primary evidence for a candidate.
+
+    `reporting_fallback` is for hand-picked (manual) stories only: when no
+    primary source is found, the fetched reporting pages become the evidence
+    and the outcome is `reporting_only`. The caller must never publish such a
+    draft live (docs/adr/0006-manual-stories-may-draft-from-reporting.md).
+    """
     rules = rules if rules is not None else load_rules()
     status = status if status is not None else status_pages.load_config()
     limits = limits or EvidenceLimits.from_env()
@@ -196,6 +204,8 @@ def gather(
         search = BraveSearch(cache_dir / "search")
     sources: list[Source] = []
     diagnostics: list[str] = []
+    # Reporting pages fetched for their links, kept for `reporting_fallback`.
+    reporting: list[tuple[str, FetchedDocument, ExtractedDocument, int | None]] = []
     queue: list[tuple[str, str]] = [(u, candidate.headline) for u in candidate.urls]
     seen: set[str] = set()
     # Shared across a run's candidates when given: a host that refused us
@@ -307,63 +317,25 @@ def gather(
                 links = [(u, label) for u, label in extracted.links if eligible_rule(u, rules)]
                 links.sort(key=lambda item: (-relevance(item[0] + " " + item[1], candidate.headline), item[0]))
                 queue.extend(links)
+                reporting.append((final, doc, extracted, int(hint) if hint.isdigit() else None))
                 note(f"reporting discovery: {final} ({len(links)} eligible body links)")
                 continue
-            blocks = extracted.blocks
-            total_text = " ".join(b.text for b in blocks)
-            if not mentions_subject(total_text, candidate.headline, rules):
-                note(f"source_rejected: named subject absent from document: {final}")
-                continue
-            required = min(2, len(terms(candidate.headline)))
-            if len(total_text) < 80 or required == 0 or relevance(total_text, candidate.headline) < required:
-                note(f"source_rejected: insufficient relevant text: {final}")
-                continue
-            hinted_page = int(hint) if hint.isdigit() else None
-            ranked, reserved, sections = select_order(blocks, candidate.headline, rule.kind, hinted_page)
-            content_hash = hashlib.sha256(doc.body).hexdigest()
-            key = hashlib.sha256((final + content_hash).encode()).hexdigest()[:16]
-            passages: list[Passage] = []
-            size = 0
-            for i in ranked:
-                if len(passages) >= limits.max_passages:
-                    break
-                block = blocks[i]
-                if i not in reserved and relevance(block.text, candidate.headline) == 0:
-                    continue
-                context = " ".join(
-                    blocks[j].text
-                    for j in range(max(0, i - 1), min(len(blocks), i + 2))
-                    if blocks[j].page == block.page and sections[j] == sections[i]
-                )
-                if sections[i]:
-                    context = sections[i] + "\n" + context
-                context = _quarantine(context)
-                added_size = len(context) + (2 if passages else 0)
-                if size + added_size > _MAX_SOURCE_CHARS:
-                    continue
-                size += added_size
-                pid = f"{key}:p{block.page or 0}:b{i + 1}"
-                passages.append(Passage(pid, _quarantine(block.text), context, block.page))
-            if not passages:
-                note(f"source_rejected: no relevant passages: {final}")
-                continue
-            text = "\n\n".join(p.context for p in passages)
-            if any(s.text == text for s in sources):
-                note(f"source_rejected: duplicate document text: {final}")
-                continue
-            sources.append(
-                Source(
-                    final,
-                    "primary",
-                    text,
-                    extracted.title or final,
-                    tuple(passages),
-                    rule.kind,
-                    doc.fetched_at,
-                    content_hash,
-                )
+            source = _document_source(
+                final,
+                doc,
+                extracted,
+                rule.kind,
+                int(hint) if hint.isdigit() else None,
+                candidate.headline,
+                rules,
+                limits,
+                sources,
+                note,
             )
-            note(f"primary evidence: {final} ({rule.kind}, {len(passages)} passages)")
+            if source is None:
+                continue
+            sources.append(source)
+            note(f"primary evidence: {final} ({rule.kind}, {len(source.passages)} passages)")
             # A founder's statement can point directly to the company's release.
             # Follow relevant eligible links before spending on search.
             linked_sources = [
@@ -390,6 +362,18 @@ def gather(
             "extraction_failed" if any(d.startswith("extraction_failed:") for d in diagnostics) else "no_primary_source"
         )
     )
+    if not sources and reporting_fallback:
+        for final, doc, extracted, hinted_page in reporting:
+            if len(sources) >= limits.max_sources:
+                break
+            source = _document_source(
+                final, doc, extracted, "reporting", hinted_page, candidate.headline, rules, limits, sources, note
+            )
+            if source is not None:
+                sources.append(source)
+                note(f"reporting_only: no primary source; drafting from {final} ({len(source.passages)} passages)")
+        if sources:
+            outcome = "reporting_only"
     if sources and candidate.kind == "news" and affected and not ai_passage_ids(sources, status):
         note(f"no_ai_source: no primary passage shows an effect on AI for this {affected[0].name} outage")
         sources, outcome = [], "no_ai_source"
@@ -399,6 +383,64 @@ def gather(
     (cache_dir / f"packet-{key}.json").write_text(json.dumps(asdict(packet), indent=2))
     note(f"evidence outcome: {outcome}; {fetch_count}/{limits.max_fetches} fetches")
     return packet
+
+
+def _document_source(
+    final: str,
+    doc: FetchedDocument,
+    extracted: ExtractedDocument,
+    kind: str,
+    hinted_page: int | None,
+    headline: str,
+    rules: tuple[SourceRule, ...],
+    limits: EvidenceLimits,
+    sources: list[Source],
+    note: Callable[[str], None],
+) -> Source | None:
+    """Select a document's relevant passages, or None (with a note) if it
+    doesn't cover the headline. `kind` is the source's provenance."""
+    blocks = extracted.blocks
+    total_text = " ".join(b.text for b in blocks)
+    if not mentions_subject(total_text, headline, rules):
+        note(f"source_rejected: named subject absent from document: {final}")
+        return None
+    required = min(2, len(terms(headline)))
+    if len(total_text) < 80 or required == 0 or relevance(total_text, headline) < required:
+        note(f"source_rejected: insufficient relevant text: {final}")
+        return None
+    ranked, reserved, sections = select_order(blocks, headline, kind, hinted_page)
+    content_hash = hashlib.sha256(doc.body).hexdigest()
+    key = hashlib.sha256((final + content_hash).encode()).hexdigest()[:16]
+    passages: list[Passage] = []
+    size = 0
+    for i in ranked:
+        if len(passages) >= limits.max_passages:
+            break
+        block = blocks[i]
+        if i not in reserved and relevance(block.text, headline) == 0:
+            continue
+        context = " ".join(
+            blocks[j].text
+            for j in range(max(0, i - 1), min(len(blocks), i + 2))
+            if blocks[j].page == block.page and sections[j] == sections[i]
+        )
+        if sections[i]:
+            context = sections[i] + "\n" + context
+        context = _quarantine(context)
+        added_size = len(context) + (2 if passages else 0)
+        if size + added_size > _MAX_SOURCE_CHARS:
+            continue
+        size += added_size
+        pid = f"{key}:p{block.page or 0}:b{i + 1}"
+        passages.append(Passage(pid, _quarantine(block.text), context, block.page))
+    if not passages:
+        note(f"source_rejected: no relevant passages: {final}")
+        return None
+    text = "\n\n".join(p.context for p in passages)
+    if any(s.text == text for s in sources):
+        note(f"source_rejected: duplicate document text: {final}")
+        return None
+    return Source(final, "primary", text, extracted.title or final, tuple(passages), kind, doc.fetched_at, content_hash)
 
 
 def _status_sources(

@@ -382,3 +382,58 @@ def test_default_limits_give_the_writer_enough_passages_for_a_full_story(monkeyp
     monkeypatch.delenv("WEARY_MAX_PASSAGES", raising=False)
     assert EvidenceLimits().max_passages == 6
     assert EvidenceLimits.from_env().max_passages == 6
+
+
+REPORTING = (
+    f"<article><p>{TEXT}</p><p>The Court pauses the Anthropic designation, the newspaper reported.</p></article>"
+)
+
+
+def test_reporting_is_not_evidence_without_the_manual_fallback(tmp_path):
+    packet = gather(candidate(), lambda url: REPORTING, rules=RULES, cache_dir=tmp_path)
+    assert packet.outcome == "no_primary_source"
+    assert not packet.sources
+
+
+def test_manual_fallback_drafts_from_reporting_when_no_primary_source_exists(tmp_path):
+    packet = gather(candidate(), lambda url: REPORTING, rules=RULES, cache_dir=tmp_path, reporting_fallback=True)
+    assert packet.outcome == "reporting_only"
+    assert [s.url for s in packet.sources] == ["https://wired.com/story"]
+    source = packet.sources[0]
+    assert source.provenance == "reporting"
+    assert source.passages
+    assert "pauses the Anthropic designation" in packet.fact_ledger[0]
+    assert any(d.startswith("reporting_only:") for d in packet.diagnostics)
+
+
+def test_manual_fallback_still_prefers_a_primary_source(tmp_path):
+    pages = {
+        "https://wired.com/story": f'<article><p>{TEXT}</p><a href="https://official.example/docs/order">Court order</a></article>',
+        "https://official.example/docs/order": f"<article><p>{TEXT}</p></article>",
+    }
+    packet = gather(candidate(), pages.__getitem__, rules=RULES, cache_dir=tmp_path, reporting_fallback=True)
+    assert packet.outcome == "ready"
+    assert [s.url for s in packet.sources] == ["https://official.example/docs/order"]
+    assert packet.sources[0].provenance == "government_document"
+
+
+def test_manual_fallback_rejects_reporting_about_another_subject(tmp_path):
+    off_topic = "<article><p>A bakery in Leeds opened a second shop selling sourdough loaves and pastries this week.</p></article>"
+    packet = gather(candidate(), lambda url: off_topic, rules=RULES, cache_dir=tmp_path, reporting_fallback=True)
+    assert packet.outcome == "no_primary_source"
+    assert not packet.sources
+
+
+def test_manual_fallback_keeps_to_the_source_limit(tmp_path):
+    urls = ("https://wired.com/story", "https://www.theverge.com/story")
+    pages = {u: REPORTING.replace("the newspaper", u) for u in urls}
+    packet = gather(
+        Candidate("id", HEADLINE, urls, 1.0),
+        pages.__getitem__,
+        rules=RULES,
+        cache_dir=tmp_path,
+        limits=EvidenceLimits(max_sources=1),
+        reporting_fallback=True,
+    )
+    assert packet.outcome == "reporting_only"
+    assert [s.url for s in packet.sources] == ["https://wired.com/story"]
