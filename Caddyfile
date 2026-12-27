@@ -1,9 +1,4 @@
-:{$PORT:8080} {
-	respond /healthz 200
-	root * /srv
-	encode zstd gzip
-	file_server
-
+(security_headers) {
 	header {
 		Content-Security-Policy "default-src 'self'; base-uri 'none'; connect-src 'self' https://*.google-analytics.com; form-action 'none'; frame-ancestors 'none'; img-src 'self' data:; object-src 'none'; script-src 'self' https://www.googletagmanager.com; style-src 'self'"
 		Permissions-Policy "camera=(), geolocation=(), microphone=()"
@@ -11,5 +6,20 @@
 		X-Content-Type-Options nosniff
 		Referrer-Policy strict-origin-when-cross-origin
 		-Server
+	}
+}
+
+:{$PORT:8080} {
+	respond /healthz 200
+	root * /srv
+	encode zstd gzip
+	import security_headers
+	file_server
+
+	# Serve Hugo's styled 404 page (public/404.html) with a 404 status.
+	handle_errors 404 {
+		import security_headers
+		rewrite * /404.html
+		file_server
 	}
 }
