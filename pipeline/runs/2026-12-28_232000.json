@@ -1,0 +1,453 @@
+{
+  "day": "2026-12-28",
+  "mode": "live",
+  "started_at": "2026-12-28T23:20:00+00:00",
+  "discovered": [
+    {
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-28T22:30:28+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
+    },
+    {
+      "title": "Can a word-guessing game keep AI under control?",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-28T21:27:00+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
+    },
+    {
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-28T20:33:01+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/"
+    },
+    {
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "published": "2026-12-28T15:13:10+00:00",
+      "official": false,
+      "event": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+    },
+    {
+      "title": "I’m ready to hand my inbox over to AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "published": "2026-12-28T13:00:00+00:00",
+      "official": false,
+      "event": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents"
+    },
+    {
+      "title": "The year AI broke our faith in the written world",
+      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "published": "2026-12-28T12:30:00+00:00",
+      "official": false,
+      "event": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026"
+    },
+    {
+      "title": "The AI race to where?",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+      "feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "published": "2026-12-28T12:00:00+00:00",
+      "official": false,
+      "event": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win"
+    },
+    {
+      "title": "Anthropic under fire for hoovering up metadata on Claude users",
+      "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+      "feed": "https://www.theregister.com/security/headlines.atom",
+      "published": "2026-12-28T22:03:09+00:00",
+      "official": false,
+      "event": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502"
+    },
+    {
+      "title": "Starlink praised for quick patch of RCE vuln in Dishy terminal",
+      "url": "https://www.theregister.com/security/2026/12/28/starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-terminal/5318495",
+      "feed": "https://www.theregister.com/security/headlines.atom",
+      "published": "2026-12-28T20:40:38+00:00",
+      "official": false,
+      "event": "https://www.theregister.com/security/2026/12/28/starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-terminal/5318495"
+    },
+    {
+      "title": "Hollywood-style cyberattacks became a reality in 2026, thanks to AI",
+      "url": "https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335",
+      "feed": "https://www.theregister.com/security/headlines.atom",
+      "published": "2026-12-28T14:01:00+00:00",
+      "official": false,
+      "event": "https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335"
+    },
+    {
+      "title": "Japan suspends some online services after My Number Portal breach",
+      "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-28T22:51:08+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/"
+    },
+    {
+      "title": "Blackboard confirms security breach behind global LMS outage",
+      "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-28T21:37:41+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/"
+    },
+    {
+      "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-28T19:59:35+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/"
+    },
+    {
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-28T15:45:22+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
+    },
+    {
+      "title": "Anthropic removes Claude app system scanner after privacy backlash",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-28T15:23:54+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/"
+    },
+    {
+      "title": "Microsoft to disable Exchange Online basic auth by default in January",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-28T14:39:18+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/"
+    },
+    {
+      "title": "Microsoft Teams now lets admins block custom file extensions",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-28T13:28:56+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/"
+    },
+    {
+      "title": "Academic publishing giant Springer Nature hit by cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-28T12:23:41+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/"
+    },
+    {
+      "title": "A Tour of Hacktivism in the United States",
+      "url": "https://www.darkreading.com/cyber-risk/tour-of-hacktivism-united-states",
+      "feed": "https://www.darkreading.com/rss.xml",
+      "published": "2026-12-28T14:30:00+00:00",
+      "official": false,
+      "event": "https://www.darkreading.com/cyber-risk/tour-of-hacktivism-united-states"
+    },
+    {
+      "title": "Re-Evaluating the Cyber Crystal Ball: Did 2026 Live Up to Expectations?",
+      "url": "https://www.darkreading.com/threat-intelligence/cyber-crystal-ball-2026-expectation",
+      "feed": "https://www.darkreading.com/rss.xml",
+      "published": "2026-12-28T14:00:00+00:00",
+      "official": false,
+      "event": "https://www.darkreading.com/threat-intelligence/cyber-crystal-ball-2026-expectation"
+    },
+    {
+      "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
+      "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-28T12:15:22+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/"
+    },
+    {
+      "title": "University of Arizona delays classes after cyberattack",
+      "url": "https://therecord.media/arizona-cyberattack-university-ai",
+      "feed": "https://therecord.media/feed",
+      "published": "2026-12-28T19:15:00+00:00",
+      "official": false,
+      "event": "https://therecord.media/arizona-cyberattack-university-ai"
+    },
+    {
+      "title": "Cyberattack disrupts access to hundreds of scientific journals",
+      "url": "https://therecord.media/cyberattack-disrupts-access-to-science-journals",
+      "feed": "https://therecord.media/feed",
+      "published": "2026-12-28T18:59:00+00:00",
+      "official": false,
+      "event": "https://therecord.media/cyberattack-disrupts-access-to-science-journals"
+    },
+    {
+      "title": "Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees",
+      "url": "https://therecord.media/cyberattack-targets-hamburg-hacker-conference",
+      "feed": "https://therecord.media/feed",
+      "published": "2026-12-28T17:15:00+00:00",
+      "official": false,
+      "event": "https://therecord.media/cyberattack-targets-hamburg-hacker-conference"
+    },
+    {
+      "title": "Coinbase confirms security incident after $84 million stolen on Christmas Day",
+      "url": "https://therecord.media/coinbase-crypto-theft-cyberattack",
+      "feed": "https://therecord.media/feed",
+      "published": "2026-12-28T16:45:00+00:00",
+      "official": false,
+      "event": "https://therecord.media/coinbase-crypto-theft-cyberattack"
+    },
+    {
+      "title": "French law firm whose clients include Telegram’s Durov confirms cyberattack",
+      "url": "https://therecord.media/france-cyberattack-ransomware-anubis",
+      "feed": "https://therecord.media/feed",
+      "published": "2026-12-28T14:45:00+00:00",
+      "official": false,
+      "event": "https://therecord.media/france-cyberattack-ransomware-anubis"
+    },
+    {
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "feed": "https://blog.google/technology/ai/rss/",
+      "published": "2026-12-28T16:00:00+00:00",
+      "official": true,
+      "event": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/"
+    },
+    {
+      "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+      "feed": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "published": "2026-12-28T18:05:17+00:00",
+      "official": true,
+      "event": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/"
+    },
+    {
+      "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+      "feed": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "published": "2026-12-28T17:08:11+00:00",
+      "official": true,
+      "event": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/"
+    },
+    {
+      "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
+      "feed": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "published": "2026-12-28T16:30:45+00:00",
+      "official": true,
+      "event": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/"
+    },
+    {
+      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+      "feed": "https://www.cisa.gov/cybersecurity-advisories/alerts.xml",
+      "published": "2026-12-28T12:00:00+00:00",
+      "official": true,
+      "event": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+    }
+  ],
+  "passes": [
+    {
+      "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/": 0.55,
+      "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act": 0.92,
+      "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents": 0.48,
+      "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026": 0.42,
+      "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win": 0.38,
+      "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502": 0.62,
+      "https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335": 0.73,
+      "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/": 0.64,
+      "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/": 0.57,
+      "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/": 0.61,
+      "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/": 0.18,
+      "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/": 0.24,
+      "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/": 0.41,
+      "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/": 0.22
+    },
+    {
+      "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/": 0.62,
+      "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/": 0.43,
+      "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/": 0.29,
+      "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026": 0.31,
+      "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/": 0.34,
+      "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win": 0.27,
+      "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/": 0.55,
+      "https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335": 0.52,
+      "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act": 0.87,
+      "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/": 0.66,
+      "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents": 0.24
+    }
+  ],
+  "second_look": [],
+  "ranking": [
+    {
+      "rank": 1,
+      "headline": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+      "kind": "news",
+      "importance": 0.48,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.3522
+    },
+    {
+      "rank": 2,
+      "headline": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+      "kind": "news",
+      "importance": 0.43,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.3086
+    },
+    {
+      "rank": 3,
+      "headline": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "kind": "news",
+      "importance": 0.895,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.22
+    },
+    {
+      "rank": 4,
+      "headline": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
+      "kind": "news",
+      "importance": 0.325,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.2026
+    },
+    {
+      "rank": 5,
+      "headline": "6 ways to stick to your 2027 resolutions with Search",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "kind": "news",
+      "importance": 0.09,
+      "official": true,
+      "coverage": 1,
+      "rank_key": -0.0147
+    },
+    {
+      "rank": 6,
+      "headline": "Hollywood-style cyberattacks became a reality in 2026, thanks to AI",
+      "url": "https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335",
+      "kind": "news",
+      "importance": 0.625,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.05
+    },
+    {
+      "rank": 7,
+      "headline": "Anthropic removes Claude app system scanner after privacy backlash",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+      "kind": "news",
+      "importance": 0.615,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.0814
+    },
+    {
+      "rank": 8,
+      "headline": "Can a word-guessing game keep AI under control?",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "kind": "news",
+      "importance": 0.445,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.25
+    },
+    {
+      "rank": 9,
+      "headline": "The year AI broke our faith in the written world",
+      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "kind": "news",
+      "importance": 0.365,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.31
+    },
+    {
+      "rank": 10,
+      "headline": "I’m ready to hand my inbox over to AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "kind": "news",
+      "importance": 0.36,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.315
+    },
+    {
+      "rank": 11,
+      "headline": "The AI race to where?",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+      "kind": "news",
+      "importance": 0.325,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.35
+    },
+    {
+      "rank": 12,
+      "headline": "Mistral AI discloses breach, asks users to rotate credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "kind": "news",
+      "importance": 0.32,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.355
+    },
+    {
+      "rank": 13,
+      "headline": "Mistral AI Discloses Security Breach Affecting Vibe Users",
+      "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
+      "kind": "news",
+      "importance": 0.305,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.37
+    },
+    {
+      "rank": 14,
+      "headline": "Anthropic under fire for hoovering up metadata on Claude users",
+      "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+      "kind": "news",
+      "importance": 0.31,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.3881
+    },
+    {
+      "rank": 15,
+      "headline": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "kind": "news",
+      "importance": 0.145,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.53
+    }
+  ],
+  "tries": [
+    {
+      "headline": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+      "kind": "news",
+      "official": true,
+      "outcome": "verified",
+      "reason": ""
+    }
+  ],
+  "outcome": {
+    "published": "aws-previews-managed-agents-for-openai-models-in-bedrock",
+    "live": true
+  }
+}
