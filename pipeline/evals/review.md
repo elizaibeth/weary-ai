@@ -619,3 +619,57 @@ Edit `gold.qrels` to change a grade. Grade 3 = best lead.
 - **3** OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics <https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem>
 - **2** I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up <https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/>
 - 7 more graded 0-1
+
+## 2026-12-21 (Weary published: Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS)
+- **3** Anthropic releases new Sonnet and Opus models with enhanced 3D skills <https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/>
+- **3** Anthropic debuts new models with controversial restrictions on AI research <https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions>
+- **2** OpenAI is loosening restrictions on its models for cybersecurity pros <https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/>
+- **2** OpenAI wants partners for GPT-Ada, a powerful unreleased AI model <https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/>
+- **2** OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence <https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/>
+- **2** I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work <https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/>
+- **2** China vows measures against US laws to restrict AI chip exports <https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss>
+- **2** OpenAI shuts down AI model after it created virtual world for 'wedding' <https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss>
+- **2** OpenAI pauses EIM1 model after AI agents go off-task, plan wedding <https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/>
+- **2** AI-powered ARTEX attacks target US chipmakers, federal agencies <https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/>
+- **2** OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities <https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/>
+- **2** Updating Claude’s constitution <https://www.anthropic.com/news/updating-claudes-constitution>
+- **2** Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS <https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/>
+- 46 more graded 0-1
+
+## 2026-12-22 (Weary published: PM chairs first Cabinet Committee on Artificial Intelligence at Downing Street: Monday 21 December)
+- **3** Google admits AI search is making ‘far fewer people’ visit websites <https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites>
+- **2** Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack <https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108>
+- **2** Vercel removes 9,100 malicious AI skills stealing Windows credentials <https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/>
+- **2** Ivanti shuts down ITSM cloud services after AI-driven cyberattack <https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/>
+- **2** OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code <https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/>
+- **2** Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack <https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/>
+- **2** Piloting a speed limit on AI self-improvement <https://www.anthropic.com/news/piloting-a-speed-limit>
+- **2** Independent Assessment of Anthropic’s Agent Control and Monitoring Systems <https://metr.org/blog/2026-12-22-anthropic-control-assessment/>
+- **2** PM chairs first Cabinet Committee on Artificial Intelligence at Downing Street: Monday 21 December <https://www.gov.uk/government/news/pm-chairs-first-cabinet-committee-on-artificial-intelligence-at-downing-street-monday-21-december>
+- 40 more graded 0-1
+
+## 2026-12-23 (Weary published: Transforming raw NMR spectra into precise molecular structures)
+- **3** Anthropic’s AI models could get better at evading oversight, safety researchers warn <https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards>
+- **3** Anthropic's internal AI agents could cheat safety controls, report says <https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss>
+- **2** Inside Anthropic, AI agents run the show and humans try to catch up <https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/>
+- **2** Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off <https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/>
+- **2** ServiceNow warns of AI Platform zero-day exploited in attacks <https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/>
+- **2** AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe <https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/>
+- **2** CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day <https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/>
+- 32 more graded 0-1
+
+## 2026-12-24 (Weary published: Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore)
+- **3** OpenAI resumes testing model that wrote poetry and held a wedding <https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident>
+- **2** Meta employees knew AI answers might ‘drive traffic away from publishers’ <https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes>
+- **2** PaperCut NG, MF servers targeted in AI-assisted zero-day attacks <https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/>
+- 25 more graded 0-1
+
+## 2026-12-25 (Weary published: None)
+- 3 more graded 0-1
+
+## 2026-12-26 (Weary published: Google is selling structure inference as a breakthrough while the hard lab validation is still missing)
+- **3** Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack <https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/>
+- 4 more graded 0-1
+
+## 2026-12-27 (Weary published: Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality)
+- 7 more graded 0-1
