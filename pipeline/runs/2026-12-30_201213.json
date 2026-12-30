@@ -1,0 +1,406 @@
+{
+  "day": "2026-12-30",
+  "mode": "live",
+  "started_at": "2026-12-30T20:12:13+00:00",
+  "discovered": [
+    {
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-30T15:27:00+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/"
+    },
+    {
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "published": "2026-12-30T14:28:47+00:00",
+      "official": false,
+      "event": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+    },
+    {
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "published": "2026-12-30T13:00:00+00:00",
+      "official": false,
+      "event": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
+    },
+    {
+      "title": "The year AI hacked it all",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+      "feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "published": "2026-12-30T12:00:00+00:00",
+      "official": false,
+      "event": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic"
+    },
+    {
+      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "published": "2026-12-30T11:00:48+00:00",
+      "official": false,
+      "event": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature"
+    },
+    {
+      "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+      "feed": "https://www.wired.com/feed/tag/ai/latest/rss",
+      "published": "2026-12-30T11:00:00+00:00",
+      "official": false,
+      "event": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/"
+    },
+    {
+      "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+      "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+      "feed": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+      "published": "2026-12-30T15:32:19+00:00",
+      "official": false,
+      "event": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "feed": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+      "published": "2026-12-30T10:47:35+00:00",
+      "official": false,
+      "event": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Princess Cruises phishing emails use real customer booking data",
+      "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-30T16:31:42+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/"
+    },
+    {
+      "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-30T15:26:18+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/"
+    },
+    {
+      "title": "Apache Software Foundation discloses breach, resets credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-30T13:58:29+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/"
+    },
+    {
+      "title": "Webinar: Why protecting passwords is no longer enough",
+      "url": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-30T13:10:18+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/"
+    },
+    {
+      "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+      "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-30T12:51:52+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/"
+    },
+    {
+      "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-30T09:16:32+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/"
+    },
+    {
+      "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+      "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-30T08:14:11+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/"
+    },
+    {
+      "title": "Africa, Latin America Face Cyber-Risks as Digital Transformation Accelerates",
+      "url": "https://www.darkreading.com/cyber-risk/africa-latin-america-cyber-risks-digital-transformation",
+      "feed": "https://www.darkreading.com/rss.xml",
+      "published": "2026-12-30T14:00:00+00:00",
+      "official": false,
+      "event": "https://www.darkreading.com/cyber-risk/africa-latin-america-cyber-risks-digital-transformation"
+    },
+    {
+      "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
+      "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-30T17:34:33+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/"
+    },
+    {
+      "title": "Oscar Health Data Breaches Impact 8.1 Million People",
+      "url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-30T09:06:43+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/"
+    },
+    {
+      "title": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December",
+      "url": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-30T09:03:21+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/"
+    },
+    {
+      "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
+      "url": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-30T08:22:42+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/"
+    },
+    {
+      "title": "Rhode Island cancels New Year court dates after cyberattack",
+      "url": "https://therecord.media/rhode-island-cancels-court-dates-after-incident",
+      "feed": "https://therecord.media/feed",
+      "published": "2026-12-30T19:55:00+00:00",
+      "official": false,
+      "event": "https://therecord.media/rhode-island-cancels-court-dates-after-incident"
+    },
+    {
+      "title": "Singapore grapples with wave of cyberattacks as HIV treatment provider discloses ransom demand",
+      "url": "https://therecord.media/singapore-cyberattacks-hiv-ai",
+      "feed": "https://therecord.media/feed",
+      "published": "2026-12-30T18:30:00+00:00",
+      "official": false,
+      "event": "https://therecord.media/singapore-cyberattacks-hiv-ai"
+    },
+    {
+      "title": "Slovakia confirms cyberattack on government systems",
+      "url": "https://therecord.media/slovakia-cyberattack-government-office",
+      "feed": "https://therecord.media/feed",
+      "published": "2026-12-30T13:15:00+00:00",
+      "official": false,
+      "event": "https://therecord.media/slovakia-cyberattack-government-office"
+    },
+    {
+      "title": "AI agents breached dozens of systems in Uzbekistan hacking campaign",
+      "url": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan",
+      "feed": "https://therecord.media/feed",
+      "published": "2026-12-30T13:00:00+00:00",
+      "official": false,
+      "event": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan"
+    },
+    {
+      "title": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/",
+      "feed": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "published": "2026-12-30T19:26:23+00:00",
+      "official": true,
+      "event": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/"
+    },
+    {
+      "title": "Dropbox transforms product launch process with AWS Quick",
+      "url": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/",
+      "feed": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "published": "2026-12-30T16:32:47+00:00",
+      "official": true,
+      "event": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/"
+    },
+    {
+      "title": "From first sign-in to working app: AWS Quick User Group – Bengaluru",
+      "url": "https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru/",
+      "feed": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "published": "2026-12-30T16:30:52+00:00",
+      "official": true,
+      "event": "https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru/"
+    },
+    {
+      "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+      "feed": "https://www.cisa.gov/cybersecurity-advisories/alerts.xml",
+      "published": "2026-12-30T12:00:00+00:00",
+      "official": true,
+      "event": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog"
+    }
+  ],
+  "passes": [
+    {
+      "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi": 0.92,
+      "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing": 0.78,
+      "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic": 0.65,
+      "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/": 0.55,
+      "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss": 0.9,
+      "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/": 0.83,
+      "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan": 0.88,
+      "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/": 0.28,
+      "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/": 0.18,
+      "https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru/": 0.05
+    },
+    {
+      "https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru/": 0.08,
+      "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss": 0.62,
+      "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic": 0.22,
+      "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing": 0.49,
+      "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan": 0.78,
+      "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature": 0.46,
+      "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss": 0.81,
+      "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi": 0.74,
+      "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/": 0.18,
+      "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/": 0.05,
+      "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/": 0.07,
+      "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/": 0.69
+    }
+  ],
+  "second_look": [],
+  "ranking": [
+    {
+      "rank": 1,
+      "headline": "Google says cutting-edge AI code stolen in Christmas hack",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "kind": "news",
+      "importance": 0.855,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.1586
+    },
+    {
+      "rank": 2,
+      "headline": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "kind": "news",
+      "importance": 0.83,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.1336
+    },
+    {
+      "rank": 3,
+      "headline": "AI agents breached dozens of systems in Uzbekistan hacking campaign",
+      "url": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan",
+      "kind": "news",
+      "importance": 0.83,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.1319
+    },
+    {
+      "rank": 4,
+      "headline": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
+      "url": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
+      "kind": "news",
+      "importance": 0.76,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.085
+    },
+    {
+      "rank": 5,
+      "headline": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/",
+      "kind": "news",
+      "importance": 0.175,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.0491
+    },
+    {
+      "rank": 6,
+      "headline": "Dropbox transforms product launch process with AWS Quick",
+      "url": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/",
+      "kind": "news",
+      "importance": 0.09,
+      "official": true,
+      "coverage": 1,
+      "rank_key": -0.0376
+    },
+    {
+      "rank": 7,
+      "headline": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "kind": "news",
+      "importance": 0.635,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.04
+    },
+    {
+      "rank": 8,
+      "headline": "From first sign-in to working app: AWS Quick User Group – Bengaluru",
+      "url": "https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru/",
+      "kind": "news",
+      "importance": 0.065,
+      "official": true,
+      "coverage": 1,
+      "rank_key": -0.0595
+    },
+    {
+      "rank": 9,
+      "headline": "The year AI hacked it all",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+      "kind": "news",
+      "importance": 0.435,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.24
+    },
+    {
+      "rank": 10,
+      "headline": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+      "kind": "news",
+      "importance": 0.365,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.335
+    },
+    {
+      "rank": 11,
+      "headline": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+      "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+      "kind": "news",
+      "importance": 0.31,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.365
+    },
+    {
+      "rank": 12,
+      "headline": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "kind": "news",
+      "importance": 0.23,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.465
+    },
+    {
+      "rank": 13,
+      "headline": "How to get the AI pop-ups in your Google Docs to go away",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "kind": "news",
+      "importance": 0.025,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.6714
+    }
+  ],
+  "tries": [
+    {
+      "headline": "Google says cutting-edge AI code stolen in Christmas hack",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "kind": "news",
+      "official": false,
+      "outcome": "verified",
+      "reason": ""
+    }
+  ],
+  "outcome": {
+    "published": "google-says-hackers-copied-code-from-gemini-models-in-holiday-intrusion",
+    "live": true
+  }
+}
