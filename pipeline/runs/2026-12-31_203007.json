@@ -1,0 +1,345 @@
+{
+  "day": "2026-12-31",
+  "mode": "live",
+  "started_at": "2026-12-31T20:30:07+00:00",
+  "discovered": [
+    {
+      "title": "AI is coming up with math that even experts find strange",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-31T19:27:58+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+    },
+    {
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "published": "2026-12-31T18:30:00+00:00",
+      "official": false,
+      "event": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
+    },
+    {
+      "title": "2026’s biggest power play",
+      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "published": "2026-12-31T12:00:00+00:00",
+      "official": false,
+      "event": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"
+    },
+    {
+      "title": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
+      "url": "https://www.wired.com/story/expired-tired-wired-2026-news-quiz/",
+      "feed": "https://www.wired.com/feed/tag/ai/latest/rss",
+      "published": "2026-12-31T11:00:00+00:00",
+      "official": false,
+      "event": "https://www.wired.com/story/expired-tired-wired-2026-news-quiz/"
+    },
+    {
+      "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
+      "url": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
+      "feed": "https://www.wired.com/feed/tag/ai/latest/rss",
+      "published": "2026-12-31T10:30:00+00:00",
+      "official": false,
+      "event": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/"
+    },
+    {
+      "title": "NSA names the crypto algos AI has weakened, ruins NYE plans everywhere",
+      "url": "https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764",
+      "feed": "https://www.theregister.com/security/headlines.atom",
+      "published": "2026-12-31T17:17:01+00:00",
+      "official": false,
+      "event": "https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764"
+    },
+    {
+      "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-31T16:14:11+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/"
+    },
+    {
+      "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+      "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-31T15:49:47+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/"
+    },
+    {
+      "title": "Zoho confirms data breach after hackers compromise employee accounts",
+      "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+      "feed": "https://www.bleepingcomputer.com/feed/",
+      "published": "2026-12-31T14:45:30+00:00",
+      "official": false,
+      "event": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/"
+    },
+    {
+      "title": "Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security",
+      "url": "https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security",
+      "feed": "https://www.darkreading.com/rss.xml",
+      "published": "2026-12-31T14:30:54+00:00",
+      "official": false,
+      "event": "https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security"
+    },
+    {
+      "title": "The Good News: Cybersecurity's Bright Spots in 2026",
+      "url": "https://www.darkreading.com/cybersecurity-operations/good-news-cybersecurity-bright-spots-2026",
+      "feed": "https://www.darkreading.com/rss.xml",
+      "published": "2026-12-31T14:00:00+00:00",
+      "official": false,
+      "event": "https://www.darkreading.com/cybersecurity-operations/good-news-cybersecurity-bright-spots-2026"
+    },
+    {
+      "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
+      "url": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-31T10:47:21+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/"
+    },
+    {
+      "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
+      "url": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-31T10:30:44+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/"
+    },
+    {
+      "title": "Zoho Customer Data Exfiltrated in Social Engineering Attack",
+      "url": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-31T10:11:07+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/"
+    },
+    {
+      "title": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
+      "url": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/",
+      "feed": "https://www.securityweek.com/feed/",
+      "published": "2026-12-31T08:33:19+00:00",
+      "official": false,
+      "event": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/"
+    },
+    {
+      "title": "Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand",
+      "url": "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom",
+      "feed": "https://therecord.media/feed",
+      "published": "2026-12-31T14:37:00+00:00",
+      "official": false,
+      "event": "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom"
+    },
+    {
+      "title": "France pulls the plug on state websites amid ‘unprecedented’ hacks",
+      "url": "https://therecord.media/france-cyberattacks-website-offline",
+      "feed": "https://therecord.media/feed",
+      "published": "2026-12-31T14:15:00+00:00",
+      "official": false,
+      "event": "https://therecord.media/france-cyberattacks-website-offline"
+    },
+    {
+      "title": "Spanish soccer federation hit by cyberattack ahead of winter transfer window",
+      "url": "https://therecord.media/spain-football-rfef-cyberattack",
+      "feed": "https://therecord.media/feed",
+      "published": "2026-12-31T13:15:00+00:00",
+      "official": false,
+      "event": "https://therecord.media/spain-football-rfef-cyberattack"
+    },
+    {
+      "title": "European banks shut off online services as cyberattacks surge",
+      "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+      "feed": "https://therecord.media/feed",
+      "published": "2026-12-31T11:00:00+00:00",
+      "official": false,
+      "event": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears"
+    },
+    {
+      "title": "Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform",
+      "url": "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/",
+      "feed": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "published": "2026-12-31T17:56:15+00:00",
+      "official": true,
+      "event": "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/"
+    },
+    {
+      "title": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
+      "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
+      "feed": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "published": "2026-12-30T23:30:18+00:00",
+      "official": true,
+      "event": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/"
+    },
+    {
+      "title": "AI-powered approach could unlock more powerful magnets for fusion energy",
+      "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
+      "feed": "https://news.mit.edu/rss/topic/artificial-intelligence2",
+      "published": "2026-12-31T16:00:00+00:00",
+      "official": true,
+      "event": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231"
+    },
+    {
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog",
+      "feed": "https://www.cisa.gov/cybersecurity-advisories/alerts.xml",
+      "published": "2026-12-31T12:00:00+00:00",
+      "official": true,
+      "event": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog"
+    }
+  ],
+  "passes": [
+    {
+      "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/": 0.76,
+      "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/": 0.42,
+      "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids": 0.87,
+      "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/": 0.46,
+      "https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764": 0.78,
+      "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/": 0.64,
+      "https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security": 0.32,
+      "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/": 0.58,
+      "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/": 0.81,
+      "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231": 0.53,
+      "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/": 0.35
+    },
+    {
+      "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/": 0.77,
+      "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/": 0.58,
+      "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/": 0.41,
+      "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/": 0.63,
+      "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/": 0.44,
+      "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids": 0.74,
+      "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/": 0.79,
+      "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/": 0.33,
+      "https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security": 0.37,
+      "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231": 0.46
+    }
+  ],
+  "second_look": [],
+  "ranking": [
+    {
+      "rank": 1,
+      "headline": "AI-powered approach could unlock more powerful magnets for fusion energy",
+      "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
+      "kind": "news",
+      "importance": 0.495,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.3905
+    },
+    {
+      "rank": 2,
+      "headline": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
+      "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
+      "kind": "news",
+      "importance": 0.395,
+      "official": true,
+      "coverage": 1,
+      "rank_key": 0.2905
+    },
+    {
+      "rank": 3,
+      "headline": "2026’s biggest power play",
+      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "kind": "news",
+      "importance": 0.805,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.245
+    },
+    {
+      "rank": 4,
+      "headline": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
+      "url": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/",
+      "kind": "news",
+      "importance": 0.8,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.24
+    },
+    {
+      "rank": 5,
+      "headline": "Anthropic confirms failed cyberattacks amid Google AI breach",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+      "kind": "news",
+      "importance": 0.705,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.1236
+    },
+    {
+      "rank": 6,
+      "headline": "AI is coming up with math that even experts find strange",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "kind": "news",
+      "importance": 0.67,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.11
+    },
+    {
+      "rank": 7,
+      "headline": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
+      "url": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
+      "kind": "news",
+      "importance": 0.605,
+      "official": false,
+      "coverage": 1,
+      "rank_key": 0.045
+    },
+    {
+      "rank": 8,
+      "headline": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
+      "url": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
+      "kind": "news",
+      "importance": 0.435,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.125
+    },
+    {
+      "rank": 9,
+      "headline": "NSA names the crypto algos AI has weakened, ruins NYE plans everywhere",
+      "url": "https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764",
+      "kind": "news",
+      "importance": 0.39,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.17
+    },
+    {
+      "rank": 10,
+      "headline": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "kind": "news",
+      "importance": 0.375,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.185
+    },
+    {
+      "rank": 11,
+      "headline": "Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security",
+      "url": "https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security",
+      "kind": "news",
+      "importance": 0.345,
+      "official": false,
+      "coverage": 1,
+      "rank_key": -0.2338
+    }
+  ],
+  "tries": [
+    {
+      "headline": "AI-powered approach could unlock more powerful magnets for fusion energy",
+      "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
+      "kind": "news",
+      "official": true,
+      "outcome": "verified",
+      "reason": ""
+    }
+  ],
+  "outcome": {
+    "published": "mit-researchers-use-reinforcement-learning-to-design-better-superconducting-magnets",
+    "live": true
+  }
+}
